@@ -1,0 +1,2135 @@
+﻿<CAEXFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" FileName="IL_Instantiated.aml" SchemaVersion="2.15" xsi:noNamespaceSchemaLocation="CAEX_ClassModel_V2.15.xsd">
+  <AdditionalInformation AutomationMLVersion="2.0" />
+  <AdditionalInformation>
+    <WriterHeader>
+      <WriterName>AutomationML Editor</WriterName>
+      <WriterID>916578CA-FE0D-474E-A4FC-9E1719892369</WriterID>
+      <WriterVendor>AutomationML e.V.</WriterVendor>
+      <WriterVendorURL>www.AutomationML.org</WriterVendorURL>
+      <WriterVersion>5.6.10.0</WriterVersion>
+      <WriterRelease>5.6.10.0</WriterRelease>
+      <LastWritingDateTime>2026-01-26T20:32:19.9952125</LastWritingDateTime>
+      <WriterProjectTitle>unspecified</WriterProjectTitle>
+      <WriterProjectID>unspecified</WriterProjectID>
+    </WriterHeader>
+  </AdditionalInformation>
+  <InstanceHierarchy Name="Testbed">
+    <Version>0</Version>
+    <InternalElement Name="BatteryBMWi3" ID="5b258ca6-c628-4295-906b-7a62d7935b99" RefBaseSystemUnitPath="CTUTestbedEVBatterySystemUnitClasses/BatteryBMWi3">
+      <Attribute Name="idShort" AttributeDataType="xs:string">
+        <Description>Identifying string of the element within its name space. Constraint AASd-001: In case of a referable element not being an identifiable element this id is mandatory and used for referring to the element in its name space. Constraint AASd-002: idShort shall only feature letters, digits, underscore ("_"); starting mandatory with a letter. Constraint AASd-003: idShort shall be matched case-insensitive. Note: In case of an identifiable element idShort is optional but recommended to be defined. It can be used for unique reference in its name space and thus allows better usability and a more performant implementation. In this case it is similar to the “BrowserPath” in OPC UA.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/idShort" />
+      </Attribute>
+      <Attribute Name="category" AttributeDataType="xs:string">
+        <Description>The category is a value that gives further meta information w.r.t. to the class of the element. It affects the expected existence of attributes and the applicability of constraints.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/category" />
+      </Attribute>
+      <Attribute Name="description" AttributeDataType="xs:string">
+        <Description>Description or comments on the element. The description can be provided in several languages.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/description" />
+        <Attribute Name="aml-lang=EN" />
+        <Attribute Name="aml-lang=DE" />
+      </Attribute>
+      <Attribute Name="identification">
+        <Description>Abstract attribute class for identification. Has the subattributes id and idType.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Identifiable/identification" />
+        <Attribute Name="id" AttributeDataType="xs:string">
+          <Description>Identifier of the element. Its type is defined in idType.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Identifier/id" />
+        </Attribute>
+        <Attribute Name="idType" AttributeDataType="xs:string">
+          <Description>Type of the Identifier, e.g. IRI, IRDI etc. The supported Identifier types are defined in the enumeration “IdentifierType”. IdType is a subproperty of identification.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Identifier/idType" />
+        </Attribute>
+      </Attribute>
+      <Attribute Name="administration">
+        <Description>Abstract attribute for administration. Has the subattributes revision and version.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Identifiable/administration" />
+        <Attribute Name="revision" AttributeDataType="xs:string">
+          <Description>Revision of the element. Constraint AASd-005: A revision requires a version. This means, if there is no version there is no revision neither. Revision is a subproperty of administration.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:AdministrativeInformation/revision" />
+        </Attribute>
+        <Attribute Name="version" AttributeDataType="xs:string">
+          <Description>Version of the element. Version is a subproperty of administration.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:AdministrativeInformation/version" />
+        </Attribute>
+      </Attribute>
+      <Attribute Name="dataSpecification" AttributeDataType="xs:string">
+        <Description>Global reference to the data specification template used by the element.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:HasDataSpecification/dataSpecification" />
+      </Attribute>
+      <Attribute Name="kind" AttributeDataType="xs:string">
+        <Description>Kind of the asset: either type or instance.</Description>
+        <DefaultValue>Instance</DefaultValue>
+        <Value>Instance</Value>
+        <RefSemantic CorrespondingAttributePath="AAS:Asset/kind" />
+        <Constraint Name="">
+          <NominalScaledType>
+            <RequiredValue>Instance</RequiredValue>
+            <RequiredValue>Type</RequiredValue>
+          </NominalScaledType>
+        </Constraint>
+      </Attribute>
+      <InternalElement Name="Module1" ID="63d4bd18-cbed-497d-9242-15fae24fdaae">
+        <ExternalInterface Name="ModuleMechanicalInterface" ID="ff1dabba-be1c-4219-a9e4-17ffbb32b374" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/MechanicalInterface" />
+        <ExternalInterface Name="ModuleElectricalInterface" ID="e5d8e0ff-f801-4acb-9cae-4d37324047b2" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/ElectricalInterface" />
+        <ExternalInterface Name="ModuleManipulationInterface" ID="a4c283bc-9c2d-44aa-ba9c-a41a910d3267" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/ManipulationInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="b9b12a57-7fcf-421c-ae34-2a8ec1996622" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="a5c5e4c3-f8f8-403e-a7ba-d988ebc9cb19" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <SupportedRoleClass RefRoleClassPath="CTUTestbedEVBatteryRoleClassLib/Battery/BatteryModule" />
+        <SupportedRoleClass RefRoleClassPath="CTUTestbedEVBatteryRoleClassLib/Battery/BatteryModule" />
+        <SupportedRoleClass RefRoleClassPath="CTUTestbedBiPANRoleClassLib/Product/SubProduct" />
+        <SupportedRoleClass RefRoleClassPath="CTUTestbedBiPANRoleClassLib/Product" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedEVBatteryRoleClassLib/Battery/BatteryModule" />
+      </InternalElement>
+      <InternalElement Name="Module2" ID="0edefa4e-0429-4ba9-9520-09a75b9180fa">
+        <ExternalInterface Name="ModuleMechanicalInterface" ID="cd93cf49-ddf2-4117-9738-f6161adfe090" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/MechanicalInterface" />
+        <ExternalInterface Name="ModuleElectricalInterface" ID="9d443532-2940-40a6-8b3a-f0a11a17c6ff" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/ElectricalInterface" />
+        <ExternalInterface Name="ModuleManipulationInterface" ID="7ae12a1f-1cb6-4dc6-9847-0deefb463953" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/ManipulationInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="2851393e-00f7-4589-80b6-7e25f06abcac" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="7b4f73e2-6de3-490a-adf9-07518bb7bb11" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <SupportedRoleClass RefRoleClassPath="CTUTestbedEVBatteryRoleClassLib/Battery/BatteryModule" />
+        <SupportedRoleClass RefRoleClassPath="CTUTestbedBiPANRoleClassLib/Product/SubProduct" />
+        <SupportedRoleClass RefRoleClassPath="CTUTestbedBiPANRoleClassLib/Product" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedEVBatteryRoleClassLib/Battery/BatteryModule" />
+      </InternalElement>
+      <InternalElement Name="Module3" ID="4077bef8-8200-4118-b7ca-378e2ddfe8b3">
+        <ExternalInterface Name="ModuleMechanicalInterface" ID="2dd051d6-ee7e-4948-b52e-07ca28a9ec43" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/MechanicalInterface" />
+        <ExternalInterface Name="ModuleElectricalInterface" ID="af8ed887-b913-4ae2-b1cb-2d4f79902e68" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/ElectricalInterface" />
+        <ExternalInterface Name="ModuleManipulationInterface" ID="0fd875b7-e7d6-47a7-a5a3-5c451c504d72" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/ManipulationInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="5d93298a-ecb3-4142-95dc-303f74a0f44c" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="f9b01249-edc6-4c74-93da-38fdf3cb5fb4" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <SupportedRoleClass RefRoleClassPath="CTUTestbedEVBatteryRoleClassLib/Battery/BatteryModule" />
+        <SupportedRoleClass RefRoleClassPath="CTUTestbedBiPANRoleClassLib/Product/SubProduct" />
+        <SupportedRoleClass RefRoleClassPath="CTUTestbedBiPANRoleClassLib/Product" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedEVBatteryRoleClassLib/Battery/BatteryModule" />
+      </InternalElement>
+      <InternalElement Name="Module4" ID="0b07b061-f099-4495-a144-1bc0efc56990">
+        <ExternalInterface Name="ModuleMechanicalInterface" ID="4fbcb097-5aaf-40f0-b8a2-4496980d67af" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/MechanicalInterface" />
+        <ExternalInterface Name="ModuleElectricalInterface" ID="5b4d09b4-1239-43f9-85a5-5af042ebdcbc" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/ElectricalInterface" />
+        <ExternalInterface Name="ModuleManipulationInterface" ID="065e90f5-8adb-4514-b7f5-cd05aa2bc32c" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/ManipulationInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="87c37899-209d-4bbd-ba9a-6c8a1abe43bf" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="5620b1eb-c1d3-40ac-b4c0-95698c5a7b3d" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <SupportedRoleClass RefRoleClassPath="CTUTestbedEVBatteryRoleClassLib/Battery/BatteryModule" />
+        <SupportedRoleClass RefRoleClassPath="CTUTestbedBiPANRoleClassLib/Product/SubProduct" />
+        <SupportedRoleClass RefRoleClassPath="CTUTestbedBiPANRoleClassLib/Product" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedEVBatteryRoleClassLib/Battery/BatteryModule" />
+      </InternalElement>
+      <InternalElement Name="BatteryBox" ID="8392596a-cc43-4bb3-9c11-c4bfea528f6f">
+        <ExternalInterface Name="BoltLidInterface1" ID="ea94fe51-cc7e-4067-8571-8172879930b3" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/MechanicalInterface" />
+        <ExternalInterface Name="BoltLidInterface2" ID="01dbd17c-2a56-4b15-b63b-16b5f179c1e4" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/MechanicalInterface" />
+        <ExternalInterface Name="BoltLidInterface3" ID="56babdb3-ac0c-49d3-9ba0-378cac8361a3" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/MechanicalInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="3e04962e-46dc-4ce7-8961-cc168c57f457" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="232f8483-78ba-4a28-8a31-f14e9ba89ec8" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <SupportedRoleClass RefRoleClassPath="CTUTestbedBiPANRoleClassLib/Product/ElementaryProduct" />
+        <SupportedRoleClass RefRoleClassPath="CTUTestbedBiPANRoleClassLib/Product/InitialProduct" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedEVBatteryRoleClassLib/Battery/BatteryBox" />
+      </InternalElement>
+      <InternalElement Name="BatteryCover" ID="4c85aa80-37dd-438a-ad07-288bd633d474">
+        <ExternalInterface Name="BoltInterface" ID="2c12be2d-5351-4837-80ea-7f1f48f59978" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/MechanicalInterface">
+          <Attribute Name="Coordinates" AttributeDataType="xs:string">
+            <Attribute Name="X" AttributeDataType="xs:string" />
+            <Attribute Name="Y" AttributeDataType="xs:string" />
+            <Attribute Name="Z" AttributeDataType="xs:string" />
+          </Attribute>
+        </ExternalInterface>
+        <ExternalInterface Name="ManipulationInterface" ID="84f4e202-5ab2-4674-a269-5007dd75cbc6" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/ManipulationInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="95c09658-8f0c-4991-975b-a95d69bdf73c" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="7aea9d32-8170-4cd5-911c-8c1f7902c7ce" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <SupportedRoleClass RefRoleClassPath="CTUTestbedBiPANRoleClassLib/Product" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedEVBatteryRoleClassLib/Battery/BatteryLid" />
+      </InternalElement>
+      <InternalElement Name="InsertRemoveModule1" ID="c76abc03-dd76-40b4-aafb-97cb49cd2f9d">
+        <Attribute Name="ForwardOperation" AttributeDataType="xs:string">
+          <Value>InsertModule</Value>
+        </Attribute>
+        <Attribute Name="BackwardOperation" AttributeDataType="xs:string">
+          <Value>RemoveModule</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="465a79ad-1538-406e-8fa2-01e89b8e071a" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="bfa7ced7-28b6-458b-af01-94a71e804c90" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceC" ID="04dbad0e-3c65-46a2-a61d-90edaef09f2b" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Process">
+          <Attribute Name="ForwardOperation" AttributeDataType="xs:string" />
+          <Attribute Name="BackwardOperation" AttributeDataType="xs:string" />
+        </RoleRequirements>
+      </InternalElement>
+      <InternalElement Name="InsertRemoveModule2" ID="b58e6c5f-9aae-4983-8cf8-ebdc2fc99229">
+        <Attribute Name="ForwardOperation" AttributeDataType="xs:string">
+          <Value>InsertModule</Value>
+        </Attribute>
+        <Attribute Name="BackwardOperation" AttributeDataType="xs:string">
+          <Value>RemoveModule</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="95452d73-b980-4fc0-8203-a9e8cd8f5ee0" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="cb98d7e2-407a-4b7b-922a-5efc56f547dd" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceC" ID="6c43002b-cab1-4ab7-a840-2b58c0c46cb5" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Process" />
+      </InternalElement>
+      <InternalElement Name="Stage1" ID="8c86b5fe-e5a4-4e24-8b33-ce733838c4fc">
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="f7546702-fc0f-4eab-a465-dad8c855c3e3" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="4179143b-4b18-4156-b519-4d8ccf6c3fbb" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceC" ID="21d132e2-7609-4800-9966-07643c052bdb" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceD" ID="e5886184-a762-4411-902e-b15683382c91" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceE" ID="8195b82f-e5a9-495f-a1a6-7f5e7241b847" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Product/ProductInStage" />
+      </InternalElement>
+      <InternalElement Name="Stage2" ID="312e3483-dd33-4beb-a2d2-5a282fa2e49b">
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="4ea7dd04-ef47-401e-b4c4-f75b7144aa29" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="5c7721ab-eedc-4806-b779-27cceecfc2bf" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Product/ProductInStage" />
+      </InternalElement>
+      <InternalElement Name="Bolts" ID="616aee85-ad42-45d8-a077-faba7f5fab68">
+        <InternalElement Name="Bolt1" ID="b22bb322-e663-4747-8baa-c270aca1530f">
+          <Attribute Name="TypeScrew" AttributeDataType="xs:string" />
+          <Attribute Name="TypeHead" AttributeDataType="xs:string" />
+          <Attribute Name="Torque" AttributeDataType="xs:string" />
+          <ExternalInterface Name="JointTop" ID="549ab28b-1db3-406e-bf90-a6c41e18ba3e" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/MechanicalInterface" />
+          <ExternalInterface Name="JointDown" ID="99186d45-aafb-40a8-a976-7c3978cb83e1" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/MechanicalInterface" />
+          <ExternalInterface Name="EdgeVertexInterface" ID="aaa74c2a-8312-4f58-9682-af059250e431" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+          <SupportedRoleClass RefRoleClassPath="CTUTestbedBiPANRoleClassLib/Product/FastenerProduct" />
+          <RoleRequirements RefBaseRoleClassPath="CTUTestbedEVBatteryRoleClassLib/Battery/Bolt" />
+        </InternalElement>
+      </InternalElement>
+      <InternalElement Name="BatteryBoxInspection" ID="8eb69863-9d88-4b51-ab94-f2b7320c7270">
+        <Attribute Name="ForwardOperation" AttributeDataType="xs:string">
+          <Value>Inspect</Value>
+        </Attribute>
+        <Attribute Name="BackwardOperation" AttributeDataType="xs:string">
+          <Value>Inspect</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="560c76dc-0e6d-42a4-9484-b06a3b5fd863" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="3dc4fd35-d9c7-4929-a6c5-7bbf6aa9ba0d" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Process" />
+      </InternalElement>
+      <InternalElement Name="InsertRemoveModule3" ID="fe490088-acff-49e3-acdc-0f5a3cc04006">
+        <Attribute Name="ForwardOperation" AttributeDataType="xs:string">
+          <Value>InsertModule</Value>
+        </Attribute>
+        <Attribute Name="BackwardOperation" AttributeDataType="xs:string">
+          <Value>RemoveModule</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="660990b4-d218-4c68-a140-0d86caed61e8" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="784e4f06-0d83-4527-9d7c-7fee56cb1e9d" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceC" ID="cbba0dc9-3959-4b50-a337-bfa731174ee0" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Process" />
+      </InternalElement>
+      <InternalElement Name="InsertRemoveModule4" ID="29aa624a-7407-44a5-94e6-2544517c049b">
+        <Attribute Name="ForwardOperation" AttributeDataType="xs:string">
+          <Value>InsertModule</Value>
+        </Attribute>
+        <Attribute Name="BackwardOperation" AttributeDataType="xs:string">
+          <Value>RemoveModule</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="9bc4b74d-471a-4286-8e4d-65095d36429a" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="a4593e8d-6171-4808-aafc-91e9b4603a64" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceC" ID="5ee7af29-f40c-4137-ae98-41d1aa578620" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Process" />
+      </InternalElement>
+      <InternalElement Name="MeasureModules" ID="b0fb8d8d-ad08-49ef-9d0d-a529505ae7e9">
+        <Attribute Name="ForwardOperation" AttributeDataType="xs:string">
+          <Value>MeasureModules</Value>
+        </Attribute>
+        <Attribute Name="BackwardOperation" AttributeDataType="xs:string">
+          <Value>MeasureModules</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="c102ca24-3dff-4727-8c78-efca7193825e" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="0c1b46e9-6ad6-4b94-a57b-539619bcf5f5" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Process" />
+      </InternalElement>
+      <InternalElement Name="InsertRemoveCover" ID="2034d20f-22df-4e72-a13d-ec305b8e26f8">
+        <Attribute Name="ForwardOperation" AttributeDataType="xs:string">
+          <Value>InsertCover</Value>
+        </Attribute>
+        <Attribute Name="BackwardOperation" AttributeDataType="xs:string">
+          <Value>RemoveCover</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="b0d3de8a-1510-4c7e-854b-87a51b289fae" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="a782389d-afc4-4784-818c-f6ebe6e8b94f" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceC" ID="7cbb3d5f-6446-448e-8da4-8a06f36307b7" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Process" />
+      </InternalElement>
+      <InternalElement Name="ScrewUnscrew" ID="e3b5eee3-0e4b-41ab-b583-cd1e6ad926af">
+        <Attribute Name="ForwardOperation" AttributeDataType="xs:string">
+          <Value>Screw</Value>
+        </Attribute>
+        <Attribute Name="BackwardOperation" AttributeDataType="xs:string">
+          <Value>Unscrew</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="aa7b9261-bee3-4526-afdb-6d87d3795e61" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="94d06b56-f747-4b90-ab48-760cf189e942" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Process" />
+      </InternalElement>
+      <InternalElement Name="Stage0" ID="710888f4-c784-4138-9714-5d13543efc76">
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="dd976fb5-6b63-464d-bc41-c27c6b48cde0" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="98742293-9b57-475c-a3e6-96f980ae9eb6" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceC" ID="2009fe7d-cbdf-40a2-ab26-e06e7402d080" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceD" ID="431aa530-eca0-47c6-8eb0-707eb2d1a56a" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceE" ID="9f26226f-a14a-4d9e-aa5b-f1333f06add6" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Product/ProductInStage" />
+      </InternalElement>
+      <InternalElement Name="Stage3" ID="231c90e4-f166-4aa3-b52c-baf3906137c5">
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="e01230ee-4905-4c0c-a76f-67ac550b067d" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="19af4932-d660-4345-8734-c79b596e868f" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Product/ProductInStage" />
+      </InternalElement>
+      <InternalElement Name="EVBatteryFinalProduct" ID="314ce27a-0a82-45a9-8187-3bf75fa90890">
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="a2080135-adec-4493-9c22-f4a422582107" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="f899f0db-14e1-45d1-8007-db0994ba7266" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Product/FinalProduct" />
+      </InternalElement>
+      <InternalElement Name="EdgeProductBatteryBoxProcessBatteryBoxInspection" ID="81af6bd4-4f7f-43f2-b7d9-518022eb61ad">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="c71a7cfb-62b3-46d4-aa8f-e7cb6ea8d914" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="c30329c6-7ffc-46e3-a3c3-ce2709e453f5" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProcessBatteryBoxInspectionProductStage0" ID="835228b9-2719-496a-ac26-0eb4bc596bb4">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="37f2679b-83b2-4a26-a2e2-7dbb884ddd2d" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="73dc2b28-04f2-416c-93d5-69d23ae7275f" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProductStage0ProcessInsertRemoveModule1" ID="baa451a9-1d90-43b0-ad6b-4457089b7b29">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="8b61805f-5917-41da-b49c-255f79e08811" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="6abf188c-d1eb-4310-9e86-6772126a6f0e" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProductStage0ProcessInsertRemoveModule2" ID="aa217c81-d668-4d0d-a771-b516f5608bcc">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="57845d6b-9454-4405-bbf2-66079df81f46" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="23b03468-5ce7-45dd-a382-e58c4bb438ee" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProductStage0ProcessInsertRemoveModule3" ID="88433891-673b-4bbb-86a9-d20774c50f26">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="ecc1a7ba-78e1-49d4-8eef-b61ea581aebd" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="a13d1932-e087-447b-bece-bce592363f9a" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProductStage0ProcessInsertRemoveModule4" ID="83c29ee9-eccd-4743-8c9b-5b9396b4cb7f">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="5cdc6002-45a8-4835-b77d-e1bed4e7784c" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="437e0eb2-03d6-4c71-a70e-34d9c8f6d04e" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProductModule1ProcessInsertRemoveModule1" ID="31ef4397-7e75-4cbb-80a7-c66f79a1eaab">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="0fbcb7bb-732b-4bbd-81b8-53530f2dc6cb" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="467ae071-4eed-45d1-ad59-65206842c8e2" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProductModule2ProcessInsertRemoveModule2" ID="5bc40aa7-b751-4c70-b53f-835dbd7c75b0">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="d30069da-6eba-49e9-ac3f-a6b95218a935" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="e3386f98-1673-472b-aba2-7fc368dad80f" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProductModule3ProcessInsertRemoveModule3" ID="c7c876ec-ae25-4e1c-864b-943df619c964">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="8755310e-7b50-43fe-9e51-6d09d57de216" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="a5873793-4d39-49f6-b737-a0bda113e52c" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProductModule4ProcessInsertRemoveModule4" ID="581048da-7181-416a-85e9-98c8bf53a006">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="e3cf045a-4b9b-407c-ba53-2223cc43120a" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="b075ca7d-f4bd-4662-b281-8ac51acbc7c7" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProcessInsertRemoveModule1ProductStage1" ID="8fa995cb-a7d3-4cfa-abbc-d3558cd60646">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="fa1ba4e6-dbf9-4ffa-9522-9ed060dfa691" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="87185447-959c-417d-b75a-7488e53c752e" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProcessInsertRemoveModule2ProductStage1" ID="e5941197-7d33-4136-949f-7fff39010aec">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="80fb18a5-1e0b-4817-b755-f8cabdedb698" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="834587c1-fdae-48ae-a4b5-2613c19d9a7b" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProcessInsertRemoveModule3ProductStage1" ID="378857b9-4ada-4c85-8c2e-4d8a72f68c20">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="99198cea-eab3-45f4-ae24-7e9fc9454f34" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="3e498b8d-44c4-470a-b5d1-106d263e7b3e" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProcessInsertRemoveModule4ProductStage1" ID="b03019bb-84f6-4712-b860-0ea5c3be101a">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="25cb5334-3a81-4873-82f8-431166413400" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="b6e563f3-c074-4924-991e-c40df4498ca1" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProductStage1ProcessMeasureModules" ID="0b991085-916e-4691-9eef-35e9781e3dad">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="d94bce3f-6553-47cf-9cf9-792a2fb6d065" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="a21a9180-ca09-428f-a15b-3adf27a89dd3" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProcessMeasureModulesProductStage2" ID="053077e9-dfd9-4926-9007-08b5256021db">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="9cf0e9f9-4ccb-4a82-b9f6-08cd67ebe5c7" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="8be03349-5b59-437a-8645-fc0c17e3314a" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProductStage2ProcessInsertRemoveCover" ID="f34bfe68-7e07-4d1c-bf1e-e975adeceb96">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="5baee67a-fc91-4e23-822c-7eb7a7b6ff38" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="18e7e7ad-0978-4289-936d-d8ad4c71079a" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProcessInsertRemoveCoverProductStage3" ID="f3e33017-7382-465c-8a9f-395070df3fd6">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="189a602f-ef7e-421d-bff0-e49f373df122" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="a4ab3b74-ce9f-43fc-bcd8-0dce046abc91" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProductStage3ProcessScrewUnscrew" ID="13b78de3-5afb-465b-b756-d687a7b15fd5">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="9689a1bf-a847-4021-bc56-4a9861b63008" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="a389ce75-4b89-4996-a34b-b2dbfd15d691" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProcessScrewUnscrewProductEVBatteryFinalProduct" ID="f85274aa-d2ea-408c-b088-463eba084df0">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="087563b0-5113-4ae8-bbf8-3e2b07a7397a" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="de55bbb1-ab1a-43f8-b924-cf859a15cd14" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProductCoverProcessInsertRemoveCover" ID="0a91f366-a4c0-460c-a7a3-bf5d318a3aa1">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="1aab1320-3db7-4db0-a0da-a1cd9dfc7b30" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="922cb1d5-2d54-4ba8-8f1c-956b17763964" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <SupportedRoleClass RefRoleClassPath="AssetAdministrationShellRoleClassLib/Asset" />
+      <SupportedRoleClass RefRoleClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Structure/ProductStructure" />
+      <RoleRequirements RefBaseRoleClassPath="CTUTestbedEVBatteryRoleClassLib/Battery" />
+    </InternalElement>
+    <InternalLink Name="InternalLink_BatteryBox_EdgeProductBatteryBoxProcessBatteryBoxInspection" RefPartnerSideA="8392596a-cc43-4bb3-9c11-c4bfea528f6f:EdgeVertexInterfaceA" RefPartnerSideB="81af6bd4-4f7f-43f2-b7d9-518022eb61ad:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_EdgeProductBatteryBoxProcessBatteryBoxInspection_BatteryBoxInspection" RefPartnerSideA="81af6bd4-4f7f-43f2-b7d9-518022eb61ad:EdgeVertexInterfaceB" RefPartnerSideB="8eb69863-9d88-4b51-ab94-f2b7320c7270:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_BatteryBoxInspection_EdgeProcessBatteryBoxInspectionProductStage0" RefPartnerSideA="8eb69863-9d88-4b51-ab94-f2b7320c7270:EdgeVertexInterfaceB" RefPartnerSideB="835228b9-2719-496a-ac26-0eb4bc596bb4:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_EdgeProcessBatteryBoxInspectionProductStage0_Stage0" RefPartnerSideA="835228b9-2719-496a-ac26-0eb4bc596bb4:EdgeVertexInterfaceB" RefPartnerSideB="710888f4-c784-4138-9714-5d13543efc76:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_Stage0_EdgeProductStage0ProcessInsertRemoveModule1" RefPartnerSideA="710888f4-c784-4138-9714-5d13543efc76:EdgeVertexInterfaceB" RefPartnerSideB="baa451a9-1d90-43b0-ad6b-4457089b7b29:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_EdgeProductStage0ProcessInsertRemoveModule1_InsertRemoveModule1" RefPartnerSideA="baa451a9-1d90-43b0-ad6b-4457089b7b29:EdgeVertexInterfaceB" RefPartnerSideB="c76abc03-dd76-40b4-aafb-97cb49cd2f9d:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_Module1_EdgeProductModule1ProcessInsertRemoveModule1" RefPartnerSideA="63d4bd18-cbed-497d-9242-15fae24fdaae:EdgeVertexInterfaceA" RefPartnerSideB="31ef4397-7e75-4cbb-80a7-c66f79a1eaab:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_EdgeProductModule1ProcessInsertRemoveModule1_InsertRemoveModule1" RefPartnerSideA="31ef4397-7e75-4cbb-80a7-c66f79a1eaab:EdgeVertexInterfaceB" RefPartnerSideB="c76abc03-dd76-40b4-aafb-97cb49cd2f9d:EdgeVertexInterfaceB" />
+    <InternalLink Name="InternalLink_Stage0_EdgeProductStage0ProcessInsertRemoveModule2" RefPartnerSideA="710888f4-c784-4138-9714-5d13543efc76:EdgeVertexInterfaceC" RefPartnerSideB="aa217c81-d668-4d0d-a771-b516f5608bcc:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_EdgeProductStage0ProcessInsertRemoveModule2_InsertRemoveModule2" RefPartnerSideA="aa217c81-d668-4d0d-a771-b516f5608bcc:EdgeVertexInterfaceB" RefPartnerSideB="b58e6c5f-9aae-4983-8cf8-ebdc2fc99229:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_Module2_EdgeProductModule2ProcessInsertRemoveModule2" RefPartnerSideA="0edefa4e-0429-4ba9-9520-09a75b9180fa:EdgeVertexInterfaceA" RefPartnerSideB="5bc40aa7-b751-4c70-b53f-835dbd7c75b0:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_EdgeProductModule2ProcessInsertRemoveModule2_InsertRemoveModule2" RefPartnerSideA="5bc40aa7-b751-4c70-b53f-835dbd7c75b0:EdgeVertexInterfaceB" RefPartnerSideB="b58e6c5f-9aae-4983-8cf8-ebdc2fc99229:EdgeVertexInterfaceB" />
+    <InternalLink Name="InternalLink_Stage0_EdgeProductStage0ProcessInsertRemoveModule3" RefPartnerSideA="710888f4-c784-4138-9714-5d13543efc76:EdgeVertexInterfaceD" RefPartnerSideB="88433891-673b-4bbb-86a9-d20774c50f26:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_EdgeProductStage0ProcessInsertRemoveModule3_InsertRemoveModule3" RefPartnerSideA="88433891-673b-4bbb-86a9-d20774c50f26:EdgeVertexInterfaceB" RefPartnerSideB="fe490088-acff-49e3-acdc-0f5a3cc04006:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_Module3_EdgeProductModule3ProcessInsertRemoveModule3" RefPartnerSideA="4077bef8-8200-4118-b7ca-378e2ddfe8b3:EdgeVertexInterfaceA" RefPartnerSideB="c7c876ec-ae25-4e1c-864b-943df619c964:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_EdgeProductModule3ProcessInsertRemoveModule3_InsertRemoveModule3" RefPartnerSideA="c7c876ec-ae25-4e1c-864b-943df619c964:EdgeVertexInterfaceB" RefPartnerSideB="fe490088-acff-49e3-acdc-0f5a3cc04006:EdgeVertexInterfaceB" />
+    <InternalLink Name="InternalLink_Stage0_EdgeProductStage0ProcessInsertRemoveModule4" RefPartnerSideA="710888f4-c784-4138-9714-5d13543efc76:EdgeVertexInterfaceE" RefPartnerSideB="83c29ee9-eccd-4743-8c9b-5b9396b4cb7f:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_EdgeProductStage0ProcessInsertRemoveModule4_InsertRemoveModule4" RefPartnerSideA="83c29ee9-eccd-4743-8c9b-5b9396b4cb7f:EdgeVertexInterfaceB" RefPartnerSideB="29aa624a-7407-44a5-94e6-2544517c049b:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_Module4_EdgeProductModule4ProcessInsertRemoveModule4" RefPartnerSideA="0b07b061-f099-4495-a144-1bc0efc56990:EdgeVertexInterfaceA" RefPartnerSideB="581048da-7181-416a-85e9-98c8bf53a006:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_EdgeProductModule4ProcessInsertRemoveModule4_InsertRemoveModule4" RefPartnerSideA="581048da-7181-416a-85e9-98c8bf53a006:EdgeVertexInterfaceB" RefPartnerSideB="29aa624a-7407-44a5-94e6-2544517c049b:EdgeVertexInterfaceB" />
+    <InternalLink Name="InternalLink_InsertRemoveModule1_EdgeProcessInsertRemoveModule1ProductStage1" RefPartnerSideA="c76abc03-dd76-40b4-aafb-97cb49cd2f9d:EdgeVertexInterfaceC" RefPartnerSideB="8fa995cb-a7d3-4cfa-abbc-d3558cd60646:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_EdgeProcessInsertRemoveModule1ProductStage1_Stage1" RefPartnerSideA="8fa995cb-a7d3-4cfa-abbc-d3558cd60646:EdgeVertexInterfaceB" RefPartnerSideB="8c86b5fe-e5a4-4e24-8b33-ce733838c4fc:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_InsertRemoveModule2_EdgeProcessInsertRemoveModule2ProductStage1" RefPartnerSideA="b58e6c5f-9aae-4983-8cf8-ebdc2fc99229:EdgeVertexInterfaceC" RefPartnerSideB="e5941197-7d33-4136-949f-7fff39010aec:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_EdgeProcessInsertRemoveModule2ProductStage1_Stage1" RefPartnerSideA="e5941197-7d33-4136-949f-7fff39010aec:EdgeVertexInterfaceB" RefPartnerSideB="8c86b5fe-e5a4-4e24-8b33-ce733838c4fc:EdgeVertexInterfaceB" />
+    <InternalLink Name="InternalLink_InsertRemoveModule3_EdgeProcessInsertRemoveModule3ProductStage1" RefPartnerSideA="fe490088-acff-49e3-acdc-0f5a3cc04006:EdgeVertexInterfaceC" RefPartnerSideB="378857b9-4ada-4c85-8c2e-4d8a72f68c20:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_EdgeProcessInsertRemoveModule3ProductStage1_Stage1" RefPartnerSideA="378857b9-4ada-4c85-8c2e-4d8a72f68c20:EdgeVertexInterfaceB" RefPartnerSideB="8c86b5fe-e5a4-4e24-8b33-ce733838c4fc:EdgeVertexInterfaceC" />
+    <InternalLink Name="InternalLink_InsertRemoveModule4_EdgeProcessInsertRemoveModule4ProductStage1" RefPartnerSideA="29aa624a-7407-44a5-94e6-2544517c049b:EdgeVertexInterfaceC" RefPartnerSideB="b03019bb-84f6-4712-b860-0ea5c3be101a:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_EdgeProcessInsertRemoveModule4ProductStage1_Stage1" RefPartnerSideA="b03019bb-84f6-4712-b860-0ea5c3be101a:EdgeVertexInterfaceB" RefPartnerSideB="8c86b5fe-e5a4-4e24-8b33-ce733838c4fc:EdgeVertexInterfaceD" />
+    <InternalLink Name="InternalLink_Stage1_EdgeProductStage1ProcessMeasureModules" RefPartnerSideA="8c86b5fe-e5a4-4e24-8b33-ce733838c4fc:EdgeVertexInterfaceE" RefPartnerSideB="0b991085-916e-4691-9eef-35e9781e3dad:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_EdgeProductStage1ProcessMeasureModules_MeasureModules" RefPartnerSideA="0b991085-916e-4691-9eef-35e9781e3dad:EdgeVertexInterfaceB" RefPartnerSideB="b0fb8d8d-ad08-49ef-9d0d-a529505ae7e9:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_MeasureModules_EdgeProcessMeasureModulesProductStage2" RefPartnerSideA="b0fb8d8d-ad08-49ef-9d0d-a529505ae7e9:EdgeVertexInterfaceB" RefPartnerSideB="053077e9-dfd9-4926-9007-08b5256021db:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_EdgeProcessMeasureModulesProductStage2_Stage2" RefPartnerSideA="053077e9-dfd9-4926-9007-08b5256021db:EdgeVertexInterfaceB" RefPartnerSideB="312e3483-dd33-4beb-a2d2-5a282fa2e49b:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_Stage2_EdgeProductStage2ProcessInsertRemoveCover" RefPartnerSideA="312e3483-dd33-4beb-a2d2-5a282fa2e49b:EdgeVertexInterfaceB" RefPartnerSideB="f34bfe68-7e07-4d1c-bf1e-e975adeceb96:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_EdgeProductStage2ProcessInsertRemoveCover_InsertRemoveCover" RefPartnerSideA="f34bfe68-7e07-4d1c-bf1e-e975adeceb96:EdgeVertexInterfaceB" RefPartnerSideB="2034d20f-22df-4e72-a13d-ec305b8e26f8:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_BatteryCover_EdgeProductCoverProcessInsertRemoveCover" RefPartnerSideA="4c85aa80-37dd-438a-ad07-288bd633d474:EdgeVertexInterfaceA" RefPartnerSideB="0a91f366-a4c0-460c-a7a3-bf5d318a3aa1:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_EdgeProductCoverProcessInsertRemoveCover_InsertRemoveCover" RefPartnerSideA="0a91f366-a4c0-460c-a7a3-bf5d318a3aa1:EdgeVertexInterfaceB" RefPartnerSideB="2034d20f-22df-4e72-a13d-ec305b8e26f8:EdgeVertexInterfaceB" />
+    <InternalLink Name="InternalLink_InsertRemoveCover_EdgeProcessInsertRemoveCoverProductStage3" RefPartnerSideA="2034d20f-22df-4e72-a13d-ec305b8e26f8:EdgeVertexInterfaceC" RefPartnerSideB="f3e33017-7382-465c-8a9f-395070df3fd6:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_EdgeProcessInsertRemoveCoverProductStage3_Stage3" RefPartnerSideA="f3e33017-7382-465c-8a9f-395070df3fd6:EdgeVertexInterfaceB" RefPartnerSideB="231c90e4-f166-4aa3-b52c-baf3906137c5:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_Stage3_EdgeProductStage3ProcessScrewUnscrew" RefPartnerSideA="231c90e4-f166-4aa3-b52c-baf3906137c5:EdgeVertexInterfaceB" RefPartnerSideB="13b78de3-5afb-465b-b756-d687a7b15fd5:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_EdgeProductStage3ProcessScrewUnscrew_ScrewUnscrew" RefPartnerSideA="13b78de3-5afb-465b-b756-d687a7b15fd5:EdgeVertexInterfaceB" RefPartnerSideB="e3b5eee3-0e4b-41ab-b583-cd1e6ad926af:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_ScrewUnscrew_EdgeProcessScrewUnscrewProductEVBatteryFinalProduct" RefPartnerSideA="e3b5eee3-0e4b-41ab-b583-cd1e6ad926af:EdgeVertexInterfaceB" RefPartnerSideB="f85274aa-d2ea-408c-b088-463eba084df0:EdgeVertexInterfaceA" />
+    <InternalLink Name="InternalLink_EdgeProcessScrewUnscrewProductEVBatteryFinalProduct_EVBatteryFinalProduct" RefPartnerSideA="f85274aa-d2ea-408c-b088-463eba084df0:EdgeVertexInterfaceB" RefPartnerSideB="314ce27a-0a82-45a9-8187-3bf75fa90890:EdgeVertexInterfaceA" />
+  </InstanceHierarchy>
+  <InterfaceClassLib Name="AssetAdministrationShellInterfaceClassLib">
+    <Description>Interface Class Library according to Details of the Asset Administration Shell V2.0.</Description>
+    <Version>1.0.0</Version>
+    <InterfaceClass Name="FileDataReference" RefBaseClassPath="AutomationMLBPRInterfaceClassLib/ExternalDataReference">
+      <Description>A FileDataReference represents the address to a File. FileDataReference is derived from the AutomationML Interface Class ExternalDataReference that is defined in AutomationML BPR_005E_ExternalDataReference_v1.0.0_2:The interface class “ExternalDataReference” shall be used in order to reference external documents out of the scope of AutomationML.</Description>
+    </InterfaceClass>
+    <InterfaceClass Name="ReferableReference" RefBaseClassPath="AutomationMLInterfaceClassLib/AutomationMLBaseInterface">
+      <Description>Reference to any other referable element of the same of any other AAS or a reference to an external object or entity. For local references inside the same Asset Administration Shell an InternalLink between two objects with this interface "ReferableReference" shall be set. In this case the attribute value has to be empty. For references between different Asset Administration Shells or external objects or entities the attribute value shall be used and no InternalLink shall be set.</Description>
+      <Attribute Name="value" AttributeDataType="xs:string">
+        <Description>Reference to any other referable element of any other AAS or a reference to an external object or entity. Note: For references to any other referable element of the same AAS InternalLinks are used and this attribute value shall be empty.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:ReferenceElement/value" />
+      </Attribute>
+    </InterfaceClass>
+  </InterfaceClassLib>
+  <InterfaceClassLib Name="AutomationMLInterfaceClassLib">
+    <Description>Standard Automation Markup Language Interface Class Library - Part 1 Content extended with Part 3 and Part 4 Content</Description>
+    <Version>2.2.2</Version>
+    <InterfaceClass Name="AutomationMLBaseInterface">
+      <InterfaceClass Name="Order" RefBaseClassPath="AutomationMLBaseInterface">
+        <Attribute Name="Direction" AttributeDataType="xs:string" />
+      </InterfaceClass>
+      <InterfaceClass Name="PortConnector" RefBaseClassPath="AutomationMLBaseInterface" />
+      <InterfaceClass Name="InterlockingConnector" RefBaseClassPath="AutomationMLBaseInterface" />
+      <InterfaceClass Name="PPRConnector" RefBaseClassPath="AutomationMLBaseInterface" />
+      <InterfaceClass Name="ExternalDataConnector" RefBaseClassPath="AutomationMLBaseInterface">
+        <Attribute Name="refURI" AttributeDataType="xs:anyURI" />
+        <InterfaceClass Name="COLLADAInterface" RefBaseClassPath="ExternalDataConnector">
+          <Attribute Name="refType" AttributeDataType="xs:string" />
+          <Attribute Name="target" AttributeDataType="xs:token" />
+        </InterfaceClass>
+        <InterfaceClass Name="PLCopenXMLInterface" RefBaseClassPath="ExternalDataConnector">
+          <InterfaceClass Name="LogicInterface" RefBaseClassPath="PLCopenXMLInterface">
+            <InterfaceClass Name="SequencingLogicInterface" RefBaseClassPath="AutomationMLInterfaceClassLib/AutomationMLBaseInterface/ExternalDataConnector/PLCopenXMLInterface/LogicInterface" />
+            <InterfaceClass Name="BehaviourLogicInterface" RefBaseClassPath="AutomationMLInterfaceClassLib/AutomationMLBaseInterface/ExternalDataConnector/PLCopenXMLInterface/LogicInterface" />
+            <InterfaceClass Name="SequencingBehaviourLogicInterface" RefBaseClassPath="AutomationMLInterfaceClassLib/AutomationMLBaseInterface/ExternalDataConnector/PLCopenXMLInterface/LogicInterface" />
+            <InterfaceClass Name="InterlockingLogicInterface" RefBaseClassPath="AutomationMLInterfaceClassLib/AutomationMLBaseInterface/ExternalDataConnector/PLCopenXMLInterface/LogicInterface" />
+          </InterfaceClass>
+          <InterfaceClass Name="LogicElementInterface" RefBaseClassPath="PLCopenXMLInterface" />
+          <InterfaceClass Name="VariableInterface" RefBaseClassPath="PLCopenXMLInterface">
+            <InterfaceClass Name="InterlockingVariableInterface" RefBaseClassPath="AutomationMLInterfaceClassLib/AutomationMLBaseInterface/ExternalDataConnector/PLCopenXMLInterface/VariableInterface">
+              <Attribute Name="SafeConditionEquals" AttributeDataType="xs:boolean">
+                <DefaultValue>true</DefaultValue>
+              </Attribute>
+            </InterfaceClass>
+          </InterfaceClass>
+        </InterfaceClass>
+      </InterfaceClass>
+      <InterfaceClass Name="Communication" RefBaseClassPath="AutomationMLBaseInterface">
+        <InterfaceClass Name="SignalInterface" RefBaseClassPath="Communication" />
+      </InterfaceClass>
+      <InterfaceClass Name="AttachmentInterface" RefBaseClassPath="AutomationMLBaseInterface" />
+    </InterfaceClass>
+  </InterfaceClassLib>
+  <InterfaceClassLib Name="AutomationMLBPRInterfaceClassLib">
+    <Description />
+    <Version>1.0.1</Version>
+    <InterfaceClass Name="ExternalDataReference" RefBaseClassPath="AutomationMLInterfaceClassLib/AutomationMLBaseInterface/ExternalDataConnector" ID="{320f7f3a-6df8-4ccd-af35-a4367b37eb7a}">
+      <Attribute Name="MIMEType" AttributeDataType="xs:string" />
+    </InterfaceClass>
+  </InterfaceClassLib>
+  <InterfaceClassLib Name="CTUTestbedEVBatteryInterfaceClassLib">
+    <Version>0</Version>
+    <InterfaceClass Name="MechanicalInterface" />
+    <InterfaceClass Name="ElectricalInterface" />
+    <InterfaceClass Name="ManipulationInterface" />
+  </InterfaceClassLib>
+  <InterfaceClassLib Name="CTUTestbedBiPANInterfaceClassLib">
+    <Version>0</Version>
+    <InterfaceClass Name="EdgeVertexInterface" />
+  </InterfaceClassLib>
+  <RoleClassLib Name="AutomationMLBaseRoleClassLib">
+    <Description>Automation Markup Language Base Role Class Library - Part 1 Content extended with Part 3 and Part 4 Content</Description>
+    <Version>2.2.2</Version>
+    <RoleClass Name="AutomationMLBaseRole">
+      <RoleClass Name="Group" RefBaseClassPath="AutomationMLBaseRole">
+        <Attribute Name="AssociatedFacet" AttributeDataType="xs:string" />
+        <RoleClass Name="InterlockingSourceGroup" RefBaseClassPath="Group" />
+        <RoleClass Name="InterlockingTargetGroup" RefBaseClassPath="Group" />
+      </RoleClass>
+      <RoleClass Name="Facet" RefBaseClassPath="AutomationMLBaseRole" />
+      <RoleClass Name="Port" RefBaseClassPath="AutomationMLBaseRole">
+        <Attribute Name="Direction" AttributeDataType="xs:string" />
+        <Attribute Name="Cardinality">
+          <Attribute Name="MinOccur" AttributeDataType="xs:unsignedInt" />
+          <Attribute Name="MaxOccur" AttributeDataType="xs:unsignedInt" />
+        </Attribute>
+        <Attribute Name="Category" AttributeDataType="xs:string" />
+        <ExternalInterface Name="ConnectionPoint" ID="9942bd9c-c19d-44e4-a197-11b9edf264e7" RefBaseClassPath="AutomationMLInterfaceClassLib/AutomationMLBaseInterface/PortConnector" />
+      </RoleClass>
+      <RoleClass Name="Resource" RefBaseClassPath="AutomationMLBaseRole" />
+      <RoleClass Name="Product" RefBaseClassPath="AutomationMLBaseRole" />
+      <RoleClass Name="Process" RefBaseClassPath="AutomationMLBaseRole" />
+      <RoleClass Name="Structure" RefBaseClassPath="AutomationMLBaseRole">
+        <RoleClass Name="ProductStructure" RefBaseClassPath="Structure" />
+        <RoleClass Name="ProcessStructure" RefBaseClassPath="Structure" />
+        <RoleClass Name="ResourceStructure" RefBaseClassPath="Structure" />
+      </RoleClass>
+      <RoleClass Name="PropertySet" RefBaseClassPath="AutomationMLBaseRole" />
+      <RoleClass Name="Frame" RefBaseClassPath="AutomationMLBaseRole" />
+      <RoleClass Name="LogicObject" RefBaseClassPath="AutomationMLBaseRole" />
+    </RoleClass>
+  </RoleClassLib>
+  <RoleClassLib Name="AutomationMLBPRRoleClassLib">
+    <Version>1.0.0</Version>
+    <RoleClass Name="ExternalData" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole">
+      <RoleClass Name="UserManual" RefBaseClassPath="AutomationMLBPRRoleClassLib/ExternalData" />
+      <RoleClass Name="BillOfMaterial" RefBaseClassPath="AutomationMLBPRRoleClassLib/ExternalData" />
+      <RoleClass Name="Construction" RefBaseClassPath="AutomationMLBPRRoleClassLib/ExternalData" />
+      <RoleClass Name="ProductDocumentation" RefBaseClassPath="AutomationMLBPRRoleClassLib/ExternalData" />
+    </RoleClass>
+  </RoleClassLib>
+  <RoleClassLib Name="AssetAdministrationShellRoleClassLib">
+    <Description>Role Class Library according to Details of the Asset Administration Shell V2.0.</Description>
+    <Version>1.0.0</Version>
+    <RoleClass Name="AssetAdministrationShell" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole">
+      <Description>An Asset Administration Shell.</Description>
+      <Attribute Name="idShort" AttributeDataType="xs:string">
+        <Description>Identifying string of the element within its name space. Constraint AASd-001: In case of a referable element not being an identifiable element this id is mandatory and used for referring to the element in its name space. Constraint AASd-002: idShort shall only feature letters, digits, underscore ("_"); starting mandatory with a letter. Constraint AASd-003: idShort shall be matched case-insensitive. Note: In case of an identifiable element idShort is optional but recommended to be defined. It can be used for unique reference in its name space and thus allows better usability and a more performant implementation. In this case it is similar to the “BrowserPath” in OPC UA.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/idShort" />
+      </Attribute>
+      <Attribute Name="category" AttributeDataType="xs:string">
+        <Description>The category is a value that gives further meta information w.r.t. to the class of the element. It affects the expected existence of attributes and the applicability of constraints.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/category" />
+      </Attribute>
+      <Attribute Name="description" AttributeDataType="xs:string">
+        <Description>Description or comments on the element. The description can be provided in several languages.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/description" />
+        <Attribute Name="aml-lang=EN" AttributeDataType="xs:string">
+          <Value />
+        </Attribute>
+        <Attribute Name="aml-lang=DE" AttributeDataType="xs:string">
+          <Value />
+        </Attribute>
+      </Attribute>
+      <Attribute Name="identification">
+        <Description>Abstract attribute class for identification. Has the subattributes id and idType.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Identifiable/identification" />
+        <Attribute Name="id" AttributeDataType="xs:string">
+          <Description>Identifier of the element. Its type is defined in idType. Id is a subproperty of identification.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Identifier/id" />
+        </Attribute>
+        <Attribute Name="idType" AttributeDataType="xs:string">
+          <Description>Type of the Identifier, e.g. IRI, IRDI etc. The supported Identifier types are defined in the enumeration “IdentifierType”. IdType is a subproperty of identification.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Identifier/idType" />
+        </Attribute>
+      </Attribute>
+      <Attribute Name="administration">
+        <Description>Abstract attribute for administration. Has the subattributes revision and version.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Identifiable/administration" />
+        <Attribute Name="revision" AttributeDataType="xs:string">
+          <Description>Revision of the element. Constraint AASd-005: A revision requires a version. This means, if there is no version there is no revision neither. Revision is a subproperty of administration.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:AdministrativeInformation/revision" />
+        </Attribute>
+        <Attribute Name="version" AttributeDataType="xs:string">
+          <Description>Version of the element. Version is a subproperty of administration.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:AdministrativeInformation/version" />
+        </Attribute>
+      </Attribute>
+      <Attribute Name="dataSpecification" AttributeDataType="xs:string">
+        <Description>Global reference to the data specification template used by the element.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:HasDataSpecification/dataSpecification" />
+      </Attribute>
+      <Attribute Name="derivedFrom" AttributeDataType="xs:string">
+        <Description>The derivedFrom attribute is used to establish a relationship between two Asset Administration Shells that are derived from each other. </Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:AssetAdministrationShell/derivedFrom" />
+      </Attribute>
+    </RoleClass>
+    <RoleClass Name="Asset" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole">
+      <Description>An Asset describes meta data of an asset that is represented by an AAS. The asset may either represent an asset type or an asset instance. The asset has a globally unique identifier plus – if needed – additional domain specific (proprietary) identifiers.</Description>
+      <Attribute Name="idShort" AttributeDataType="xs:string">
+        <Description>Identifying string of the element within its name space. Constraint AASd-001: In case of a referable element not being an identifiable element this id is mandatory and used for referring to the element in its name space. Constraint AASd-002: idShort shall only feature letters, digits, underscore ("_"); starting mandatory with a letter. Constraint AASd-003: idShort shall be matched case-insensitive. Note: In case of an identifiable element idShort is optional but recommended to be defined. It can be used for unique reference in its name space and thus allows better usability and a more performant implementation. In this case it is similar to the “BrowserPath” in OPC UA.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/idShort" />
+      </Attribute>
+      <Attribute Name="category" AttributeDataType="xs:string">
+        <Description>The category is a value that gives further meta information w.r.t. to the class of the element. It affects the expected existence of attributes and the applicability of constraints.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/category" />
+      </Attribute>
+      <Attribute Name="description" AttributeDataType="xs:string">
+        <Description>Description or comments on the element. The description can be provided in several languages.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/description" />
+        <Attribute Name="aml-lang=EN" />
+        <Attribute Name="aml-lang=DE" />
+      </Attribute>
+      <Attribute Name="identification">
+        <Description>Abstract attribute class for identification. Has the subattributes id and idType.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Identifiable/identification" />
+        <Attribute Name="id" AttributeDataType="xs:string">
+          <Description>Identifier of the element. Its type is defined in idType.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Identifier/id" />
+        </Attribute>
+        <Attribute Name="idType" AttributeDataType="xs:string">
+          <Description>Type of the Identifier, e.g. IRI, IRDI etc. The supported Identifier types are defined in the enumeration “IdentifierType”. IdType is a subproperty of identification.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Identifier/idType" />
+        </Attribute>
+      </Attribute>
+      <Attribute Name="administration">
+        <Description>Abstract attribute for administration. Has the subattributes revision and version.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Identifiable/administration" />
+        <Attribute Name="revision" AttributeDataType="xs:string">
+          <Description>Revision of the element. Constraint AASd-005: A revision requires a version. This means, if there is no version there is no revision neither. Revision is a subproperty of administration.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:AdministrativeInformation/revision" />
+        </Attribute>
+        <Attribute Name="version" AttributeDataType="xs:string">
+          <Description>Version of the element. Version is a subproperty of administration.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:AdministrativeInformation/version" />
+        </Attribute>
+      </Attribute>
+      <Attribute Name="dataSpecification" AttributeDataType="xs:string">
+        <Description>Global reference to the data specification template used by the element.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:HasDataSpecification/dataSpecification" />
+      </Attribute>
+      <Attribute Name="kind" AttributeDataType="xs:string">
+        <Description>Kind of the asset: either type or instance.</Description>
+        <DefaultValue>Instance</DefaultValue>
+        <Value>Instance</Value>
+        <RefSemantic CorrespondingAttributePath="AAS:Asset/kind" />
+        <Constraint Name="">
+          <NominalScaledType>
+            <RequiredValue>Instance</RequiredValue>
+            <RequiredValue>Type</RequiredValue>
+          </NominalScaledType>
+        </Constraint>
+      </Attribute>
+    </RoleClass>
+    <RoleClass Name="Submodel" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole">
+      <Description>A Submodel defines a specific aspect of the asset represented by the AAS. A submodel is used to structure the virtual representation and technical functionality of an Administration Shell into distinguishable parts. Each submodel refers to a well-defined domain or subject matter. Submodels can become standardized and thus become submodels types. Submodels can have different life-cycles.</Description>
+      <Attribute Name="idShort" AttributeDataType="xs:string">
+        <Description>Identifying string of the element within its name space. Constraint AASd-001: In case of a referable element not being an identifiable element this id is mandatory and used for referring to the element in its name space. Constraint AASd-002: idShort shall only feature letters, digits, underscore ("_"); starting mandatory with a letter. Constraint AASd-003: idShort shall be matched case-insensitive. Note: In case of an identifiable element idShort is optional but recommended to be defined. It can be used for unique reference in its name space and thus allows better usability and a more performant implementation. In this case it is similar to the “BrowserPath” in OPC UA.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/idShort" />
+      </Attribute>
+      <Attribute Name="category" AttributeDataType="xs:string">
+        <Description>The category is a value that gives further meta information w.r.t. to the class of the element. It affects the expected existence of attributes and the applicability of constraints.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/category" />
+      </Attribute>
+      <Attribute Name="description" AttributeDataType="xs:string">
+        <Description>Description or comments on the element. The description can be provided in several languages.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/description" />
+        <Attribute Name="aml-lang=EN" />
+        <Attribute Name="aml-lang=DE" />
+      </Attribute>
+      <Attribute Name="identification">
+        <Description>Abstract attribute class for identification. Has the subattributes id and idType.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Identifiable/identification" />
+        <Attribute Name="id" AttributeDataType="xs:string">
+          <Description>Identifier of the element. Its type is defined in idType. Id is a subproperty of identification.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Identifier/id" />
+        </Attribute>
+        <Attribute Name="idType">
+          <Description>Type of the Identifier, e.g. IRI, IRDI etc. The supported Identifier types are defined in the enumeration “IdentifierType”. IdType is a subproperty of identification.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Identifier/idType" />
+        </Attribute>
+      </Attribute>
+      <Attribute Name="administration">
+        <Description>Abstract attribute for administration. Has the subattributes revision and version.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Identifiable/administration" />
+        <Attribute Name="revision" AttributeDataType="xs:string">
+          <Description>Revision of the element. Constraint AASd-005: A revision requires a version. This means, if there is no version there is no revision neither. Revision is a subproperty of administration.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:AdministrativeInformation/revision" />
+        </Attribute>
+        <Attribute Name="version" AttributeDataType="xs:string">
+          <Description>Version of the element. Version of the element. Version is a subproperty of administration.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:AdministrativeInformation/version" />
+        </Attribute>
+      </Attribute>
+      <Attribute Name="dataSpecification" AttributeDataType="xs:string">
+        <Description>Global reference to the data specification template used by the element.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:HasDataSpecification/dataSpecification" />
+      </Attribute>
+      <Attribute Name="kind" AttributeDataType="xs:string">
+        <Description>Kind of the element: either template or instance.</Description>
+        <DefaultValue>Instance</DefaultValue>
+        <Value>Instance</Value>
+        <RefSemantic CorrespondingAttributePath="AAS:HasKind/kind" />
+        <Constraint Name="">
+          <NominalScaledType>
+            <RequiredValue>Instance</RequiredValue>
+            <RequiredValue>Type</RequiredValue>
+          </NominalScaledType>
+        </Constraint>
+      </Attribute>
+      <Attribute Name="semanticId" AttributeDataType="xs:string">
+        <Description>Description or comments on the element. The description can be provided in several languages. This attribute has the name of the label and has a value with the label written in the default language. The individual languages are modelled as child attributes. The names of the child attributes are the prefix “aml-lang=” with the expression of the language in compliance with RFC5646. At it, the values of the child attributes are the labels within the respective language.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:HasSemantics/semanticId" />
+      </Attribute>
+      <Attribute Name="qualifier:[TYPE]=[VALUE]" AttributeDataType="xs:string">
+        <Description>A qualifier is a type-value-pair that makes additional statements w.r.t. the value of the element. [TYPE] is the value of the attribute type and [VALUE] is the value of the attribute value.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Qualifiable/qualifier" />
+        <Attribute Name="type" AttributeDataType="xs:string">
+          <Description>The type describes the type of the qualifier that is applied to the element.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Qualifier/type" />
+        </Attribute>
+        <Attribute Name="value" AttributeDataType="xs:string">
+          <Description>The qualifier value is the value of the qualifier. Constraint AASd-006: if both, the value and the valueId are present then the value needs to be identical to the value of the referenced coded value in valueId.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Qualifier/value" />
+        </Attribute>
+        <Attribute Name="valueId" AttributeDataType="xs:string">
+          <Description>Reference to the global unqiue id of a coded value.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Qualifier/valueId" />
+        </Attribute>
+      </Attribute>
+    </RoleClass>
+    <RoleClass Name="SubmodelElementCollection" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole">
+      <Description>A submodel element collection is a set or list of submodel elements. </Description>
+      <Attribute Name="idShort" AttributeDataType="xs:string">
+        <Description>Identifying string of the element within its name space. Constraint AASd-001: In case of a referable element not being an identifiable element this id is mandatory and used for referring to the element in its name space. Constraint AASd-002: idShort shall only feature letters, digits, underscore ("_"); starting mandatory with a letter. Constraint AASd-003: idShort shall be matched case-insensitive. Note: In case of an identifiable element idShort is optional but recommended to be defined. It can be used for unique reference in its name space and thus allows better usability and a more performant implementation. In this case it is similar to the “BrowserPath” in OPC UA.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/idShort" />
+      </Attribute>
+      <Attribute Name="category" AttributeDataType="xs:string">
+        <Description>The category is a value that gives further meta information w.r.t. to the class of the element. It affects the expected existence of attributes and the applicability of constraints.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/category" />
+      </Attribute>
+      <Attribute Name="description" AttributeDataType="xs:string">
+        <Description>Description or comments on the element. The description can be provided in several languages.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/description" />
+        <Attribute Name="aml-lang=EN" />
+        <Attribute Name="aml-lang=DE" />
+      </Attribute>
+      <Attribute Name="dataSpecification" AttributeDataType="xs:string">
+        <Description>Global reference to the data specification template used by the element.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:HasDataSpecification/dataSpecification" />
+      </Attribute>
+      <Attribute Name="kind" AttributeDataType="xs:string">
+        <Description>Kind of the element: either template or instance.</Description>
+        <DefaultValue>Instance</DefaultValue>
+        <Value>Instance</Value>
+        <RefSemantic CorrespondingAttributePath="AAS:HasKind/kind" />
+        <Constraint Name="">
+          <NominalScaledType>
+            <RequiredValue>Instance</RequiredValue>
+            <RequiredValue>Type</RequiredValue>
+          </NominalScaledType>
+        </Constraint>
+      </Attribute>
+      <Attribute Name="semanticId" AttributeDataType="xs:string">
+        <Description>Description or comments on the element. The description can be provided in several languages. This attribute has the name of the label and has a value with the label written in the default language. The individual languages are modelled as child attributes. The names of the child attributes are the prefix “aml-lang=” with the expression of the language in compliance with RFC5646. At it, the values of the child attributes are the labels within the respective language.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:HasSemantics/semanticId" />
+      </Attribute>
+      <Attribute Name="qualifier:[TYPE]=[VALUE]" AttributeDataType="xs:string">
+        <Description>A qualifier is a type-value-pair that makes additional statements w.r.t. the value of the element. [TYPE] is the value of the attribute type and [VALUE] is the value of the attribute value.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Qualifiable/qualifier" />
+        <Attribute Name="type" AttributeDataType="xs:string">
+          <Description>The type describes the type of the qualifier that is applied to the element.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Qualifier/type" />
+        </Attribute>
+        <Attribute Name="value" AttributeDataType="xs:string">
+          <Description>The qualifier value is the value of the qualifier. Constraint AASd-006: if both, the value and the valueId are present then the value needs to be identical to the value of the referenced coded value in valueId.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Qualifier/value" />
+        </Attribute>
+        <Attribute Name="valueId" AttributeDataType="xs:string">
+          <Description>Reference to the global unqiue id of a coded value.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Qualifier/valueId" />
+        </Attribute>
+      </Attribute>
+      <Attribute Name="allowDuplicates" AttributeDataType="xs:boolean">
+        <Description>If allowDuplicates=true, then it is allowed that the collection contains the same element several times.</Description>
+        <DefaultValue>false</DefaultValue>
+        <RefSemantic CorrespondingAttributePath="AAS:SubmodulElementCollection/allowDuplicates" />
+      </Attribute>
+      <Attribute Name="ordered" AttributeDataType="xs:boolean">
+        <Description>If ordered=false, then the elements in the property collection are not ordered. If ordered=true then the elements in the collection are ordered. Default = false. Note: An ordered submodel element collection is typically implemented as an indexed array.</Description>
+        <DefaultValue>false</DefaultValue>
+        <RefSemantic CorrespondingAttributePath="AAS:SubmodulElementCollection/ordered" />
+      </Attribute>
+      <Attribute Name="value" AttributeDataType="xs:string">
+        <Description>Submodel element contained in the collection.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:SubmodulElementCollection/value" />
+      </Attribute>
+    </RoleClass>
+    <RoleClass Name="Blob" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole">
+      <Description>A BLOB is a data element that represents a file that is contained with its source code in the value attribute.</Description>
+      <Attribute Name="idShort" AttributeDataType="xs:string">
+        <Description>Identifying string of the element within its name space. Constraint AASd-001: In case of a referable element not being an identifiable element this id is mandatory and used for referring to the element in its name space. Constraint AASd-002: idShort shall only feature letters, digits, underscore ("_"); starting mandatory with a letter. Constraint AASd-003: idShort shall be matched case-insensitive. Note: In case of an identifiable element idShort is optional but recommended to be defined. It can be used for unique reference in its name space and thus allows better usability and a more performant implementation. In this case it is similar to the “BrowserPath” in OPC UA.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/idShort" />
+      </Attribute>
+      <Attribute Name="category" AttributeDataType="xs:string">
+        <Description>The category is a value that gives further meta information w.r.t. to the class of the element. It affects the expected existence of attributes and the applicability of constraints.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/category" />
+      </Attribute>
+      <Attribute Name="description" AttributeDataType="xs:string">
+        <Description>Description or comments on the element. The description can be provided in several languages.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/description" />
+        <Attribute Name="aml-lang=EN" />
+        <Attribute Name="aml-lang=DE" />
+      </Attribute>
+      <Attribute Name="dataSpecification" AttributeDataType="xs:string">
+        <Description>Global reference to the data specification template used by the element.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:HasDataSpecification/dataSpecification" />
+      </Attribute>
+      <Attribute Name="kind" AttributeDataType="xs:string">
+        <Description>Kind of the element: either template or instance.</Description>
+        <DefaultValue>Instance</DefaultValue>
+        <Value>Instance</Value>
+        <RefSemantic CorrespondingAttributePath="AAS:HasKind/kind" />
+        <Constraint Name="">
+          <NominalScaledType>
+            <RequiredValue>Instance</RequiredValue>
+            <RequiredValue>Type</RequiredValue>
+          </NominalScaledType>
+        </Constraint>
+      </Attribute>
+      <Attribute Name="semanticId" AttributeDataType="xs:string">
+        <Description>Description or comments on the element. The description can be provided in several languages. This attribute has the name of the label and has a value with the label written in the default language. The individual languages are modelled as child attributes. The names of the child attributes are the prefix “aml-lang=” with the expression of the language in compliance with RFC5646. At it, the values of the child attributes are the labels within the respective language.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:HasSemantics/semanticId" />
+      </Attribute>
+      <Attribute Name="qualifier:[TYPE]=[VALUE]" AttributeDataType="xs:string">
+        <Description>A qualifier is a type-value-pair that makes additional statements w.r.t. the value of the element. [TYPE] is the value of the attribute type and [VALUE] is the value of the attribute value.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Qualifiable/qualifier" />
+        <Attribute Name="type" AttributeDataType="xs:string">
+          <Description>The type describes the type of the qualifier that is applied to the element.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Qualifier/type" />
+        </Attribute>
+        <Attribute Name="value" AttributeDataType="xs:string">
+          <Description>The qualifier value is the value of the qualifier. Constraint AASd-006: if both, the value and the valueId are present then the value needs to be identical to the value of the referenced coded value in valueId.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Qualifier/value" />
+        </Attribute>
+        <Attribute Name="valueId" AttributeDataType="xs:string">
+          <Description>Reference to the global unqiue id of a coded value.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Qualifier/valueId" />
+        </Attribute>
+      </Attribute>
+      <Attribute Name="mimeType" AttributeDataType="xs:string">
+        <Description>Mime type of the content of the BLOB. The mime type states which file extension the file has. Valid values are e.g. “application/json”, “application/xls”, ”image/jpg”. The allowed values are defined as in RFC2046.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:Blob/mimeType" />
+      </Attribute>
+      <Attribute Name="value" AttributeDataType="xs:string">
+        <Description>The value of the BLOB instance of a blob data element. Note: In contrast to the file property the file content is stored directly as value in the Blob data element.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:Blob/value" />
+      </Attribute>
+    </RoleClass>
+    <RoleClass Name="Capability" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole">
+      <Description>A capability is the implementation-independent description of the potential of an asset to achieve a certain effect in the physical or virtual world.  </Description>
+      <Attribute Name="idShort" AttributeDataType="xs:string">
+        <Description>Identifying string of the element within its name space. Constraint AASd-001: In case of a referable element not being an identifiable element this id is mandatory and used for referring to the element in its name space. Constraint AASd-002: idShort shall only feature letters, digits, underscore ("_"); starting mandatory with a letter. Constraint AASd-003: idShort shall be matched case-insensitive. Note: In case of an identifiable element idShort is optional but recommended to be defined. It can be used for unique reference in its name space and thus allows better usability and a more performant implementation. In this case it is similar to the “BrowserPath” in OPC UA.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/idShort" />
+      </Attribute>
+      <Attribute Name="category" AttributeDataType="xs:string">
+        <Description>The category is a value that gives further meta information w.r.t. to the class of the element. It affects the expected existence of attributes and the applicability of constraints.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/category" />
+      </Attribute>
+      <Attribute Name="description" AttributeDataType="xs:string">
+        <Description>Description or comments on the element. The description can be provided in several languages.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/description" />
+        <Attribute Name="aml-lang=EN" />
+        <Attribute Name="aml-lang=DE" />
+      </Attribute>
+      <Attribute Name="dataSpecification" AttributeDataType="xs:string">
+        <Description>Global reference to the data specification template used by the element.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:HasDataSpecification/dataSpecification" />
+      </Attribute>
+      <Attribute Name="kind" AttributeDataType="xs:string">
+        <Description>Kind of the element: either template or instance.</Description>
+        <DefaultValue>Instance</DefaultValue>
+        <Value>Instance</Value>
+        <RefSemantic CorrespondingAttributePath="AAS:HasKind/kind" />
+        <Constraint Name="">
+          <NominalScaledType>
+            <RequiredValue>Instance</RequiredValue>
+            <RequiredValue>Type</RequiredValue>
+          </NominalScaledType>
+        </Constraint>
+      </Attribute>
+      <Attribute Name="semanticId" AttributeDataType="xs:string">
+        <Description>Description or comments on the element. The description can be provided in several languages. This attribute has the name of the label and has a value with the label written in the default language. The individual languages are modelled as child attributes. The names of the child attributes are the prefix “aml-lang=” with the expression of the language in compliance with RFC5646. At it, the values of the child attributes are the labels within the respective language.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:HasSemantics/semanticId" />
+      </Attribute>
+      <Attribute Name="qualifier:[TYPE]=[VALUE]" AttributeDataType="xs:string">
+        <Description>A qualifier is a type-value-pair that makes additional statements w.r.t. the value of the element. [TYPE] is the value of the attribute type and [VALUE] is the value of the attribute value.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Qualifiable/qualifier" />
+        <Attribute Name="type" AttributeDataType="xs:string">
+          <Description>The type describes the type of the qualifier that is applied to the element.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Qualifier/type" />
+        </Attribute>
+        <Attribute Name="value" AttributeDataType="xs:string">
+          <Description>The qualifier value is the value of the qualifier. Constraint AASd-006: if both, the value and the valueId are present then the value needs to be identical to the value of the referenced coded value in valueId.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Qualifier/value" />
+        </Attribute>
+        <Attribute Name="valueId" AttributeDataType="xs:string">
+          <Description>Reference to the global unqiue id of a coded value.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Qualifier/valueId" />
+        </Attribute>
+      </Attribute>
+    </RoleClass>
+    <RoleClass Name="File" RefBaseClassPath="AutomationMLBPRRoleClassLib/ExternalData">
+      <Description>A role class for a File that a data element that represents an address to a file. It is derived from the AutomationML role class ExternalData that is an role type for a document type and the base class for all document type roles. It describes different document types. ExternalData is defined in AutomationML BPR_005E_ExternalDataReference_v1.0.0_2.</Description>
+      <Attribute Name="idShort" AttributeDataType="xs:string">
+        <Description>Identifying string of the element within its name space. Constraint AASd-001: In case of a referable element not being an identifiable element this id is mandatory and used for referring to the element in its name space. Constraint AASd-002: idShort shall only feature letters, digits, underscore ("_"); starting mandatory with a letter. Constraint AASd-003: idShort shall be matched case-insensitive. Note: In case of an identifiable element idShort is optional but recommended to be defined. It can be used for unique reference in its name space and thus allows better usability and a more performant implementation. In this case it is similar to the “BrowserPath” in OPC UA.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/idShort" />
+      </Attribute>
+      <Attribute Name="category" AttributeDataType="xs:string">
+        <Description>The category is a value that gives further meta information w.r.t. to the class of the element. It affects the expected existence of attributes and the applicability of constraints.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/category" />
+      </Attribute>
+      <Attribute Name="description" AttributeDataType="xs:string">
+        <Description>Description or comments on the element. The description can be provided in several languages.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/description" />
+        <Attribute Name="aml-lang=EN" />
+        <Attribute Name="aml-lang=DE" />
+      </Attribute>
+      <Attribute Name="dataSpecification" AttributeDataType="xs:string">
+        <Description>Global reference to the data specification template used by the element.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:HasDataSpecification/dataSpecification" />
+      </Attribute>
+      <Attribute Name="kind" AttributeDataType="xs:string">
+        <Description>Kind of the element: either template or instance.</Description>
+        <DefaultValue>Instance</DefaultValue>
+        <Value>Instance</Value>
+        <RefSemantic CorrespondingAttributePath="AAS:HasKind/kind" />
+        <Constraint Name="">
+          <NominalScaledType>
+            <RequiredValue>Instance</RequiredValue>
+            <RequiredValue>Type</RequiredValue>
+          </NominalScaledType>
+        </Constraint>
+      </Attribute>
+      <Attribute Name="semanticId" AttributeDataType="xs:string">
+        <Description>Description or comments on the element. The description can be provided in several languages. This attribute has the name of the label and has a value with the label written in the default language. The individual languages are modelled as child attributes. The names of the child attributes are the prefix “aml-lang=” with the expression of the language in compliance with RFC5646. At it, the values of the child attributes are the labels within the respective language.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:HasSemantics/semanticId" />
+      </Attribute>
+      <Attribute Name="qualifier:[TYPE]=[VALUE]" AttributeDataType="xs:string">
+        <Description>A qualifier is a type-value-pair that makes additional statements w.r.t. the value of the element. [TYPE] is the value of the attribute type and [VALUE] is the value of the attribute value.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Qualifiable/qualifier" />
+        <Attribute Name="type" AttributeDataType="xs:string">
+          <Description>The type describes the type of the qualifier that is applied to the element.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Qualifier/type" />
+        </Attribute>
+        <Attribute Name="value" AttributeDataType="xs:string">
+          <Description>The qualifier value is the value of the qualifier. Constraint AASd-006: if both, the value and the valueId are present then the value needs to be identical to the value of the referenced coded value in valueId.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Qualifier/value" />
+        </Attribute>
+        <Attribute Name="valueId" AttributeDataType="xs:string">
+          <Description>Reference to the global unqiue id of a coded value.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Qualifier/valueId" />
+        </Attribute>
+      </Attribute>
+      <ExternalInterface Name="FileDataReference" ID="c7a2932e-7f90-46d3-be64-0408a927c89d" RefBaseClassPath="AssetAdministrationShellInterfaceClassLib/FileDataReference">
+        <Attribute Name="refURI" AttributeDataType="xs:anyURI">
+          <Description>The attribute refURI is an IRI that can represent an absolute or relative path to an L document. An added fragment (with #) references inside the document</Description>
+        </Attribute>
+        <Attribute Name="MIMEType" AttributeDataType="xs:string">
+          <Description>Mime type of the content of the File.</Description>
+        </Attribute>
+      </ExternalInterface>
+    </RoleClass>
+    <RoleClass Name="Property" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole">
+      <Description>A property is a data element that has a single value.</Description>
+      <Attribute Name="idShort" AttributeDataType="xs:string">
+        <Description>Identifying string of the element within its name space. Constraint AASd-001: In case of a referable element not being an identifiable element this id is mandatory and used for referring to the element in its name space. Constraint AASd-002: idShort shall only feature letters, digits, underscore ("_"); starting mandatory with a letter. Constraint AASd-003: idShort shall be matched case-insensitive. Note: In case of an identifiable element idShort is optional but recommended to be defined. It can be used for unique reference in its name space and thus allows better usability and a more performant implementation. In this case it is similar to the “BrowserPath” in OPC UA.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/idShort" />
+      </Attribute>
+      <Attribute Name="category" AttributeDataType="xs:string">
+        <Description>The category is a value that gives further meta information w.r.t. to the class of the element. It affects the expected existence of attributes and the applicability of constraints.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/category" />
+      </Attribute>
+      <Attribute Name="description" AttributeDataType="xs:string">
+        <Description>Description or comments on the element. The description can be provided in several languages.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/description" />
+        <Attribute Name="aml-lang=EN" />
+        <Attribute Name="aml-lang=DE" />
+      </Attribute>
+      <Attribute Name="dataSpecification" AttributeDataType="xs:string">
+        <Description>Global reference to the data specification template used by the element.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:HasDataSpecification/dataSpecification" />
+      </Attribute>
+      <Attribute Name="kind" AttributeDataType="xs:string">
+        <Description>Kind of the element: either template or instance.</Description>
+        <DefaultValue>Instance</DefaultValue>
+        <Value>Instance</Value>
+        <RefSemantic CorrespondingAttributePath="AAS:HasKind/kind" />
+        <Constraint Name="">
+          <NominalScaledType>
+            <RequiredValue>Instance</RequiredValue>
+            <RequiredValue>Type</RequiredValue>
+          </NominalScaledType>
+        </Constraint>
+      </Attribute>
+      <Attribute Name="semanticId" AttributeDataType="xs:string">
+        <Description>Description or comments on the element. The description can be provided in several languages. This attribute has the name of the label and has a value with the label written in the default language. The individual languages are modelled as child attributes. The names of the child attributes are the prefix “aml-lang=” with the expression of the language in compliance with RFC5646. At it, the values of the child attributes are the labels within the respective language.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:HasSemantics/semanticId" />
+      </Attribute>
+      <Attribute Name="qualifier:[TYPE]=[VALUE]" AttributeDataType="xs:string">
+        <Description>A qualifier is a type-value-pair that makes additional statements w.r.t. the value of the element. [TYPE] is the value of the attribute type and [VALUE] is the value of the attribute value.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Qualifiable/qualifier" />
+        <Attribute Name="type" AttributeDataType="xs:string">
+          <Description>The type describes the type of the qualifier that is applied to the element.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Qualifier/type" />
+        </Attribute>
+        <Attribute Name="value" AttributeDataType="xs:string">
+          <Description>The qualifier value is the value of the qualifier. Constraint AASd-006: if both, the value and the valueId are present then the value needs to be identical to the value of the referenced coded value in valueId.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Qualifier/value" />
+        </Attribute>
+        <Attribute Name="valueId" AttributeDataType="xs:string">
+          <Description>Reference to the global unqiue id of a coded value.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Qualifier/valueId" />
+        </Attribute>
+      </Attribute>
+      <Attribute Name="value" AttributeDataType="xs:string">
+        <Description>The value of the property instance. </Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Property/value" />
+      </Attribute>
+      <Attribute Name="valueId" AttributeDataType="xs:string">
+        <Description>Reference to the global unique id if a coded value.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Property/valueId" />
+      </Attribute>
+    </RoleClass>
+    <RoleClass Name="ReferenceElement" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole">
+      <Description>A reference element is a data element that defines a logical reference to another element within the same or another AAS or a reference to an external object or entity.</Description>
+      <Attribute Name="idShort" AttributeDataType="xs:string">
+        <Description>Identifying string of the element within its name space. Constraint AASd-001: In case of a referable element not being an identifiable element this id is mandatory and used for referring to the element in its name space. Constraint AASd-002: idShort shall only feature letters, digits, underscore ("_"); starting mandatory with a letter. Constraint AASd-003: idShort shall be matched case-insensitive. Note: In case of an identifiable element idShort is optional but recommended to be defined. It can be used for unique reference in its name space and thus allows better usability and a more performant implementation. In this case it is similar to the “BrowserPath” in OPC UA.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/idShort" />
+      </Attribute>
+      <Attribute Name="category" AttributeDataType="xs:string">
+        <Description>The category is a value that gives further meta information w.r.t. to the class of the element. It affects the expected existence of attributes and the applicability of constraints.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/category" />
+      </Attribute>
+      <Attribute Name="description" AttributeDataType="xs:string">
+        <Description>Description or comments on the element. The description can be provided in several languages.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/description" />
+        <Attribute Name="aml-lang=EN" />
+        <Attribute Name="aml-lang=DE" />
+      </Attribute>
+      <Attribute Name="dataSpecification" AttributeDataType="xs:string">
+        <Description>Global reference to the data specification template used by the element.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:HasDataSpecification/dataSpecification" />
+      </Attribute>
+      <Attribute Name="kind" AttributeDataType="xs:string">
+        <Description>Kind of the element: either template or instance.</Description>
+        <DefaultValue>Instance</DefaultValue>
+        <Value>Instance</Value>
+        <RefSemantic CorrespondingAttributePath="AAS:HasKind/kind" />
+        <Constraint Name="">
+          <NominalScaledType>
+            <RequiredValue>Instance</RequiredValue>
+            <RequiredValue>Type</RequiredValue>
+          </NominalScaledType>
+        </Constraint>
+      </Attribute>
+      <Attribute Name="semanticId" AttributeDataType="xs:string">
+        <Description>Description or comments on the element. The description can be provided in several languages. This attribute has the name of the label and has a value with the label written in the default language. The individual languages are modelled as child attributes. The names of the child attributes are the prefix “aml-lang=” with the expression of the language in compliance with RFC5646. At it, the values of the child attributes are the labels within the respective language.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:HasSemantics/semanticId" />
+      </Attribute>
+      <Attribute Name="qualifier:[TYPE]=[VALUE]" AttributeDataType="xs:string">
+        <Description>A qualifier is a type-value-pair that makes additional statements w.r.t. the value of the element. [TYPE] is the value of the attribute type and [VALUE] is the value of the attribute value.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Qualifiable/qualifier" />
+        <Attribute Name="type" AttributeDataType="xs:string">
+          <Description>The type describes the type of the qualifier that is applied to the element.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Qualifier/type" />
+        </Attribute>
+        <Attribute Name="value" AttributeDataType="xs:string">
+          <Description>The qualifier value is the value of the qualifier. Constraint AASd-006: if both, the value and the valueId are present then the value needs to be identical to the value of the referenced coded value in valueId.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Qualifier/value" />
+        </Attribute>
+        <Attribute Name="valueId" AttributeDataType="xs:string">
+          <Description>Reference to the global unqiue id of a coded value.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Qualifier/valueId" />
+        </Attribute>
+      </Attribute>
+      <ExternalInterface Name="ReferableReference" ID="cedd4784-8dd9-4b0d-bb16-59a82ab845da" RefBaseClassPath="AssetAdministrationShellInterfaceClassLib/ReferableReference">
+        <Attribute Name="value" AttributeDataType="xs:string">
+          <Description>Reference to any other referable element of any other AAS or a reference to an external object or entity. Note: For references to any other referable elment of the same AAS InternalLinks are used and this attribute value shall be empty.</Description>
+          <RefSemantic CorrespondingAttributePath="AAS:ReferenceElement/value" />
+        </Attribute>
+      </ExternalInterface>
+    </RoleClass>
+    <RoleClass Name="RelationshipElement" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole">
+      <Description>A relationship element is used to define a relationship between two referable elements.</Description>
+      <Attribute Name="idShort" AttributeDataType="xs:string">
+        <Description>Identifying string of the element within its name space. Constraint AASd-001: In case of a referable element not being an identifiable element this id is mandatory and used for referring to the element in its name space. Constraint AASd-002: idShort shall only feature letters, digits, underscore ("_"); starting mandatory with a letter. Constraint AASd-003: idShort shall be matched case-insensitive. Note: In case of an identifiable element idShort is optional but recommended to be defined. It can be used for unique reference in its name space and thus allows better usability and a more performant implementation. In this case it is similar to the “BrowserPath” in OPC UA.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/idShort" />
+      </Attribute>
+      <Attribute Name="category" AttributeDataType="xs:string">
+        <Description>The category is a value that gives further meta information w.r.t. to the class of the element. It affects the expected existence of attributes and the applicability of constraints.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/category" />
+      </Attribute>
+      <Attribute Name="description" AttributeDataType="xs:string">
+        <Description>Description or comments on the element. The description can be provided in several languages.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/description" />
+        <Attribute Name="aml-lang=EN" />
+        <Attribute Name="aml-lang=DE" />
+      </Attribute>
+      <Attribute Name="dataSpecification" AttributeDataType="xs:string">
+        <Description>Global reference to the data specification template used by the element.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:HasDataSpecification/dataSpecification" />
+      </Attribute>
+      <Attribute Name="kind" AttributeDataType="xs:string">
+        <Description>Kind of the element: either template or instance.</Description>
+        <DefaultValue>Instance</DefaultValue>
+        <Value>Instance</Value>
+        <RefSemantic CorrespondingAttributePath="AAS:HasKind/kind" />
+        <Constraint Name="">
+          <NominalScaledType>
+            <RequiredValue>Instance</RequiredValue>
+            <RequiredValue>Type</RequiredValue>
+          </NominalScaledType>
+        </Constraint>
+      </Attribute>
+      <Attribute Name="semanticId" AttributeDataType="xs:string">
+        <Description>Description or comments on the element. The description can be provided in several languages. This attribute has the name of the label and has a value with the label written in the default language. The individual languages are modelled as child attributes. The names of the child attributes are the prefix “aml-lang=” with the expression of the language in compliance with RFC5646. At it, the values of the child attributes are the labels within the respective language.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:HasSemantics/semanticId" />
+      </Attribute>
+      <Attribute Name="qualifier:[TYPE]=[VALUE]" AttributeDataType="xs:string">
+        <Description>A qualifier is a type-value-pair that makes additional statements w.r.t. the value of the element. [TYPE] is the value of the attribute type and [VALUE] is the value of the attribute value.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Qualifiable/qualifier" />
+        <Attribute Name="type" AttributeDataType="xs:string">
+          <Description>The type describes the type of the qualifier that is applied to the element.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Qualifier/type" />
+        </Attribute>
+        <Attribute Name="value" AttributeDataType="xs:string">
+          <Description>The qualifier value is the value of the qualifier. Constraint AASd-006: if both, the value and the valueId are present then the value needs to be identical to the value of the referenced coded value in valueId.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Qualifier/value" />
+        </Attribute>
+        <Attribute Name="valueId" AttributeDataType="xs:string">
+          <Description>Reference to the global unqiue id of a coded value.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Qualifier/valueId" />
+        </Attribute>
+      </Attribute>
+      <ExternalInterface Name="first" ID="6382c562-f165-488c-94c6-52fe0b27bb6a" RefBaseClassPath="AssetAdministrationShellInterfaceClassLib/ReferableReference">
+        <Attribute Name="value" AttributeDataType="xs:string">
+          <Description>Reference to any other referable element of any other AAS or a reference to an external object or entity. Note: For references to any other referable elment of the same AAS InternalLinks are used and this attribute value shall be empty.</Description>
+        </Attribute>
+      </ExternalInterface>
+      <ExternalInterface Name="second" ID="f05eccaf-f1f7-4c0c-8502-ba5372640814" RefBaseClassPath="AssetAdministrationShellInterfaceClassLib/ReferableReference">
+        <Attribute Name="value" AttributeDataType="xs:string">
+          <Description>Reference to any other referable element of any other AAS or a reference to an external object or entity. Note: For references to any other referable elment of the same AAS InternalLinks are used and this attribute value shall be empty.</Description>
+        </Attribute>
+      </ExternalInterface>
+    </RoleClass>
+    <RoleClass Name="AnnotatedRelationshipElement" RefBaseClassPath="AssetAdministrationShellRoleClassLib/RelationshipElement">
+      <Description>An annotated relationship element is an relationship element that can be annotated with additional data elements.</Description>
+      <Attribute Name="annotation" AttributeDataType="xs:string">
+        <Description>Annotations that hold for the relationships between the two elements.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:AnnotatedRelationshipElement/annotation" />
+      </Attribute>
+    </RoleClass>
+    <RoleClass Name="Operation" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole">
+      <Description>An operation is a submodel element with input and output variables.</Description>
+      <Attribute Name="idShort" AttributeDataType="xs:string">
+        <Description>Identifying string of the element within its name space. Constraint AASd-001: In case of a referable element not being an identifiable element this id is mandatory and used for referring to the element in its name space. Constraint AASd-002: idShort shall only feature letters, digits, underscore ("_"); starting mandatory with a letter. Constraint AASd-003: idShort shall be matched case-insensitive. Note: In case of an identifiable element idShort is optional but recommended to be defined. It can be used for unique reference in its name space and thus allows better usability and a more performant implementation. In this case it is similar to the “BrowserPath” in OPC UA.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/idShort" />
+      </Attribute>
+      <Attribute Name="category" AttributeDataType="xs:string">
+        <Description>The category is a value that gives further meta information w.r.t. to the class of the element. It affects the expected existence of attributes and the applicability of constraints.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/category" />
+      </Attribute>
+      <Attribute Name="description" AttributeDataType="xs:string">
+        <Description>Description or comments on the element. The description can be provided in several languages.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/description" />
+        <Attribute Name="aml-lang=EN" />
+        <Attribute Name="aml-lang=DE" />
+      </Attribute>
+      <Attribute Name="dataSpecification" AttributeDataType="xs:string">
+        <Description>Global reference to the data specification template used by the element.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:HasDataSpecification/dataSpecification" />
+      </Attribute>
+      <Attribute Name="kind" AttributeDataType="xs:string">
+        <Description>Kind of the element: either template or instance.</Description>
+        <DefaultValue>Instance</DefaultValue>
+        <Value>Instance</Value>
+        <RefSemantic CorrespondingAttributePath="AAS:HasKind/kind" />
+        <Constraint Name="">
+          <NominalScaledType>
+            <RequiredValue>Instance</RequiredValue>
+            <RequiredValue>Type</RequiredValue>
+          </NominalScaledType>
+        </Constraint>
+      </Attribute>
+      <Attribute Name="semanticId" AttributeDataType="xs:string">
+        <Description>Description or comments on the element. The description can be provided in several languages. This attribute has the name of the label and has a value with the label written in the default language. The individual languages are modelled as child attributes. The names of the child attributes are the prefix “aml-lang=” with the expression of the language in compliance with RFC5646. At it, the values of the child attributes are the labels within the respective language.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:HasSemantics/semanticId" />
+      </Attribute>
+      <Attribute Name="qualifier:[TYPE]=[VALUE]" AttributeDataType="xs:string">
+        <Description>A qualifier is a type-value-pair that makes additional statements w.r.t. the value of the element. [TYPE] is the value of the attribute type and [VALUE] is the value of the attribute value.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Qualifiable/qualifier" />
+        <Attribute Name="type" AttributeDataType="xs:string">
+          <Description>The type describes the type of the qualifier that is applied to the element.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Qualifier/type" />
+        </Attribute>
+        <Attribute Name="value" AttributeDataType="xs:string">
+          <Description>The qualifier value is the value of the qualifier. Constraint AASd-006: if both, the value and the valueId are present then the value needs to be identical to the value of the referenced coded value in valueId.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Qualifier/value" />
+        </Attribute>
+        <Attribute Name="valueId" AttributeDataType="xs:string">
+          <Description>Reference to the global unqiue id of a coded value.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Qualifier/valueId" />
+        </Attribute>
+      </Attribute>
+    </RoleClass>
+    <RoleClass Name="OperationInputVariables" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole">
+      <Description>The list of AAS OperationVariableIn entities. In AML, the corresponding InternalElement with this role is a child of the InternalElement with the Operation role.</Description>
+    </RoleClass>
+    <RoleClass Name="OperationOutputVariables" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole">
+      <Description>The list of AAS OperationVariableOut entities. In AML, the corresponding InternalElement with this role is a child of the InternalElement with the Operation role.</Description>
+    </RoleClass>
+    <RoleClass Name="OperationInoutputVariables" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole">
+      <Description>The list of AAS OperationVariableOut entities. In AML, the corresponding InternalElement with this role is a child of the InternalElement with the Operation role.</Description>
+    </RoleClass>
+    <RoleClass Name="View" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Group">
+      <Description>A view is a collection of referable elements w.r.t. to a specific viewpoint of one or more stakeholders.</Description>
+      <Attribute Name="idShort" AttributeDataType="xs:string">
+        <Description>Identifying string of the element within its name space. Constraint AASd-001: In case of a referable element not being an identifiable element this id is mandatory and used for referring to the element in its name space. Constraint AASd-002: idShort shall only feature letters, digits, underscore ("_"); starting mandatory with a letter. Constraint AASd-003: idShort shall be matched case-insensitive. Note: In case of an identifiable element idShort is optional but recommended to be defined. It can be used for unique reference in its name space and thus allows better usability and a more performant implementation. In this case it is similar to the “BrowserPath” in OPC UA.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/idShort" />
+      </Attribute>
+      <Attribute Name="category" AttributeDataType="xs:string">
+        <Description>The category is a value that gives further meta information w.r.t. to the class of the element. It affects the expected existence of attributes and the applicability of constraints.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/category" />
+      </Attribute>
+      <Attribute Name="description" AttributeDataType="xs:string">
+        <Description>Description or comments on the element. The description can be provided in several languages.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/description" />
+        <Attribute Name="aml-lang=EN" />
+        <Attribute Name="aml-lang=DE" />
+      </Attribute>
+      <Attribute Name="dataSpecification" AttributeDataType="xs:string">
+        <Description>Global reference to the data specification template used by the element.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:HasDataSpecification/dataSpecification" />
+      </Attribute>
+      <Attribute Name="semanticId" AttributeDataType="xs:string">
+        <Description>Description or comments on the element. The description can be provided in several languages. This attribute has the name of the label and has a value with the label written in the default language. The individual languages are modelled as child attributes. The names of the child attributes are the prefix “aml-lang=” with the expression of the language in compliance with RFC5646. At it, the values of the child attributes are the labels within the respective language.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:HasSemantics/semanticId" />
+      </Attribute>
+    </RoleClass>
+    <RoleClass Name="ConceptDictionary" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole">
+      <Description>A dictionary contains elements that can be reused.</Description>
+      <Attribute Name="idShort" AttributeDataType="xs:string">
+        <Description>Identifying string of the element within its name space. Constraint AASd-001: In case of a referable element not being an identifiable element this id is mandatory and used for referring to the element in its name space. Constraint AASd-002: idShort shall only feature letters, digits, underscore ("_"); starting mandatory with a letter. Constraint AASd-003: idShort shall be matched case-insensitive. Note: In case of an identifiable element idShort is optional but recommended to be defined. It can be used for unique reference in its name space and thus allows better usability and a more performant implementation. In this case it is similar to the “BrowserPath” in OPC UA.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/idShort" />
+      </Attribute>
+      <Attribute Name="category" AttributeDataType="xs:string">
+        <Description>The category is a value that gives further meta information w.r.t. to the class of the element. It affects the expected existence of attributes and the applicability of constraints.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/category" />
+      </Attribute>
+      <Attribute Name="description" AttributeDataType="xs:string">
+        <Description>Description or comments on the element. The description can be provided in several languages.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/description" />
+        <Attribute Name="aml-lang=EN" AttributeDataType="xs:string">
+          <Value />
+        </Attribute>
+        <Attribute Name="aml-lang=DE" AttributeDataType="xs:string">
+          <Value />
+        </Attribute>
+      </Attribute>
+    </RoleClass>
+    <RoleClass Name="ConceptDescription" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole">
+      <Description>Explanation: The semantics of a property or other elements that may have a semantic description is defined by a concept description. The description of the concept should follow a standardized schema (realized as data specification template).</Description>
+      <Attribute Name="idShort" AttributeDataType="xs:string">
+        <Description>Identifying string of the element within its name space. Constraint AASd-001: In case of a referable element not being an identifiable element this id is mandatory and used for referring to the element in its name space. Constraint AASd-002: idShort shall only feature letters, digits, underscore ("_"); starting mandatory with a letter. Constraint AASd-003: idShort shall be matched case-insensitive. Note: In case of an identifiable element idShort is optional but recommended to be defined. It can be used for unique reference in its name space and thus allows better usability and a more performant implementation. In this case it is similar to the “BrowserPath” in OPC UA.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/idShort" />
+      </Attribute>
+      <Attribute Name="category" AttributeDataType="xs:string">
+        <Description>The category is a value that gives further meta information w.r.t. to the class of the element. It affects the expected existence of attributes and the applicability of constraints.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/category" />
+      </Attribute>
+      <Attribute Name="description" AttributeDataType="xs:string">
+        <Description>Description or comments on the element. The description can be provided in several languages.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/description" />
+        <Attribute Name="aml-lang=EN" AttributeDataType="xs:string" />
+        <Attribute Name="aml-lang=DE" AttributeDataType="xs:string" />
+      </Attribute>
+      <Attribute Name="identification">
+        <Description>Abstract attribute class for identification. Has the subattributes id and idType.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Identifiable/identification" />
+        <Attribute Name="id" AttributeDataType="xs:string">
+          <Description>Identifier of the element. Its type is defined in idType. Id is a subproperty of identification.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Identifier/id" />
+        </Attribute>
+        <Attribute Name="idType" AttributeDataType="xs:string">
+          <Description>Type of the Identifier, e.g. IRI, IRDI etc. The supported Identifier types are defined in the enumeration “IdentifierType”. IdType is a subproperty of identification.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Identifier/idType" />
+        </Attribute>
+      </Attribute>
+      <Attribute Name="administration">
+        <Description>Abstract attribute for administration. Has the subattributes revision and version.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Identifiable/administration" />
+        <Attribute Name="revision" AttributeDataType="xs:string">
+          <Description>Revision of the element. Constraint AASd-005: A revision requires a version. This means, if there is no version there is no revision neither. Revision is a subproperty of administration.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:AdministrativeInformation/revision" />
+        </Attribute>
+        <Attribute Name="version" AttributeDataType="xs:string">
+          <Description>Version of the element. Version is a subproperty of administration.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:AdministrativeInformation/version" />
+        </Attribute>
+      </Attribute>
+      <Attribute Name="dataSpecification" AttributeDataType="xs:string">
+        <Description>Global reference to the data specification template used by the element.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:HasDataSpecification/dataSpecification" />
+      </Attribute>
+      <Attribute Name="isCaseOf" AttributeDataType="xs:string">
+        <Description>Global reference to an external definition the concept is compatible to or was derived from.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:ConceptDescription/isCaseOf" />
+      </Attribute>
+    </RoleClass>
+    <RoleClass Name="DataSpecification" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole">
+      <Description>Description Role class of an element that has a data specification template. A template defines the additional attributes an element may or shall have.</Description>
+      <Attribute Name="idShort" AttributeDataType="xs:string">
+        <Description>Identifying string of the element within its name space. Constraint AASd-001: In case of a referable element not being an identifiable element this id is mandatory and used for referring to the element in its name space. Constraint AASd-002: idShort shall only feature letters, digits, underscore ("_"); starting mandatory with a letter. Constraint AASd-003: idShort shall be matched case-insensitive. Note: In case of an identifiable element idShort is optional but recommended to be defined. It can be used for unique reference in its name space and thus allows better usability and a more performant implementation. In this case it is similar to the “BrowserPath” in OPC UA.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/idShort" />
+      </Attribute>
+      <Attribute Name="category" AttributeDataType="xs:string">
+        <Description>The category is a value that gives further meta information w.r.t. to the class of the element. It affects the expected existence of attributes and the applicability of constraints.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/category" />
+      </Attribute>
+      <Attribute Name="description" AttributeDataType="xs:string">
+        <Description>Description or comments on the element. The description can be provided in several languages.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/description" />
+        <Attribute Name="aml-lang=EN" AttributeDataType="xs:string">
+          <Value />
+        </Attribute>
+        <Attribute Name="aml-lang=DE" AttributeDataType="xs:string">
+          <Value />
+        </Attribute>
+      </Attribute>
+      <Attribute Name="identification">
+        <Description>Abstract attribute class for identification. Has the subattributes id and idType.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Identifiable/identification" />
+        <Attribute Name="id" AttributeDataType="xs:string">
+          <Description>Identifier of the element. Its type is defined in idType. Id is a subproperty of identification.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Identifier/id" />
+        </Attribute>
+        <Attribute Name="idType" AttributeDataType="xs:string">
+          <Description>Type of the Identifier, e.g. IRI, IRDI etc. The supported Identifier types are defined in the enumeration “IdentifierType”. IdType is a subproperty of identification.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Identifier/idType" />
+        </Attribute>
+      </Attribute>
+      <Attribute Name="administration">
+        <Description>Abstract attribute for administration. Has the subattributes revision and version.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Identifiable/administration" />
+        <Attribute Name="revision" AttributeDataType="xs:string">
+          <Description>Revision of the element. Constraint AASd-005: A revision requires a version. This means, if there is no version there is no revision neither. Revision is a subproperty of administration.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:AdministrativeInformation/revision" />
+        </Attribute>
+        <Attribute Name="version" AttributeDataType="xs:string">
+          <Description>Version of the element. Version is a subproperty of administration.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:AdministrativeInformation/version" />
+        </Attribute>
+      </Attribute>
+    </RoleClass>
+    <RoleClass Name="DataSpecificationContent" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole">
+      <Description>Content of the data specification template.</Description>
+    </RoleClass>
+    <RoleClass Name="RoleClass" />
+  </RoleClassLib>
+  <RoleClassLib Name="CTUTestbedEVBatteryRoleClassLib">
+    <Version>0</Version>
+    <RoleClass Name="Battery" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Product">
+      <Attribute Name="Attribute" AttributeDataType="xs:string" />
+      <RoleClass Name="BatteryBridges" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Product" />
+      <RoleClass Name="BatteryBlanket" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Product" />
+      <RoleClass Name="BatteryLid" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Product" />
+      <RoleClass Name="BatteryModule" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Product">
+        <ExternalInterface Name="ModuleMechanicalInterface" ID="ac3b0bf3-8bdd-4bc2-a1b6-856fb37d39a2" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/MechanicalInterface" />
+        <ExternalInterface Name="ModuleElectricalInterface" ID="5292112a-6811-4159-b60b-2a9160dc5071" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/ElectricalInterface" />
+        <ExternalInterface Name="ModuleManipulationInterface" ID="81563e5c-1162-4913-8c2e-9667ef6f016d" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/ManipulationInterface" />
+      </RoleClass>
+      <RoleClass Name="BatteryBox" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Product" />
+      <RoleClass Name="Bolt" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Product" />
+      <RoleClass Name="BatteryBMS&amp;Cables" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Product" />
+      <RoleClass Name="BatteryCoolingSystem" RefBaseClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Product" />
+    </RoleClass>
+  </RoleClassLib>
+  <RoleClassLib Name="CTUTestbedBiPANRoleClassLib">
+    <Version>0</Version>
+    <RoleClass Name="Product">
+      <ExternalInterface Name="EdgeVertexInterface" ID="42bf0f25-1d83-4b25-b936-54b7e7ca7729" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+      <RoleClass Name="ElementaryProduct">
+        <ExternalInterface Name="EdgeVertexInterface" ID="3d49609f-091b-41c5-a7c3-1fe619b4a0fd" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+      </RoleClass>
+      <RoleClass Name="SubProduct">
+        <ExternalInterface Name="EdgeVertexInterface" ID="2ecca7ac-8caf-4d03-9c09-3263cb462907" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+      </RoleClass>
+      <RoleClass Name="ProductInStage">
+        <ExternalInterface Name="EdgeVertexInterface" ID="64fe18cd-9c52-4e58-aeb3-07a5398c8b04" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+      </RoleClass>
+      <RoleClass Name="FastenerProduct">
+        <ExternalInterface Name="EdgeVertexInterface" ID="34d8f1a4-daeb-4ad2-8bea-21066d603c0d" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+      </RoleClass>
+      <RoleClass Name="FinalProduct">
+        <ExternalInterface Name="EdgeVertexInterface" ID="84b29bae-9472-4ab9-b0c3-c110c7ecf9f5" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+      </RoleClass>
+      <RoleClass Name="InitialProduct">
+        <ExternalInterface Name="EdgeVertexInterface" ID="433be243-e02c-433d-8b5e-f39ea141582b" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+      </RoleClass>
+    </RoleClass>
+    <RoleClass Name="Process">
+      <Attribute Name="ForwardOperation" AttributeDataType="xs:string" />
+      <Attribute Name="BackwardOperation" AttributeDataType="xs:string" />
+      <ExternalInterface Name="EdgeVertexInterface" ID="51af88fd-b6ad-41f5-8d54-1eeb84376b9b" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+    </RoleClass>
+    <RoleClass Name="Resource">
+      <ExternalInterface Name="EdgeVertexInterface" ID="983156e4-1481-45ba-887d-54fa07b3997c" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+      <RoleClass Name="ResourceSkill">
+        <ExternalInterface Name="EdgeVertexInterface" ID="7473b244-5a6f-450d-9d74-fb458a0ba6cf" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+      </RoleClass>
+      <RoleClass Name="ResourceCapability">
+        <RoleClass Name="RequiredResourceCapability">
+          <ExternalInterface Name="EdgeVertexInterface" ID="4b50a596-95e7-4432-94aa-53fdafd96264" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        </RoleClass>
+        <RoleClass Name="ProvidedResourceCapability">
+          <ExternalInterface Name="EdgeVertexInterface" ID="0d66d677-5d9e-4b88-b335-d527f8e21e08" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        </RoleClass>
+      </RoleClass>
+    </RoleClass>
+    <RoleClass Name="Edge">
+      <Attribute Name="ArrowA" AttributeDataType="xs:string" />
+      <Attribute Name="ArrowB" AttributeDataType="xs:string" />
+      <ExternalInterface Name="EdgeVertexInterfaceA" ID="d7aafbc1-8158-42e7-aa7f-3383dcf59ef2" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+      <ExternalInterface Name="EdgeVertexInterfaceB" ID="80d836d8-3fbf-4938-b1c1-0b1b32b37cbf" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+    </RoleClass>
+  </RoleClassLib>
+  <SystemUnitClassLib Name="CTUTestbedEVBatterySystemUnitClasses">
+    <Version>0</Version>
+    <SystemUnitClass Name="BatteryBMWi3" ID="23004700-f9f6-4651-958e-99f2814082b1">
+      <Attribute Name="idShort" AttributeDataType="xs:string">
+        <Description>Identifying string of the element within its name space. Constraint AASd-001: In case of a referable element not being an identifiable element this id is mandatory and used for referring to the element in its name space. Constraint AASd-002: idShort shall only feature letters, digits, underscore ("_"); starting mandatory with a letter. Constraint AASd-003: idShort shall be matched case-insensitive. Note: In case of an identifiable element idShort is optional but recommended to be defined. It can be used for unique reference in its name space and thus allows better usability and a more performant implementation. In this case it is similar to the “BrowserPath” in OPC UA.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/idShort" />
+      </Attribute>
+      <Attribute Name="category" AttributeDataType="xs:string">
+        <Description>The category is a value that gives further meta information w.r.t. to the class of the element. It affects the expected existence of attributes and the applicability of constraints.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/category" />
+      </Attribute>
+      <Attribute Name="description" AttributeDataType="xs:string">
+        <Description>Description or comments on the element. The description can be provided in several languages.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Referable/description" />
+        <Attribute Name="aml-lang=EN" />
+        <Attribute Name="aml-lang=DE" />
+      </Attribute>
+      <Attribute Name="identification">
+        <Description>Abstract attribute class for identification. Has the subattributes id and idType.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Identifiable/identification" />
+        <Attribute Name="id" AttributeDataType="xs:string">
+          <Description>Identifier of the element. Its type is defined in idType.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Identifier/id" />
+        </Attribute>
+        <Attribute Name="idType" AttributeDataType="xs:string">
+          <Description>Type of the Identifier, e.g. IRI, IRDI etc. The supported Identifier types are defined in the enumeration “IdentifierType”. IdType is a subproperty of identification.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:Identifier/idType" />
+        </Attribute>
+      </Attribute>
+      <Attribute Name="administration">
+        <Description>Abstract attribute for administration. Has the subattributes revision and version.</Description>
+        <RefSemantic CorrespondingAttributePath="AAS:Identifiable/administration" />
+        <Attribute Name="revision" AttributeDataType="xs:string">
+          <Description>Revision of the element. Constraint AASd-005: A revision requires a version. This means, if there is no version there is no revision neither. Revision is a subproperty of administration.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:AdministrativeInformation/revision" />
+        </Attribute>
+        <Attribute Name="version" AttributeDataType="xs:string">
+          <Description>Version of the element. Version is a subproperty of administration.</Description>
+          <Value />
+          <RefSemantic CorrespondingAttributePath="AAS:AdministrativeInformation/version" />
+        </Attribute>
+      </Attribute>
+      <Attribute Name="dataSpecification" AttributeDataType="xs:string">
+        <Description>Global reference to the data specification template used by the element.</Description>
+        <Value />
+        <RefSemantic CorrespondingAttributePath="AAS:HasDataSpecification/dataSpecification" />
+      </Attribute>
+      <Attribute Name="kind" AttributeDataType="xs:string">
+        <Description>Kind of the asset: either type or instance.</Description>
+        <DefaultValue>Instance</DefaultValue>
+        <Value>Instance</Value>
+        <RefSemantic CorrespondingAttributePath="AAS:Asset/kind" />
+        <Constraint Name="">
+          <NominalScaledType>
+            <RequiredValue>Instance</RequiredValue>
+            <RequiredValue>Type</RequiredValue>
+          </NominalScaledType>
+        </Constraint>
+      </Attribute>
+      <InternalElement Name="Module1" ID="3dffcfe9-9c6f-4d83-ae2f-2199856cdcc3">
+        <ExternalInterface Name="ModuleMechanicalInterface" ID="8d9a1289-eecb-46d3-9c83-c599304d037a" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/MechanicalInterface" />
+        <ExternalInterface Name="ModuleElectricalInterface" ID="2478494b-8c75-44af-94a0-110ae1929427" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/ElectricalInterface" />
+        <ExternalInterface Name="ModuleManipulationInterface" ID="e5668b4f-fd9d-4231-a91b-0985acdb516e" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/ManipulationInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="15401d35-3a54-433b-b4a8-2317be911bf9" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="b01cb8d1-94dd-4713-946c-f87aefabad82" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <SupportedRoleClass RefRoleClassPath="CTUTestbedEVBatteryRoleClassLib/Battery/BatteryModule" />
+        <SupportedRoleClass RefRoleClassPath="CTUTestbedEVBatteryRoleClassLib/Battery/BatteryModule" />
+        <SupportedRoleClass RefRoleClassPath="CTUTestbedBiPANRoleClassLib/Product/SubProduct" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedEVBatteryRoleClassLib/Battery/BatteryModule" />
+      </InternalElement>
+      <InternalElement Name="Module2" ID="d420b059-3e29-4642-be4d-44ebb18142f3">
+        <ExternalInterface Name="ModuleMechanicalInterface" ID="ea38c27f-d011-429f-a2b5-0241feb67bb6" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/MechanicalInterface" />
+        <ExternalInterface Name="ModuleElectricalInterface" ID="33c46575-f0b4-4c10-9494-802699ab252b" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/ElectricalInterface" />
+        <ExternalInterface Name="ModuleManipulationInterface" ID="49ffed87-3f06-40f6-b69e-6330689113f4" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/ManipulationInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="4434ed9e-22d1-4e7c-a403-aa17041cff4f" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="69288f44-076e-4ed6-86d0-1211fc0c3b6f" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <SupportedRoleClass RefRoleClassPath="CTUTestbedEVBatteryRoleClassLib/Battery/BatteryModule" />
+        <SupportedRoleClass RefRoleClassPath="CTUTestbedBiPANRoleClassLib/Product/SubProduct" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedEVBatteryRoleClassLib/Battery/BatteryModule" />
+      </InternalElement>
+      <InternalElement Name="Module3" ID="762ca528-7f33-442e-8534-a2b1625c2678">
+        <ExternalInterface Name="ModuleMechanicalInterface" ID="20c193d7-a69e-4468-b42e-9fa2fa1ebda5" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/MechanicalInterface" />
+        <ExternalInterface Name="ModuleElectricalInterface" ID="e17c4e3b-3554-4cf5-8a06-c2ca7572e89d" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/ElectricalInterface" />
+        <ExternalInterface Name="ModuleManipulationInterface" ID="e5a51926-0eee-4a32-889f-d6fd463eae74" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/ManipulationInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="54db934c-f53c-47b9-8c92-466577d0a3f1" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="f04e7628-bfbc-4d0e-a120-02fa32779ebf" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <SupportedRoleClass RefRoleClassPath="CTUTestbedEVBatteryRoleClassLib/Battery/BatteryModule" />
+        <SupportedRoleClass RefRoleClassPath="CTUTestbedBiPANRoleClassLib/Product/SubProduct" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedEVBatteryRoleClassLib/Battery/BatteryModule" />
+      </InternalElement>
+      <InternalElement Name="Module4" ID="4343544c-0ae3-4f0a-a9ef-a3c19a501fd1">
+        <ExternalInterface Name="ModuleMechanicalInterface" ID="0596b0cf-5dbc-491f-96de-fbe5743857b6" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/MechanicalInterface" />
+        <ExternalInterface Name="ModuleElectricalInterface" ID="0c5faf0b-dba0-42b8-90a6-0ae9614474b1" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/ElectricalInterface" />
+        <ExternalInterface Name="ModuleManipulationInterface" ID="06064304-cba5-4e26-b350-48e5480f7d7f" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/ManipulationInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="557ea114-fdc1-4666-b9fa-3c3111451c86" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="bfbbb098-7dd5-4ce5-8d27-47d884beab7d" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <SupportedRoleClass RefRoleClassPath="CTUTestbedEVBatteryRoleClassLib/Battery/BatteryModule" />
+        <SupportedRoleClass RefRoleClassPath="CTUTestbedBiPANRoleClassLib/Product/SubProduct" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedEVBatteryRoleClassLib/Battery/BatteryModule" />
+      </InternalElement>
+      <InternalElement Name="BatteryBox" ID="330ae8d6-393e-4037-8707-74fca72a8dba">
+        <ExternalInterface Name="BoltLidInterface1" ID="d9c3efb7-ce62-48f2-9012-4a8dc180c6d9" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/MechanicalInterface" />
+        <ExternalInterface Name="BoltLidInterface2" ID="dd39e6d1-95e7-4a25-b825-b37b45eeb47e" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/MechanicalInterface" />
+        <ExternalInterface Name="BoltLidInterface3" ID="755ba76c-c4f8-4bdf-8107-5035231285d6" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/MechanicalInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="1185323c-e0ec-4c79-9823-69502bc824f9" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="3410382b-cdad-4ef9-a31c-df62f19bfe4d" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <SupportedRoleClass RefRoleClassPath="CTUTestbedBiPANRoleClassLib/Product/ElementaryProduct" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedEVBatteryRoleClassLib/Battery/BatteryBox" />
+      </InternalElement>
+      <InternalElement Name="BatteryCover" ID="6eae3b57-42e7-461c-9e24-5b9f88659ba0">
+        <ExternalInterface Name="BoltInterface" ID="0f12a9af-42f8-403b-b8c4-1875c9a8d9fd" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/MechanicalInterface">
+          <Attribute Name="Coordinates" AttributeDataType="xs:string">
+            <Attribute Name="X" AttributeDataType="xs:string" />
+            <Attribute Name="Y" AttributeDataType="xs:string" />
+            <Attribute Name="Z" AttributeDataType="xs:string" />
+          </Attribute>
+        </ExternalInterface>
+        <ExternalInterface Name="ManipulationInterface" ID="b8a5ad7b-2f57-4cea-b66a-d61ec83d1686" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/ManipulationInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="7accc727-a5ec-4803-bab0-04c767d6462b" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="2c3606e1-3420-4f80-80d1-504349a30ad8" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedEVBatteryRoleClassLib/Battery/BatteryLid" />
+      </InternalElement>
+      <InternalElement Name="InsertRemoveModule1" ID="332d474f-4eff-43f9-8d29-9a61a141b5ae">
+        <Attribute Name="ForwardOperation" AttributeDataType="xs:string">
+          <Value>Insert</Value>
+        </Attribute>
+        <Attribute Name="BackwardOperation" AttributeDataType="xs:string">
+          <Value>Remove</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="d29f3507-7240-40d3-b1f5-36ad0a1860f8" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="9a4308b3-c492-4a9b-a303-8e6a6a8409fc" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceC" ID="a49029a4-3bdc-4fd7-aa3d-6ee051e9fbe3" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Process">
+          <Attribute Name="ForwardOperation" AttributeDataType="xs:string" />
+          <Attribute Name="BackwardOperation" AttributeDataType="xs:string" />
+        </RoleRequirements>
+      </InternalElement>
+      <InternalElement Name="InsertRemoveModule2" ID="4298f456-af51-4384-9aa4-9469f32df44d">
+        <Attribute Name="ForwardOperation" AttributeDataType="xs:string" />
+        <Attribute Name="BackwardOperation" AttributeDataType="xs:string" />
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="6cb66844-c6e5-4335-839e-f1f04641d056" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="b3be1c90-d64f-4956-bc5f-00b5ef9a647c" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceC" ID="a6680693-182f-49b4-b575-74b4a7d00167" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Process" />
+      </InternalElement>
+      <InternalElement Name="Stage0" ID="f896299d-8416-4eff-8b6f-86c138a51c2c">
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="2f70750f-3a60-402e-a106-584e9b3bb73a" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="1f3d04b6-3341-4f62-aa73-bd1cda9babd3" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceC" ID="9a9ef855-e700-4287-801f-69a3b9ecc91f" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceD" ID="a38fa26b-1aac-4391-9a41-f765cd7afedb" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceE" ID="f08c5fd0-e4ba-4be8-b213-4ef5f52f689b" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Product/ProductInStage" />
+      </InternalElement>
+      <InternalElement Name="Stage1" ID="3834f8f7-c101-4f82-b41c-68a07fdef7d4">
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="b99b85c4-a846-4973-af54-a73874e498c0" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="278688d1-6573-4907-a3e8-9d1a138448a3" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceC" ID="43c1fc1d-50cb-45d4-922d-207e0e4f99ed" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceD" ID="0bcaceca-c4c3-4e0c-a5b2-d2a4134212e6" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceE" ID="81d8ae39-7dbd-4822-bc88-370dafac2846" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Product/ProductInStage" />
+      </InternalElement>
+      <InternalElement Name="Stage2" ID="078f91cc-1077-48f2-8870-6fe24a7fda15">
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="ddfb938e-8509-4979-a36c-a329e367e5fd" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="8bafce4a-d999-4c43-ab04-c6a58464c27d" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Product/ProductInStage" />
+      </InternalElement>
+      <InternalElement Name="Stage3" ID="1fdec45d-408f-4852-b51e-47769d755cd3">
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="0d814049-f138-4167-8d47-50cd50f1bf81" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="cfb8678e-8412-4f72-897e-69bce5978cca" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Product/ProductInStage" />
+      </InternalElement>
+      <InternalElement Name="Bolts" ID="922fe280-6ab7-40a5-9d1d-a9ed5dd156be">
+        <InternalElement Name="Bolt1" ID="609127c0-ef11-4100-85a2-603bd7e5fad1">
+          <Attribute Name="TypeScrew" AttributeDataType="xs:string" />
+          <Attribute Name="TypeHead" AttributeDataType="xs:string" />
+          <Attribute Name="Torque" AttributeDataType="xs:string" />
+          <ExternalInterface Name="JointTop" ID="bb360f7b-a28f-4093-ae36-6c42f15a669c" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/MechanicalInterface" />
+          <ExternalInterface Name="JointDown" ID="6cf79eb0-6a18-4200-9f2b-3a6570349e6e" RefBaseClassPath="CTUTestbedEVBatteryInterfaceClassLib/MechanicalInterface" />
+          <ExternalInterface Name="EdgeVertexInterface" ID="6d6e298d-79c8-428f-91c3-14eb77dcacc4" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+          <SupportedRoleClass RefRoleClassPath="CTUTestbedBiPANRoleClassLib/Product/FastenerProduct" />
+          <RoleRequirements RefBaseRoleClassPath="CTUTestbedEVBatteryRoleClassLib/Battery/Bolt" />
+        </InternalElement>
+      </InternalElement>
+      <InternalElement Name="BatteryBoxInspection" ID="38a8ef0c-ef07-4cbb-8df3-dfdfde3953bf">
+        <Attribute Name="ForwardOperation" AttributeDataType="xs:string" />
+        <Attribute Name="BackwardOperation" AttributeDataType="xs:string" />
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="78ba9764-469a-4e14-acca-f5e414f2c1f1" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="8e02c72d-94bd-45d2-9b3d-826d7db7c77b" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Process" />
+      </InternalElement>
+      <InternalElement Name="InsertRemoveModule3" ID="98ffca09-5f53-484f-a8bb-e3c8b669b390">
+        <Attribute Name="ForwardOperation" AttributeDataType="xs:string" />
+        <Attribute Name="BackwardOperation" AttributeDataType="xs:string" />
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="f36fda93-e448-4f61-bc48-dc3b72280c7f" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="3b1c74f1-1c7f-4dda-9e4e-ac4f76bb85e5" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceC" ID="e5667a7b-1de8-4fd4-aec7-4127eaa23d15" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Process" />
+      </InternalElement>
+      <InternalElement Name="InsertRemoveModule4" ID="751c6a38-47f3-4b90-86ff-54e5d9339d92">
+        <Attribute Name="ForwardOperation" AttributeDataType="xs:string" />
+        <Attribute Name="BackwardOperation" AttributeDataType="xs:string" />
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="f06e26bf-403d-4535-a004-5452bac53101" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="55fd3ece-d9ec-4f9b-89f4-bb6d51387c65" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceC" ID="0c5f8da7-0fa5-48ba-8547-a5663fbe3d93" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Process" />
+      </InternalElement>
+      <InternalElement Name="MeasureModules" ID="c886c3f3-bb55-4965-b79c-1253ad85bd17">
+        <Attribute Name="ForwardOperation" AttributeDataType="xs:string" />
+        <Attribute Name="BackwardOperation" AttributeDataType="xs:string" />
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="5b7c5071-ec12-4c17-8b92-717e77055575" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="65ddf1a2-1a0c-46c9-9f5a-6caaebf0814b" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Process" />
+      </InternalElement>
+      <InternalElement Name="InsertRemoveCover" ID="37c10d1f-deb7-4041-a82c-49fe71dd1161">
+        <Attribute Name="ForwardOperation" AttributeDataType="xs:string" />
+        <Attribute Name="BackwardOperation" AttributeDataType="xs:string" />
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="e02c3316-6994-47eb-a1da-83652a5495a8" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="5bd7b129-90c6-49f6-97dd-e313c73f40c3" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceC" ID="af5eafd9-6d2c-4766-a616-b2fb9e6555e8" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Process" />
+      </InternalElement>
+      <InternalElement Name="ScrewUnscrew" ID="c78bd993-bdb3-45d3-9900-bb696500310b">
+        <Attribute Name="ForwardOperation" AttributeDataType="xs:string" />
+        <Attribute Name="BackwardOperation" AttributeDataType="xs:string" />
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="c91c087f-3028-44a7-bce7-e1aa2084d591" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="80a4a489-161e-437c-93e4-9724a7020233" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Process" />
+      </InternalElement>
+      <InternalElement Name="EVBatteryFinalProduct" ID="748238b5-a568-404e-9c6c-f91c651083af">
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="4a382c1e-06b1-4d28-9ac1-a78293a03bec" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="5270b6de-d2d9-4aed-8141-d54e7c17f215" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Product/FinalProduct" />
+      </InternalElement>
+      <InternalElement Name="EdgeProductBatteryBoxProcessBatteryBoxInspection" ID="18c7298c-c2ee-4edc-ae94-a1d580e432ad">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="b21cd310-b44f-471b-be74-81f25abf1673" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="82ad9ad6-5740-48d2-8d6c-5e0befa741c4" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProcessBatteryBoxInspectionProductStage0" ID="7443b69c-6589-4ff9-ac0c-bd51fef63ec7">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="452e236f-e868-4ea1-8ec0-1bc6ab47597f" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="81be19a6-974d-4c96-817e-f8282ef7d578" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProductStage0ProcessInsertRemoveModule1" ID="87235b1f-7ee2-47dc-9d1f-82c22845ef40">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="ae5ef55d-ff4e-4ef1-9a14-649065c39c90" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="77433078-4e0b-45f6-9e69-8297b13afa7b" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProductStage0ProcessInsertRemoveModule2" ID="4229cd6f-0b25-4712-a364-80702012a6d5">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="216a44a0-1b44-45e3-83e0-0cbe6a9b322d" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="fcfe4b84-d271-4592-b2c9-54d249aa1964" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProductStage0ProcessInsertRemoveModule3" ID="f177115f-589d-45a4-be13-c2c190378af6">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="bf7eb0f1-5bc2-4694-9799-2178680062fd" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="1d588f90-7b24-49b9-8dea-1d472f3a3614" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProductStage0ProcessInsertRemoveModule4" ID="48a765d3-32fd-4dc0-b6fe-42503afae925">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="7762c403-05dd-4066-a4d6-b94ad3b40884" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="75dd3351-84c5-4581-a0ba-6c98bd342a74" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProductModule1ProcessInsertRemoveModule1" ID="9134908d-bdbe-471b-b395-b03a7fcfae55">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="8888edb3-0798-4f12-9baa-2c38dc49916d" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="e79fda63-3385-479f-8d74-3fb45cb758fa" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProductModule2ProcessInsertRemoveModule2" ID="c9be9542-7ec8-497e-94a7-0596e5e698d7">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="c5b4af91-1160-4ccc-895c-13987c885485" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="ea2c2145-8f69-4947-b0e1-ca63cf986fce" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProductModule3ProcessInsertRemoveModule3" ID="856df32b-1a36-43f3-8acc-d9a0239a2c03">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="895fb30b-76b3-4cf2-b0e9-18f09d146ace" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="cba3e303-74b5-4030-8efa-af3f331b76f6" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProductModule4ProcessInsertRemoveModule4" ID="31b85e0f-af98-4965-b1f5-b4278f9dcbc4">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="efa17725-78ef-401c-a09a-708193e73988" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="6e6f415b-75f0-47b0-9918-9d860a667bd6" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProcessInsertRemoveModule1ProductStage1" ID="b60ea162-3609-42c4-8794-710c476ae2a4">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="59592de2-ce15-4a9b-8ba7-e94a627cffe9" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="7472a189-aa92-4e40-879d-cca38b30ce38" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProcessInsertRemoveModule2ProductStage1" ID="b4dc5909-f36b-41dd-98aa-d3909ff12e7c">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="18eb07bf-f5da-4be5-abd0-a5eb1e92533a" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="384dee5c-886b-4161-a296-8cfc2e8cdf9e" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProcessInsertRemoveModule3ProductStage1" ID="642975f6-566c-4612-8340-fc14defa116d">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="a2c9d5ee-9990-476d-9775-434942797a1f" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="3b065497-2f7b-48d5-8ab2-89b69c2b5ba1" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProcessInsertRemoveModule4ProductStage1" ID="ab7af30e-6a1c-42e4-9c05-e89e5ef7084e">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="cbad5de7-5204-487a-8acf-3cf8f0abfcfb" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="dabe9169-533d-45cb-a189-a6be6f45e122" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProductStage1ProcessMeasureModules" ID="39dd2d85-cf8b-4612-a121-aee5bc7e32d1">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="987f9149-b143-4fbd-9260-4886db958fba" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="1b8e8558-8bb2-47d1-8e4c-07e7868f3dc8" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProcessMeasureModulesProductStage2" ID="3b091bfa-3b56-4a86-8cd7-bfb264a5f2b9">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="83a67b52-37c7-4591-bae0-6323fc32dc6f" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="72f2f694-0479-4402-a274-4b211b6cd3f6" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProductStage2ProcessInsertRemoveCover" ID="d1fe16b6-1741-4fc4-ab4c-29062d545530">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="9bd056c5-3d6d-4fd2-a1f1-cb23ed9410a2" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="f43365a7-e3da-4999-9584-5e1a024b14f1" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProcessInsertRemoveCoverProductStage3" ID="e1500729-54ae-46ef-9eb1-f4f94f215305">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="d8326e86-682b-4d27-898e-0812fbc25f47" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="17f6b953-d3c3-4861-8a97-ae59eef01c00" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProductStage3ProcessScrewUnscrew" ID="bcda91d5-80bc-4bb9-b9fd-62a2511e91c3">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="7000710a-6456-48f2-9436-6458b60ccac7" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="28186634-5392-4c53-b74b-61a9ef4bfc36" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProcessScrewUnscrewProductEVBatteryFinalProduct" ID="45559c55-97e2-4389-af25-c42bc0023b0b">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="254a2c6b-c6b5-4ab5-8583-dd8321aee470" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="626cc9a4-a2f5-4311-8fab-5925152de989" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <InternalElement Name="EdgeProductCoverProcessInsertRemoveCover" ID="7f7ebfb3-abc6-4c04-897f-f8a4312b4cfd">
+        <Attribute Name="ArrowA" AttributeDataType="xs:string">
+          <Value>FullArrow</Value>
+        </Attribute>
+        <Attribute Name="ArrowB" AttributeDataType="xs:string">
+          <Value>OpenArrow</Value>
+        </Attribute>
+        <ExternalInterface Name="EdgeVertexInterfaceA" ID="606c792d-0f01-48fb-9ed0-093d046fd29d" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <ExternalInterface Name="EdgeVertexInterfaceB" ID="762aa042-291c-4da3-813d-686b22e17850" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Edge" />
+      </InternalElement>
+      <SupportedRoleClass RefRoleClassPath="CTUTestbedEVBatteryRoleClassLib/Battery" />
+      <SupportedRoleClass RefRoleClassPath="AssetAdministrationShellRoleClassLib/Asset" />
+      <SupportedRoleClass RefRoleClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Structure/ProductStructure" />
+    </SystemUnitClass>
+  </SystemUnitClassLib>
+</CAEXFile>

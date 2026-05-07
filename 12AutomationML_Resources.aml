@@ -1,0 +1,1132 @@
+<CAEXFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.dke.de/CAEX" SchemaVersion="3.0" FileName="03AutomationML_Resources.aml" xsi:schemaLocation="http://www.dke.de/CAEX CAEX_ClassModel_V.3.0.xsd">
+  <AdditionalInformation AutomationMLVersion="2.0" />
+  <SuperiorStandardVersion>AutomationML 2.10</SuperiorStandardVersion>
+  <SourceDocumentInformation OriginName="Production Cockpit" OriginID="916578CA-FE0D-474E-A4FC-9E1719892369" OriginVersion="1.0.0" LastWritingDateTime="2026-04-07T12:00:00.0000000+01:00" OriginVendor="CTU Prague" OriginVendorURL="www.ctu.cz" OriginRelease="1.0.0" OriginProjectTitle="EV Battery Testbed" OriginProjectID="PyMDPO" />
+  <InstanceHierarchy Name="Testbed">
+    <Version>0</Version>
+    <InternalElement Name="TestbedSystem" ID="bd17bf77-0103-4f4d-817c-5b0b99e64c50">
+
+      <!-- ============================================================ -->
+      <!-- CoverHandlingWorkcell                                        -->
+      <!-- ============================================================ -->
+      <InternalElement Name="CoverHandlingWorkcell" ID="4f7c0a04-b678-49fb-8cef-e307e1564d03">
+        <InternalElement Name="Robot1" ID="0d1ed178-a29a-4ba8-aeb5-e3f9a3a58bf8">
+          <ExternalInterface Name="DependencyInterface1" ID="d0d3e32f-6331-4d4f-b067-c419c599c553" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+          <ExternalInterface Name="DependencyInterface2" ID="b0e4409e-1973-4198-b113-9bde62bc596d" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+        </InternalElement>
+        <InternalElement Name="Gripper1_1" ID="0d4b3390-62bf-45ee-8478-65a42b4d945a">
+          <ExternalInterface Name="DependencyInterface1" ID="32c5af49-4fd2-4cbb-984f-13622551ccb7" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+          <ExternalInterface Name="DependencyInterface2" ID="d01539b0-af3a-4ed6-8e2c-e63cafc9e28e" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+        </InternalElement>
+        <InternalElement Name="ScrewDriver1_1" ID="804b4e1e-ec19-423d-b96d-3c60353b695b">
+          <ExternalInterface Name="DependencyInterface1" ID="bd0f2639-6dc2-4b11-8134-11f73091ac80" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+          <ExternalInterface Name="DependencyInterface2" ID="7db12169-f8d1-499b-87b9-30d01e067555" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+        </InternalElement>
+        <InternalElement Name="ProvidedCapabilityInsertCoverRemoveCover" ID="6b1cf0a3-b71f-4bfa-8f54-c71ff17d7437">
+          <Attribute Name="ExpectedDuration" AttributeDataType="xs:string">
+            <Value>5</Value>
+          </Attribute>
+          <Attribute Name="Cost" AttributeDataType="xs:string">
+            <Value>5</Value>
+          </Attribute>
+          <Attribute Name="Skill" AttributeDataType="xs:string">
+            <Value>RemoveCover</Value>
+          </Attribute>
+          <Attribute Name="OPCUA_SkillTrigger">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcCHW"."SkillInsertRemoveCover"."Trigger"</Value>
+            </Attribute>
+            <Attribute Name="TriggerValue" AttributeDataType="xs:int">
+              <Value>1</Value>
+            </Attribute>
+          </Attribute>
+          <Attribute Name="OPCUA_SkillStatus">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcCHW"."SkillInsertRemoveCover"."Status"</Value>
+            </Attribute>
+            <Attribute Name="IdleValue" AttributeDataType="xs:int">
+              <Value>0</Value>
+            </Attribute>
+            <Attribute Name="RunningValue" AttributeDataType="xs:int">
+              <Value>1</Value>
+            </Attribute>
+            <Attribute Name="DoneValue" AttributeDataType="xs:int">
+              <Value>2</Value>
+            </Attribute>
+            <Attribute Name="ErrorValue" AttributeDataType="xs:int">
+              <Value>3</Value>
+            </Attribute>
+          </Attribute>
+          <ExternalInterface Name="DependencyInterface1" ID="094afd04-f743-45d1-9334-bd37a6a20d24" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+          <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Resource/ResourceCapability/ProvidedResourceCapability" />
+        </InternalElement>
+        <InternalElement Name="ProvidedCapabilityScrewUnscrew" ID="1abd0c5a-518a-4993-8f53-5322e2dd6b0a">
+          <Attribute Name="ExpectedDuration" AttributeDataType="xs:string">
+            <Value>10</Value>
+          </Attribute>
+          <Attribute Name="Cost" AttributeDataType="xs:string">
+            <Value>10</Value>
+          </Attribute>
+          <Attribute Name="Skill" AttributeDataType="xs:string">
+            <Value>Unscrew</Value>
+          </Attribute>
+          <Attribute Name="OPCUA_SkillTrigger">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcCHW"."SkillScrewUnscrew"."Trigger"</Value>
+            </Attribute>
+            <Attribute Name="TriggerValue" AttributeDataType="xs:int">
+              <Value>1</Value>
+            </Attribute>
+          </Attribute>
+          <Attribute Name="OPCUA_SkillStatus">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcCHW"."SkillScrewUnscrew"."Status"</Value>
+            </Attribute>
+            <Attribute Name="IdleValue" AttributeDataType="xs:int">
+              <Value>0</Value>
+            </Attribute>
+            <Attribute Name="RunningValue" AttributeDataType="xs:int">
+              <Value>1</Value>
+            </Attribute>
+            <Attribute Name="DoneValue" AttributeDataType="xs:int">
+              <Value>2</Value>
+            </Attribute>
+            <Attribute Name="ErrorValue" AttributeDataType="xs:int">
+              <Value>3</Value>
+            </Attribute>
+          </Attribute>
+          <ExternalInterface Name="DependencyInterface1" ID="3335680f-bf6a-4202-a795-40ae3af1b6dc" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+          <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Resource/ResourceCapability/ProvidedResourceCapability" />
+        </InternalElement>
+        <InternalLink Name="IL_CHW1_CapInsertRemoveCover_Gripper1_1" RefPartnerSideA="094afd04-f743-45d1-9334-bd37a6a20d24" RefPartnerSideB="32c5af49-4fd2-4cbb-984f-13622551ccb7" />
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Resource" />
+      </InternalElement>
+
+      <!-- ============================================================ -->
+      <!-- ModuleDiagnosticWorkcell                                     -->
+      <!-- ============================================================ -->
+      <InternalElement Name="ModuleDiagnosticWorkcell" ID="6f645a5d-efbc-4ad1-8778-e406d5effc9e">
+        <InternalElement Name="Robot2" ID="9df256e1-1e90-40a7-ab80-2f9a319fa54b">
+          <ExternalInterface Name="DependencyInterface1" ID="670f9359-c7b3-4bff-80da-2fc483c02f32" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+        </InternalElement>
+        <InternalElement Name="DiagnosticTool" ID="8201157f-4cf8-40aa-9060-b635bbece1fa">
+          <ExternalInterface Name="DependencyInterface1" ID="503bceec-48f2-4ba9-ab1d-6a44bbf24c60" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+          <ExternalInterface Name="DependencyInterface2" ID="dea39acb-0e88-489d-8396-58c8b8357cc0" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+        </InternalElement>
+        <InternalElement Name="ProvidedCapabilityMeasureModules" ID="c09ed7c7-516a-4cd3-8e1f-0e9bad5987d1">
+          <Attribute Name="ExpectedDuration" AttributeDataType="xs:string">
+            <Value>15</Value>
+          </Attribute>
+          <Attribute Name="Cost" AttributeDataType="xs:string">
+            <Value>15</Value>
+          </Attribute>
+          <Attribute Name="Skill" AttributeDataType="xs:string">
+            <Value>MeasureModules</Value>
+          </Attribute>
+          <Attribute Name="OPCUA_SkillTrigger">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcMDW"."SkillMeasureModules"."Trigger"</Value>
+            </Attribute>
+            <Attribute Name="TriggerValue" AttributeDataType="xs:int">
+              <Value>1</Value>
+            </Attribute>
+          </Attribute>
+          <Attribute Name="OPCUA_SkillStatus">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcMDW"."SkillMeasureModules"."Status"</Value>
+            </Attribute>
+            <Attribute Name="IdleValue" AttributeDataType="xs:int">
+              <Value>0</Value>
+            </Attribute>
+            <Attribute Name="RunningValue" AttributeDataType="xs:int">
+              <Value>1</Value>
+            </Attribute>
+            <Attribute Name="DoneValue" AttributeDataType="xs:int">
+              <Value>2</Value>
+            </Attribute>
+            <Attribute Name="ErrorValue" AttributeDataType="xs:int">
+              <Value>3</Value>
+            </Attribute>
+          </Attribute>
+          <ExternalInterface Name="DependencyInterface1" ID="dd4fc358-90d4-4381-8125-3b8e56321b62" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+          <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Resource/ResourceCapability/ProvidedResourceCapability" />
+        </InternalElement>
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Resource" />
+      </InternalElement>
+
+      <!-- ============================================================ -->
+      <!-- ModuleHandlingWorkcell                                       -->
+      <!-- ============================================================ -->
+      <InternalElement Name="ModuleHandlingWorkcell" ID="6d524ddb-0867-4f27-ba4d-cdb657f21cc9">
+        <InternalElement Name="Robot3" ID="b6cdeb4b-61d7-4fee-87e4-24ee90e8570e">
+          <ExternalInterface Name="DependencyInterface1" ID="707d922a-f7bb-4d24-b7b7-af7d5595f8ad" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+          <ExternalInterface Name="DependencyInterface2" ID="467c0ad7-9fe8-4541-9038-ad8046062b77" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+        </InternalElement>
+        <InternalElement Name="Gripper3_1" ID="4a3b4473-88e7-4e0b-be33-75efb85f759a">
+          <ExternalInterface Name="DependencyInterface1" ID="987554a7-02f4-4aa1-88ab-1e3a28d61603" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+          <ExternalInterface Name="DependencyInterface2" ID="d9f9cf83-0ec2-4919-a301-8a8555a5d5c7" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+        </InternalElement>
+        <InternalElement Name="ScrewDriver3_1" ID="8cf7131d-bf1c-403d-bc9b-9d43ae25c388">
+          <ExternalInterface Name="DependencyInterface1" ID="08bcc82e-0f35-4bd3-9802-bafe4993d4c2" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+          <ExternalInterface Name="DependencyInterface2" ID="0b6889f5-aef2-4790-9d12-c439a3fe5bd4" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+        </InternalElement>
+        <InternalElement Name="ProvidedCapabilityInsertModuleRemoveModule" ID="06d8438a-c67c-41c8-8386-cd228a908a24">
+          <Attribute Name="ExpectedDuration" AttributeDataType="xs:string">
+            <Value>5</Value>
+          </Attribute>
+          <Attribute Name="Cost" AttributeDataType="xs:string">
+            <Value>5</Value>
+          </Attribute>
+          <Attribute Name="Skill" AttributeDataType="xs:string">
+            <Value>RemoveModule</Value>
+          </Attribute>
+          <Attribute Name="OPCUA_SkillTrigger">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcMHW"."SkillInsertRemoveModule"."Trigger"</Value>
+            </Attribute>
+            <Attribute Name="TriggerValue" AttributeDataType="xs:int">
+              <Value>1</Value>
+            </Attribute>
+          </Attribute>
+          <Attribute Name="OPCUA_SkillStatus">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcMHW"."SkillInsertRemoveModule"."Status"</Value>
+            </Attribute>
+            <Attribute Name="IdleValue" AttributeDataType="xs:int">
+              <Value>0</Value>
+            </Attribute>
+            <Attribute Name="RunningValue" AttributeDataType="xs:int">
+              <Value>1</Value>
+            </Attribute>
+            <Attribute Name="DoneValue" AttributeDataType="xs:int">
+              <Value>2</Value>
+            </Attribute>
+            <Attribute Name="ErrorValue" AttributeDataType="xs:int">
+              <Value>3</Value>
+            </Attribute>
+          </Attribute>
+          <ExternalInterface Name="DependencyInterface1" ID="28f8fa88-cd13-4e5a-a223-e09020ff2e62" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+          <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Resource/ResourceCapability/ProvidedResourceCapability" />
+        </InternalElement>
+        <InternalElement Name="ProvidedCapabilityScrewUnscrew" ID="d1fe87d2-92da-4451-ab1f-6feebf5deddb">
+          <Attribute Name="ExpectedDuration" AttributeDataType="xs:string">
+            <Value>8</Value>
+          </Attribute>
+          <Attribute Name="Cost" AttributeDataType="xs:string">
+            <Value>8</Value>
+          </Attribute>
+          <Attribute Name="Skill" AttributeDataType="xs:string">
+            <Value>Unscrew</Value>
+          </Attribute>
+          <Attribute Name="OPCUA_SkillTrigger">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcMHW"."SkillScrewUnscrew"."Trigger"</Value>
+            </Attribute>
+            <Attribute Name="TriggerValue" AttributeDataType="xs:int">
+              <Value>1</Value>
+            </Attribute>
+          </Attribute>
+          <Attribute Name="OPCUA_SkillStatus">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcMHW"."SkillScrewUnscrew"."Status"</Value>
+            </Attribute>
+            <Attribute Name="IdleValue" AttributeDataType="xs:int">
+              <Value>0</Value>
+            </Attribute>
+            <Attribute Name="RunningValue" AttributeDataType="xs:int">
+              <Value>1</Value>
+            </Attribute>
+            <Attribute Name="DoneValue" AttributeDataType="xs:int">
+              <Value>2</Value>
+            </Attribute>
+            <Attribute Name="ErrorValue" AttributeDataType="xs:int">
+              <Value>3</Value>
+            </Attribute>
+          </Attribute>
+          <ExternalInterface Name="DependencyInterface1" ID="5963cf6c-be83-4008-a599-43ebf23e3c02" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+          <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Resource/ResourceCapability/ProvidedResourceCapability" />
+        </InternalElement>
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Resource" />
+      </InternalElement>
+
+      <!-- ============================================================ -->
+      <!-- ManualWorkcell                                               -->
+      <!-- ============================================================ -->
+      <InternalElement Name="ManualWorkcell" ID="3ffffb58-49a5-4527-8bb3-1ed048bb0c06">
+        <InternalElement Name="Operator1" ID="e171e8fd-60d3-4ea3-8bc1-4fca8abde543">
+          <ExternalInterface Name="DependencyInterface1" ID="f5547c3b-6076-4ffa-ad05-57acbac95899" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+          <ExternalInterface Name="DependencyInterface2" ID="b59a05e6-0bae-487e-8848-18f1e37f0f9b" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+        </InternalElement>
+        <InternalElement Name="InspectionToolSet" ID="9152f2c7-5b8f-4420-94b4-3382ad803eba">
+          <ExternalInterface Name="DependencyInterface1" ID="fab0bc77-02d1-42f3-ba5f-0dc6802092e4" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+          <ExternalInterface Name="DependencyInterface2" ID="3740f171-86b3-43e1-843e-f57575f48396" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+        </InternalElement>
+        <InternalElement Name="WorkshopToolSet" ID="32093879-bf82-449d-aa1c-0b055d7998b3">
+          <ExternalInterface Name="DependencyInterface1" ID="83ddc717-dadd-4b21-a065-d6b384323848" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+          <ExternalInterface Name="DependencyInterface2" ID="8fa66105-6dcd-4973-960e-fef43dbf54a5" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+          <ExternalInterface Name="DependencyInterface3" ID="39d6cc71-91c8-49c7-a743-6d4e9cf4a4bb" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+          <ExternalInterface Name="DependencyInterface4" ID="1c8d7876-1927-4933-8008-2ae46db44d91" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+        </InternalElement>
+        <InternalElement Name="ProvidedCapabilityInspect" ID="75d3e566-a1f9-479f-87dd-f14af5b4a1c2">
+          <Attribute Name="ExpectedDuration" AttributeDataType="xs:string">
+            <Value>22</Value>
+          </Attribute>
+          <Attribute Name="Cost" AttributeDataType="xs:string">
+            <Value>22</Value>
+          </Attribute>
+          <Attribute Name="Skill" AttributeDataType="xs:string">
+            <Value>Inspect</Value>
+          </Attribute>
+          <Attribute Name="OPCUA_SkillTrigger">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcManual"."SkillInspect"."Trigger"</Value>
+            </Attribute>
+            <Attribute Name="TriggerValue" AttributeDataType="xs:int">
+              <Value>1</Value>
+            </Attribute>
+          </Attribute>
+          <Attribute Name="OPCUA_SkillStatus">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcManual"."SkillInspect"."Status"</Value>
+            </Attribute>
+            <Attribute Name="IdleValue" AttributeDataType="xs:int">
+              <Value>0</Value>
+            </Attribute>
+            <Attribute Name="RunningValue" AttributeDataType="xs:int">
+              <Value>1</Value>
+            </Attribute>
+            <Attribute Name="DoneValue" AttributeDataType="xs:int">
+              <Value>2</Value>
+            </Attribute>
+            <Attribute Name="ErrorValue" AttributeDataType="xs:int">
+              <Value>3</Value>
+            </Attribute>
+          </Attribute>
+          <ExternalInterface Name="DependencyInterface1" ID="100df2fb-a589-4eeb-b3b7-44da9dd291e3" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+          <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Resource/ResourceCapability/ProvidedResourceCapability" />
+        </InternalElement>
+        <InternalElement Name="ProvidedCapabilityScrewUnscrew" ID="04a9d78d-ed8a-46d9-8ea1-4f6a3d806b70">
+          <Attribute Name="ExpectedDuration" AttributeDataType="xs:string">
+            <Value>85</Value>
+          </Attribute>
+          <Attribute Name="Cost" AttributeDataType="xs:string">
+            <Value>85</Value>
+          </Attribute>
+          <Attribute Name="Skill" AttributeDataType="xs:string">
+            <Value>Unscrew</Value>
+          </Attribute>
+          <Attribute Name="OPCUA_SkillTrigger">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcManual"."SkillScrewUnscrew"."Trigger"</Value>
+            </Attribute>
+            <Attribute Name="TriggerValue" AttributeDataType="xs:int">
+              <Value>1</Value>
+            </Attribute>
+          </Attribute>
+          <Attribute Name="OPCUA_SkillStatus">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcManual"."SkillScrewUnscrew"."Status"</Value>
+            </Attribute>
+            <Attribute Name="IdleValue" AttributeDataType="xs:int">
+              <Value>0</Value>
+            </Attribute>
+            <Attribute Name="RunningValue" AttributeDataType="xs:int">
+              <Value>1</Value>
+            </Attribute>
+            <Attribute Name="DoneValue" AttributeDataType="xs:int">
+              <Value>2</Value>
+            </Attribute>
+            <Attribute Name="ErrorValue" AttributeDataType="xs:int">
+              <Value>3</Value>
+            </Attribute>
+          </Attribute>
+          <ExternalInterface Name="DependencyInterface1" ID="dc75c07f-0192-4462-9db3-5f98db89b9fe" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+          <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Resource/ResourceCapability/ProvidedResourceCapability" />
+        </InternalElement>
+        <InternalElement Name="ProvidedCapabilityInsertModuleRemoveModule" ID="676fe8b8-49b4-4f9c-b87a-7d79988dd5ab">
+          <Attribute Name="ExpectedDuration" AttributeDataType="xs:string">
+            <Value>40</Value>
+          </Attribute>
+          <Attribute Name="Cost" AttributeDataType="xs:string">
+            <Value>40</Value>
+          </Attribute>
+          <Attribute Name="Skill" AttributeDataType="xs:string">
+            <Value>RemoveModule</Value>
+          </Attribute>
+          <Attribute Name="OPCUA_SkillTrigger">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcManual"."SkillInsertRemoveModule"."Trigger"</Value>
+            </Attribute>
+            <Attribute Name="TriggerValue" AttributeDataType="xs:int">
+              <Value>1</Value>
+            </Attribute>
+          </Attribute>
+          <Attribute Name="OPCUA_SkillStatus">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcManual"."SkillInsertRemoveModule"."Status"</Value>
+            </Attribute>
+            <Attribute Name="IdleValue" AttributeDataType="xs:int">
+              <Value>0</Value>
+            </Attribute>
+            <Attribute Name="RunningValue" AttributeDataType="xs:int">
+              <Value>1</Value>
+            </Attribute>
+            <Attribute Name="DoneValue" AttributeDataType="xs:int">
+              <Value>2</Value>
+            </Attribute>
+            <Attribute Name="ErrorValue" AttributeDataType="xs:int">
+              <Value>3</Value>
+            </Attribute>
+          </Attribute>
+          <ExternalInterface Name="DependencyInterface1" ID="4be1c4a5-cd82-4257-96a8-cdf7badfc982" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+          <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Resource/ResourceCapability/ProvidedResourceCapability" />
+        </InternalElement>
+        <InternalElement Name="ProvidedCapabilityInsertCoverRemoveCover" ID="7c5f8f9a-6c98-424d-b2a0-04b39f22c727">
+          <Attribute Name="ExpectedDuration" AttributeDataType="xs:string">
+            <Value>30</Value>
+          </Attribute>
+          <Attribute Name="Cost" AttributeDataType="xs:string">
+            <Value>30</Value>
+          </Attribute>
+          <Attribute Name="Skill" AttributeDataType="xs:string">
+            <Value>RemoveCover</Value>
+          </Attribute>
+          <Attribute Name="OPCUA_SkillTrigger">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcManual"."SkillInsertRemoveCover"."Trigger"</Value>
+            </Attribute>
+            <Attribute Name="TriggerValue" AttributeDataType="xs:int">
+              <Value>1</Value>
+            </Attribute>
+          </Attribute>
+          <Attribute Name="OPCUA_SkillStatus">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcManual"."SkillInsertRemoveCover"."Status"</Value>
+            </Attribute>
+            <Attribute Name="IdleValue" AttributeDataType="xs:int">
+              <Value>0</Value>
+            </Attribute>
+            <Attribute Name="RunningValue" AttributeDataType="xs:int">
+              <Value>1</Value>
+            </Attribute>
+            <Attribute Name="DoneValue" AttributeDataType="xs:int">
+              <Value>2</Value>
+            </Attribute>
+            <Attribute Name="ErrorValue" AttributeDataType="xs:int">
+              <Value>3</Value>
+            </Attribute>
+          </Attribute>
+          <ExternalInterface Name="DependencyInterface1" ID="f72a17a0-444e-4fff-8b48-fa16b99ffd56" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/DependencyInterface" />
+          <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Resource/ResourceCapability/ProvidedResourceCapability" />
+        </InternalElement>
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Resource" />
+      </InternalElement>
+
+      <!-- ============================================================ -->
+      <!-- AGV                                                          -->
+      <!-- ============================================================ -->
+      <InternalElement Name="AGV" ID="4e63ad7f-56c6-4b80-a900-dadbe71f83f7">
+        <ExternalInterface Name="EdgeVertexInterface" ID="eb540d36-66bc-42ba-a459-0b9fa88e5ee5" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        <InternalElement Name="ProvidedResourceCapabilityTransport" ID="56e02cd6-540e-4092-930a-cb24e29f0ec8">
+          <Attribute Name="ExpectedDuration" AttributeDataType="xs:string">
+            <Value>5</Value>
+          </Attribute>
+          <Attribute Name="Cost" AttributeDataType="xs:string">
+            <Value>5</Value>
+          </Attribute>
+          <Attribute Name="Skill" AttributeDataType="xs:string">
+            <Value>Transport</Value>
+          </Attribute>
+          <Attribute Name="OPCUA_SkillTrigger">
+            <Attribute Name="NodeId">
+              <Value>ns=2;s=AGVs.AGV1.AGVInput</Value>
+            </Attribute>
+            <Attribute Name="TriggerValue" AttributeDataType="xs:int">
+              <Value>1</Value>
+            </Attribute>
+          </Attribute>
+          <Attribute Name="OPCUA_SkillStatus">
+            <Attribute Name="NodeId">
+              <Value>ns=2;s=AGVs.AGV1.AGVOutput</Value>
+            </Attribute>
+            <Attribute Name="IdleValue" AttributeDataType="xs:int">
+              <Value>0</Value>
+            </Attribute>
+            <Attribute Name="RunningValue" AttributeDataType="xs:int">
+              <Value>1</Value>
+            </Attribute>
+            <Attribute Name="DoneValue" AttributeDataType="xs:int">
+              <Value>2</Value>
+            </Attribute>
+            <Attribute Name="ErrorValue" AttributeDataType="xs:int">
+              <Value>3</Value>
+            </Attribute>
+          </Attribute>
+          <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Resource/ResourceCapability/ProvidedResourceCapability">
+            <Attribute Name="ExpectedDuration" AttributeDataType="xs:string" />
+            <Attribute Name="Cost" AttributeDataType="xs:string" />
+            <ExternalInterface Name="EdgeVertexInterface" ID="1f7dcb95-ad67-4891-b969-b953bb180595" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+          </RoleRequirements>
+        </InternalElement>
+        <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Resource">
+          <ExternalInterface Name="EdgeVertexInterface" ID="dba37213-765d-4295-af46-d758d3f9922e" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+        </RoleRequirements>
+      </InternalElement>
+
+      <RoleRequirements RefBaseRoleClassPath="CTUTestbedBiPANRoleClassLib/Resource">
+        <ExternalInterface Name="EdgeVertexInterface" ID="68c0aef7-a28c-49af-ad57-328c29d0ee18" RefBaseClassPath="CTUTestbedBiPANInterfaceClassLib/EdgeVertexInterface" />
+      </RoleRequirements>
+    </InternalElement>
+
+    <!-- ============================================================== -->
+    <!-- OPC UA Server Definitions                                      -->
+    <!-- Each workcell has its own OPC UA server with endpoints,        -->
+    <!-- namespace tables, and resource nodes with I/O tags.            -->
+    <!-- ============================================================== -->
+
+    <InternalElement Name="WorkcellOPCUAServer" ID="92e47527-c836-4adc-86dd-69aa4806334d">
+      <Attribute Name="Virtual">
+        <Value>False</Value>
+      </Attribute>
+      <Attribute Name="ServerName">
+        <Value>WorkcellController</Value>
+      </Attribute>
+      <Attribute Name="EndpointURL" AttributeDataType="xs:anyURI">
+        <Value>opc.tcp://10.100.0.10:4840/</Value>
+      </Attribute>
+      <Attribute Name="TransportProfileURI" AttributeDataType="xs:anyURI" />
+      <Attribute Name="SecurityPolicy" />
+      <Attribute Name="MessageSecurityMode" />
+      <Attribute Name="UserToken" />
+      <Attribute Name="NameSpaceTable">
+        <Attribute Name="0" AttributeDataType="xs:anyURI">
+          <Value>http://opcfoundation.org/UA/</Value>
+        </Attribute>
+        <Attribute Name="4" AttributeDataType="xs:anyURI">
+          <Value>http://ctu.cz/testbed/workcells/</Value>
+        </Attribute>
+      </Attribute>
+      <!-- CoverHandlingWorkcell OPC UA node -->
+      <InternalElement Name="opcCHW" ID="aa100001-0001-0001-0001-000000000001">
+        <Attribute Name="NodeId">
+          <Value>ns=4;s="opcCHW"</Value>
+        </Attribute>
+        <Attribute Name="NodeName">
+          <Value>opcCHW</Value>
+        </Attribute>
+        <Attribute Name="ResourceRef">
+          <Value>4f7c0a04-b678-49fb-8cef-e307e1564d03</Value>
+        </Attribute>
+        <InternalElement Name="SkillInsertRemoveCover" ID="aa100001-0001-0001-0001-000000000010">
+          <Attribute Name="NodeId">
+            <Value>ns=4;s="opcCHW"."SkillInsertRemoveCover"</Value>
+          </Attribute>
+          <InternalElement Name="Trigger" ID="aa100001-0001-0001-0001-000000000011">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcCHW"."SkillInsertRemoveCover"."Trigger"</Value>
+            </Attribute>
+            <Attribute Name="NodeDataType">
+              <Value>Int32</Value>
+            </Attribute>
+            <Attribute Name="NodeWritable">
+              <Value>True</Value>
+            </Attribute>
+            <Attribute Name="NodeType">
+              <Value>Input</Value>
+            </Attribute>
+          </InternalElement>
+          <InternalElement Name="Status" ID="aa100001-0001-0001-0001-000000000012">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcCHW"."SkillInsertRemoveCover"."Status"</Value>
+            </Attribute>
+            <Attribute Name="NodeDataType">
+              <Value>Int32</Value>
+            </Attribute>
+            <Attribute Name="NodeWritable">
+              <Value>False</Value>
+            </Attribute>
+            <Attribute Name="NodeType">
+              <Value>Output</Value>
+            </Attribute>
+          </InternalElement>
+        </InternalElement>
+        <InternalElement Name="SkillScrewUnscrew" ID="aa100001-0001-0001-0001-000000000020">
+          <Attribute Name="NodeId">
+            <Value>ns=4;s="opcCHW"."SkillScrewUnscrew"</Value>
+          </Attribute>
+          <InternalElement Name="Trigger" ID="aa100001-0001-0001-0001-000000000021">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcCHW"."SkillScrewUnscrew"."Trigger"</Value>
+            </Attribute>
+            <Attribute Name="NodeDataType">
+              <Value>Int32</Value>
+            </Attribute>
+            <Attribute Name="NodeWritable">
+              <Value>True</Value>
+            </Attribute>
+            <Attribute Name="NodeType">
+              <Value>Input</Value>
+            </Attribute>
+          </InternalElement>
+          <InternalElement Name="Status" ID="aa100001-0001-0001-0001-000000000022">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcCHW"."SkillScrewUnscrew"."Status"</Value>
+            </Attribute>
+            <Attribute Name="NodeDataType">
+              <Value>Int32</Value>
+            </Attribute>
+            <Attribute Name="NodeWritable">
+              <Value>False</Value>
+            </Attribute>
+            <Attribute Name="NodeType">
+              <Value>Output</Value>
+            </Attribute>
+          </InternalElement>
+        </InternalElement>
+        <InternalElement Name="WorkcellGenericInput" ID="aa100001-0001-0001-0001-000000000090">
+          <Attribute Name="NodeId">
+            <Value>ns=4;s="opcCHW"."WorkcellGenericInput"</Value>
+          </Attribute>
+          <Attribute Name="NodeDataType">
+            <Value>Int32</Value>
+          </Attribute>
+          <Attribute Name="NodeWritable">
+            <Value>True</Value>
+          </Attribute>
+          <Attribute Name="NodeType">
+            <Value>Input</Value>
+          </Attribute>
+        </InternalElement>
+        <InternalElement Name="WorkcellGenericOutput" ID="aa100001-0001-0001-0001-000000000091">
+          <Attribute Name="NodeId">
+            <Value>ns=4;s="opcCHW"."WorkcellGenericOutput"</Value>
+          </Attribute>
+          <Attribute Name="NodeDataType">
+            <Value>Int32</Value>
+          </Attribute>
+          <Attribute Name="NodeWritable">
+            <Value>False</Value>
+          </Attribute>
+          <Attribute Name="NodeType">
+            <Value>Output</Value>
+          </Attribute>
+        </InternalElement>
+        <RoleRequirements RefBaseRoleClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Resource" />
+      </InternalElement>
+      <!-- ModuleDiagnosticWorkcell OPC UA node -->
+      <InternalElement Name="opcMDW" ID="aa100001-0002-0001-0001-000000000001">
+        <Attribute Name="NodeId">
+          <Value>ns=4;s="opcMDW"</Value>
+        </Attribute>
+        <Attribute Name="NodeName">
+          <Value>opcMDW</Value>
+        </Attribute>
+        <Attribute Name="ResourceRef">
+          <Value>6f645a5d-efbc-4ad1-8778-e406d5effc9e</Value>
+        </Attribute>
+        <InternalElement Name="SkillMeasureModules" ID="aa100001-0002-0001-0001-000000000010">
+          <Attribute Name="NodeId">
+            <Value>ns=4;s="opcMDW"."SkillMeasureModules"</Value>
+          </Attribute>
+          <InternalElement Name="Trigger" ID="aa100001-0002-0001-0001-000000000011">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcMDW"."SkillMeasureModules"."Trigger"</Value>
+            </Attribute>
+            <Attribute Name="NodeDataType">
+              <Value>Int32</Value>
+            </Attribute>
+            <Attribute Name="NodeWritable">
+              <Value>True</Value>
+            </Attribute>
+            <Attribute Name="NodeType">
+              <Value>Input</Value>
+            </Attribute>
+          </InternalElement>
+          <InternalElement Name="Status" ID="aa100001-0002-0001-0001-000000000012">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcMDW"."SkillMeasureModules"."Status"</Value>
+            </Attribute>
+            <Attribute Name="NodeDataType">
+              <Value>Int32</Value>
+            </Attribute>
+            <Attribute Name="NodeWritable">
+              <Value>False</Value>
+            </Attribute>
+            <Attribute Name="NodeType">
+              <Value>Output</Value>
+            </Attribute>
+          </InternalElement>
+        </InternalElement>
+        <InternalElement Name="WorkcellGenericInput" ID="aa100001-0002-0001-0001-000000000090">
+          <Attribute Name="NodeId">
+            <Value>ns=4;s="opcMDW"."WorkcellGenericInput"</Value>
+          </Attribute>
+          <Attribute Name="NodeDataType">
+            <Value>Int32</Value>
+          </Attribute>
+          <Attribute Name="NodeWritable">
+            <Value>True</Value>
+          </Attribute>
+          <Attribute Name="NodeType">
+            <Value>Input</Value>
+          </Attribute>
+        </InternalElement>
+        <InternalElement Name="WorkcellGenericOutput" ID="aa100001-0002-0001-0001-000000000091">
+          <Attribute Name="NodeId">
+            <Value>ns=4;s="opcMDW"."WorkcellGenericOutput"</Value>
+          </Attribute>
+          <Attribute Name="NodeDataType">
+            <Value>Int32</Value>
+          </Attribute>
+          <Attribute Name="NodeWritable">
+            <Value>False</Value>
+          </Attribute>
+          <Attribute Name="NodeType">
+            <Value>Output</Value>
+          </Attribute>
+        </InternalElement>
+        <RoleRequirements RefBaseRoleClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Resource" />
+      </InternalElement>
+      <!-- ModuleHandlingWorkcell OPC UA node -->
+      <InternalElement Name="opcMHW" ID="aa100001-0003-0001-0001-000000000001">
+        <Attribute Name="NodeId">
+          <Value>ns=4;s="opcMHW"</Value>
+        </Attribute>
+        <Attribute Name="NodeName">
+          <Value>opcMHW</Value>
+        </Attribute>
+        <Attribute Name="ResourceRef">
+          <Value>6d524ddb-0867-4f27-ba4d-cdb657f21cc9</Value>
+        </Attribute>
+        <InternalElement Name="SkillInsertRemoveModule" ID="aa100001-0003-0001-0001-000000000010">
+          <Attribute Name="NodeId">
+            <Value>ns=4;s="opcMHW"."SkillInsertRemoveModule"</Value>
+          </Attribute>
+          <InternalElement Name="Trigger" ID="aa100001-0003-0001-0001-000000000011">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcMHW"."SkillInsertRemoveModule"."Trigger"</Value>
+            </Attribute>
+            <Attribute Name="NodeDataType">
+              <Value>Int32</Value>
+            </Attribute>
+            <Attribute Name="NodeWritable">
+              <Value>True</Value>
+            </Attribute>
+            <Attribute Name="NodeType">
+              <Value>Input</Value>
+            </Attribute>
+          </InternalElement>
+          <InternalElement Name="Status" ID="aa100001-0003-0001-0001-000000000012">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcMHW"."SkillInsertRemoveModule"."Status"</Value>
+            </Attribute>
+            <Attribute Name="NodeDataType">
+              <Value>Int32</Value>
+            </Attribute>
+            <Attribute Name="NodeWritable">
+              <Value>False</Value>
+            </Attribute>
+            <Attribute Name="NodeType">
+              <Value>Output</Value>
+            </Attribute>
+          </InternalElement>
+        </InternalElement>
+        <InternalElement Name="SkillScrewUnscrew" ID="aa100001-0003-0001-0001-000000000020">
+          <Attribute Name="NodeId">
+            <Value>ns=4;s="opcMHW"."SkillScrewUnscrew"</Value>
+          </Attribute>
+          <InternalElement Name="Trigger" ID="aa100001-0003-0001-0001-000000000021">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcMHW"."SkillScrewUnscrew"."Trigger"</Value>
+            </Attribute>
+            <Attribute Name="NodeDataType">
+              <Value>Int32</Value>
+            </Attribute>
+            <Attribute Name="NodeWritable">
+              <Value>True</Value>
+            </Attribute>
+            <Attribute Name="NodeType">
+              <Value>Input</Value>
+            </Attribute>
+          </InternalElement>
+          <InternalElement Name="Status" ID="aa100001-0003-0001-0001-000000000022">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcMHW"."SkillScrewUnscrew"."Status"</Value>
+            </Attribute>
+            <Attribute Name="NodeDataType">
+              <Value>Int32</Value>
+            </Attribute>
+            <Attribute Name="NodeWritable">
+              <Value>False</Value>
+            </Attribute>
+            <Attribute Name="NodeType">
+              <Value>Output</Value>
+            </Attribute>
+          </InternalElement>
+        </InternalElement>
+        <InternalElement Name="WorkcellGenericInput" ID="aa100001-0003-0001-0001-000000000090">
+          <Attribute Name="NodeId">
+            <Value>ns=4;s="opcMHW"."WorkcellGenericInput"</Value>
+          </Attribute>
+          <Attribute Name="NodeDataType">
+            <Value>Int32</Value>
+          </Attribute>
+          <Attribute Name="NodeWritable">
+            <Value>True</Value>
+          </Attribute>
+          <Attribute Name="NodeType">
+            <Value>Input</Value>
+          </Attribute>
+        </InternalElement>
+        <InternalElement Name="WorkcellGenericOutput" ID="aa100001-0003-0001-0001-000000000091">
+          <Attribute Name="NodeId">
+            <Value>ns=4;s="opcMHW"."WorkcellGenericOutput"</Value>
+          </Attribute>
+          <Attribute Name="NodeDataType">
+            <Value>Int32</Value>
+          </Attribute>
+          <Attribute Name="NodeWritable">
+            <Value>False</Value>
+          </Attribute>
+          <Attribute Name="NodeType">
+            <Value>Output</Value>
+          </Attribute>
+        </InternalElement>
+        <RoleRequirements RefBaseRoleClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Resource" />
+      </InternalElement>
+      <!-- ManualWorkcell OPC UA node -->
+      <InternalElement Name="opcManual" ID="aa100001-0004-0001-0001-000000000001">
+        <Attribute Name="NodeId">
+          <Value>ns=4;s="opcManual"</Value>
+        </Attribute>
+        <Attribute Name="NodeName">
+          <Value>opcManual</Value>
+        </Attribute>
+        <Attribute Name="ResourceRef">
+          <Value>3ffffb58-49a5-4527-8bb3-1ed048bb0c06</Value>
+        </Attribute>
+        <InternalElement Name="SkillInspect" ID="aa100001-0004-0001-0001-000000000010">
+          <Attribute Name="NodeId">
+            <Value>ns=4;s="opcManual"."SkillInspect"</Value>
+          </Attribute>
+          <InternalElement Name="Trigger" ID="aa100001-0004-0001-0001-000000000011">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcManual"."SkillInspect"."Trigger"</Value>
+            </Attribute>
+            <Attribute Name="NodeDataType">
+              <Value>Int32</Value>
+            </Attribute>
+            <Attribute Name="NodeWritable">
+              <Value>True</Value>
+            </Attribute>
+            <Attribute Name="NodeType">
+              <Value>Input</Value>
+            </Attribute>
+          </InternalElement>
+          <InternalElement Name="Status" ID="aa100001-0004-0001-0001-000000000012">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcManual"."SkillInspect"."Status"</Value>
+            </Attribute>
+            <Attribute Name="NodeDataType">
+              <Value>Int32</Value>
+            </Attribute>
+            <Attribute Name="NodeWritable">
+              <Value>False</Value>
+            </Attribute>
+            <Attribute Name="NodeType">
+              <Value>Output</Value>
+            </Attribute>
+          </InternalElement>
+        </InternalElement>
+        <InternalElement Name="SkillScrewUnscrew" ID="aa100001-0004-0001-0001-000000000020">
+          <Attribute Name="NodeId">
+            <Value>ns=4;s="opcManual"."SkillScrewUnscrew"</Value>
+          </Attribute>
+          <InternalElement Name="Trigger" ID="aa100001-0004-0001-0001-000000000021">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcManual"."SkillScrewUnscrew"."Trigger"</Value>
+            </Attribute>
+            <Attribute Name="NodeDataType">
+              <Value>Int32</Value>
+            </Attribute>
+            <Attribute Name="NodeWritable">
+              <Value>True</Value>
+            </Attribute>
+            <Attribute Name="NodeType">
+              <Value>Input</Value>
+            </Attribute>
+          </InternalElement>
+          <InternalElement Name="Status" ID="aa100001-0004-0001-0001-000000000022">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcManual"."SkillScrewUnscrew"."Status"</Value>
+            </Attribute>
+            <Attribute Name="NodeDataType">
+              <Value>Int32</Value>
+            </Attribute>
+            <Attribute Name="NodeWritable">
+              <Value>False</Value>
+            </Attribute>
+            <Attribute Name="NodeType">
+              <Value>Output</Value>
+            </Attribute>
+          </InternalElement>
+        </InternalElement>
+        <InternalElement Name="SkillInsertRemoveModule" ID="aa100001-0004-0001-0001-000000000030">
+          <Attribute Name="NodeId">
+            <Value>ns=4;s="opcManual"."SkillInsertRemoveModule"</Value>
+          </Attribute>
+          <InternalElement Name="Trigger" ID="aa100001-0004-0001-0001-000000000031">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcManual"."SkillInsertRemoveModule"."Trigger"</Value>
+            </Attribute>
+            <Attribute Name="NodeDataType">
+              <Value>Int32</Value>
+            </Attribute>
+            <Attribute Name="NodeWritable">
+              <Value>True</Value>
+            </Attribute>
+            <Attribute Name="NodeType">
+              <Value>Input</Value>
+            </Attribute>
+          </InternalElement>
+          <InternalElement Name="Status" ID="aa100001-0004-0001-0001-000000000032">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcManual"."SkillInsertRemoveModule"."Status"</Value>
+            </Attribute>
+            <Attribute Name="NodeDataType">
+              <Value>Int32</Value>
+            </Attribute>
+            <Attribute Name="NodeWritable">
+              <Value>False</Value>
+            </Attribute>
+            <Attribute Name="NodeType">
+              <Value>Output</Value>
+            </Attribute>
+          </InternalElement>
+        </InternalElement>
+        <InternalElement Name="SkillInsertRemoveCover" ID="aa100001-0004-0001-0001-000000000040">
+          <Attribute Name="NodeId">
+            <Value>ns=4;s="opcManual"."SkillInsertRemoveCover"</Value>
+          </Attribute>
+          <InternalElement Name="Trigger" ID="aa100001-0004-0001-0001-000000000041">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcManual"."SkillInsertRemoveCover"."Trigger"</Value>
+            </Attribute>
+            <Attribute Name="NodeDataType">
+              <Value>Int32</Value>
+            </Attribute>
+            <Attribute Name="NodeWritable">
+              <Value>True</Value>
+            </Attribute>
+            <Attribute Name="NodeType">
+              <Value>Input</Value>
+            </Attribute>
+          </InternalElement>
+          <InternalElement Name="Status" ID="aa100001-0004-0001-0001-000000000042">
+            <Attribute Name="NodeId">
+              <Value>ns=4;s="opcManual"."SkillInsertRemoveCover"."Status"</Value>
+            </Attribute>
+            <Attribute Name="NodeDataType">
+              <Value>Int32</Value>
+            </Attribute>
+            <Attribute Name="NodeWritable">
+              <Value>False</Value>
+            </Attribute>
+            <Attribute Name="NodeType">
+              <Value>Output</Value>
+            </Attribute>
+          </InternalElement>
+        </InternalElement>
+        <InternalElement Name="WorkcellGenericInput" ID="aa100001-0004-0001-0001-000000000090">
+          <Attribute Name="NodeId">
+            <Value>ns=4;s="opcManual"."WorkcellGenericInput"</Value>
+          </Attribute>
+          <Attribute Name="NodeDataType">
+            <Value>Int32</Value>
+          </Attribute>
+          <Attribute Name="NodeWritable">
+            <Value>True</Value>
+          </Attribute>
+          <Attribute Name="NodeType">
+            <Value>Input</Value>
+          </Attribute>
+        </InternalElement>
+        <InternalElement Name="WorkcellGenericOutput" ID="aa100001-0004-0001-0001-000000000091">
+          <Attribute Name="NodeId">
+            <Value>ns=4;s="opcManual"."WorkcellGenericOutput"</Value>
+          </Attribute>
+          <Attribute Name="NodeDataType">
+            <Value>Int32</Value>
+          </Attribute>
+          <Attribute Name="NodeWritable">
+            <Value>False</Value>
+          </Attribute>
+          <Attribute Name="NodeType">
+            <Value>Output</Value>
+          </Attribute>
+        </InternalElement>
+        <RoleRequirements RefBaseRoleClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Resource" />
+      </InternalElement>
+      <RoleRequirements RefBaseRoleClassPath="DataVariableRoleClassLib/DataSource/OPCUA-Server">
+        <Attribute Name="DiscoveryURL" AttributeDataType="xs:anyURI">
+          <Description>If this attribute is given all others except of the namespace table are obsolet.</Description>
+        </Attribute>
+        <Attribute Name="EndpointURL" AttributeDataType="xs:anyURI" />
+        <Attribute Name="TransportProfileURI" AttributeDataType="xs:anyURI" />
+        <Attribute Name="SecurityPolicy" />
+        <Attribute Name="MessageSecurityMode" />
+        <Attribute Name="UserToken" />
+        <Attribute Name="NameSpaceTable">
+          <Attribute Name="0" AttributeDataType="xs:anyURI">
+            <Value>http://opcfoundation.org/UA/</Value>
+          </Attribute>
+        </Attribute>
+      </RoleRequirements>
+    </InternalElement>
+
+    <!-- AGV OPC UA Server (separate controller) -->
+    <InternalElement Name="AGVOPCUAServer" ID="8b3892e8-a930-4e66-47fb-03fbb0ed5ee7">
+      <Attribute Name="Virtual">
+        <Value>False</Value>
+      </Attribute>
+      <Attribute Name="ServerName">
+        <Value>AGV</Value>
+      </Attribute>
+      <Attribute Name="EndpointURL" AttributeDataType="xs:anyURI">
+        <Value>opc.tcp://10.35.130.163:24840</Value>
+      </Attribute>
+      <Attribute Name="TransportProfileURI" AttributeDataType="xs:anyURI" />
+      <Attribute Name="SecurityPolicy" />
+      <Attribute Name="MessageSecurityMode" />
+      <Attribute Name="UserToken" />
+      <Attribute Name="NameSpaceTable">
+        <Attribute Name="0" AttributeDataType="xs:anyURI">
+          <Value>http://opcfoundation.org/UA/</Value>
+        </Attribute>
+        <Attribute Name="2" AttributeDataType="xs:anyURI">
+          <Value>http://ctu.cz/testbed/agv/</Value>
+        </Attribute>
+      </Attribute>
+      <InternalElement Name="AGVs" ID="9106fec6-a462-3542-2acf-1e6477aa8fb9">
+        <Attribute Name="NodeId">
+          <Value>ns=2;s=AGVs</Value>
+        </Attribute>
+        <Attribute Name="NodeName">
+          <Value>AGVs</Value>
+        </Attribute>
+        <InternalElement Name="AGV1" ID="8439c803-9cac-0d34-7f3a-a92e61c2e994">
+          <Attribute Name="NodeId">
+            <Value>ns=2;s=AGVs.AGV1</Value>
+          </Attribute>
+          <Attribute Name="NodeName">
+            <Value>AGV1</Value>
+          </Attribute>
+          <Attribute Name="ResourceRef">
+            <Value>4e63ad7f-56c6-4b80-a900-dadbe71f83f7</Value>
+          </Attribute>
+          <InternalElement Name="AGVInput" ID="3e7989ad-aa35-aa68-8059-03ef8655fadc">
+            <Attribute Name="NodeId">
+              <Value>ns=2;s=AGVs.AGV1.AGVInput</Value>
+            </Attribute>
+            <Attribute Name="NodeName">
+              <Value>AGVInput</Value>
+            </Attribute>
+            <Attribute Name="NodeDataType">
+              <Value>Int32</Value>
+            </Attribute>
+            <Attribute Name="NodeWritable">
+              <Value>True</Value>
+            </Attribute>
+            <Attribute Name="NodeType">
+              <Value>Input</Value>
+            </Attribute>
+          </InternalElement>
+          <InternalElement Name="AGVOutput" ID="a1b2c3d4-aa35-aa68-8059-03ef8655fadc">
+            <Attribute Name="NodeId">
+              <Value>ns=2;s=AGVs.AGV1.AGVOutput</Value>
+            </Attribute>
+            <Attribute Name="NodeName">
+              <Value>AGVOutput</Value>
+            </Attribute>
+            <Attribute Name="NodeDataType">
+              <Value>Int32</Value>
+            </Attribute>
+            <Attribute Name="NodeWritable">
+              <Value>False</Value>
+            </Attribute>
+            <Attribute Name="NodeType">
+              <Value>Output</Value>
+            </Attribute>
+          </InternalElement>
+          <RoleRequirements RefBaseRoleClassPath="AutomationMLBaseRoleClassLib/AutomationMLBaseRole/Resource" />
+        </InternalElement>
+      </InternalElement>
+      <RoleRequirements RefBaseRoleClassPath="DataVariableRoleClassLib/DataSource/OPCUA-Server">
+        <Attribute Name="DiscoveryURL" AttributeDataType="xs:anyURI">
+          <Description>If this attribute is given all others except of the namespace table are obsolet.</Description>
+        </Attribute>
+        <Attribute Name="EndpointURL" AttributeDataType="xs:anyURI" />
+        <Attribute Name="TransportProfileURI" AttributeDataType="xs:anyURI" />
+        <Attribute Name="SecurityPolicy" />
+        <Attribute Name="MessageSecurityMode" />
+        <Attribute Name="UserToken" />
+        <Attribute Name="NameSpaceTable">
+          <Attribute Name="0" AttributeDataType="xs:anyURI">
+            <Value>http://opcfoundation.org/UA/</Value>
+          </Attribute>
+        </Attribute>
+      </RoleRequirements>
+    </InternalElement>
+  </InstanceHierarchy>
+
+  <!-- Role Class Libraries (same as 02AutomationML_Resources.aml) -->
+  <RoleClassLib Name="CTUTestbedBiPANRoleClassLib">
+    <Version>1.0.0</Version>
+    <RoleClass Name="Product">
+      <RoleClass Name="SubProduct" />
+      <RoleClass Name="ElementaryProduct" />
+      <RoleClass Name="FastenerProduct" />
+      <RoleClass Name="FinalProduct" />
+      <RoleClass Name="ProductInStage" />
+    </RoleClass>
+    <RoleClass Name="Process" />
+    <RoleClass Name="Resource">
+      <RoleClass Name="ResourceCapability">
+        <RoleClass Name="ProvidedResourceCapability">
+          <Attribute Name="ExpectedDuration" AttributeDataType="xs:string" />
+          <Attribute Name="Cost" AttributeDataType="xs:string" />
+        </RoleClass>
+        <RoleClass Name="RequiredResourceCapability" />
+      </RoleClass>
+    </RoleClass>
+    <RoleClass Name="Edge">
+      <Attribute Name="ForwardOp" AttributeDataType="xs:string" />
+      <Attribute Name="BackwardOp" AttributeDataType="xs:string" />
+      <Attribute Name="ArrowA" AttributeDataType="xs:string" />
+      <Attribute Name="ArrowB" AttributeDataType="xs:string" />
+    </RoleClass>
+  </RoleClassLib>
+
+  <InterfaceClassLib Name="CTUTestbedBiPANInterfaceClassLib">
+    <Version>1.0.0</Version>
+    <InterfaceClass Name="DependencyInterface" RefBaseClassPath="AutomationMLInterfaceClassLib/AutomationMLBaseInterface" />
+    <InterfaceClass Name="EdgeVertexInterface" RefBaseClassPath="AutomationMLInterfaceClassLib/AutomationMLBaseInterface">
+      <Attribute Name="EdgeVertexInterfaceType" AttributeDataType="xs:string" />
+    </InterfaceClass>
+  </InterfaceClassLib>
+
+  <RoleClassLib Name="DataVariableRoleClassLib">
+    <Version>1.0.0</Version>
+    <RoleClass Name="DataSource">
+      <RoleClass Name="OPCUA-Server">
+        <Attribute Name="DiscoveryURL" AttributeDataType="xs:anyURI" />
+        <Attribute Name="EndpointURL" AttributeDataType="xs:anyURI" />
+        <Attribute Name="TransportProfileURI" AttributeDataType="xs:anyURI" />
+        <Attribute Name="SecurityPolicy" />
+        <Attribute Name="MessageSecurityMode" />
+        <Attribute Name="UserToken" />
+        <Attribute Name="NameSpaceTable" />
+      </RoleClass>
+    </RoleClass>
+  </RoleClassLib>
+</CAEXFile>

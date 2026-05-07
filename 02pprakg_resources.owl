@@ -1,0 +1,568 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+  xmlns:owl="http://www.w3.org/2002/07/owl#"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:bipan="http://ciirc.cvut.cz/pprakg/ontology#"
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dcterms="http://purl.org/dc/terms/"
+>
+  <owl:DatatypeProperty rdf:about="http://ciirc.cvut.cz/pprakg/ontology#forwardOp">
+    <rdfs:label xml:lang="en">forwardOp</rdfs:label>
+    <rdfs:comment xml:lang="en">Forward (assembly) operation name.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Process"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:isDefinedBy>
+      <owl:Ontology rdf:about="http://ciirc.cvut.cz/pprakg/ontology">
+        <rdfs:label xml:lang="en">PPRakg Graph Ontology</rdfs:label>
+        <rdfs:comment xml:lang="en">Product-Process-Resource attributed knowledge graph (PPRakg) ontology. Encodes products, processes, resources and their dependencies.</rdfs:comment>
+        <owl:versionInfo>1.0</owl:versionInfo>
+        <dcterms:creator>Production Cockpit</dcterms:creator>
+      </owl:Ontology>
+    </rdfs:isDefinedBy>
+  </owl:DatatypeProperty>
+  <owl:Class rdf:about="http://ciirc.cvut.cz/pprakg/ontology#RequiredResourceCapability">
+    <rdfs:label xml:lang="en">RequiredResourceCapability</rdfs:label>
+    <rdfs:comment xml:lang="en">A skill/capability required by a process.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#ResourceCapability"/>
+    <rdfs:isDefinedBy rdf:resource="http://ciirc.cvut.cz/pprakg/ontology"/>
+  </owl:Class>
+  <bipan:ProvidedResourceCapability rdf:about="http://ciirc.cvut.cz/pprakg/ontology#n_06d8438a-c67c-41c8-8386-cd228a908a24">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <bipan:originalId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">06d8438a-c67c-41c8-8386-cd228a908a24</bipan:originalId>
+    <rdfs:label>ProvidedCapabilityInsertModuleRemoveModule</rdfs:label>
+    <bipan:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ProvidedCapabilityInsertModuleRemoveModule</bipan:name>
+    <bipan:role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CTUTestbedBiPANRoleClassLib/Resource/ResourceCapability/ProvidedResourceCapability</bipan:role>
+    <bipan:positionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">858.0</bipan:positionX>
+    <bipan:positionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">-80.0</bipan:positionY>
+    <bipan:width rdf:datatype="http://www.w3.org/2001/XMLSchema#double">120.0</bipan:width>
+    <bipan:height rdf:datatype="http://www.w3.org/2001/XMLSchema#double">60.0</bipan:height>
+    <bipan:hasParent>
+      <bipan:Resource rdf:about="http://ciirc.cvut.cz/pprakg/ontology#n_6d524ddb-0867-4f27-ba4d-cdb657f21cc9">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <bipan:originalId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6d524ddb-0867-4f27-ba4d-cdb657f21cc9</bipan:originalId>
+        <rdfs:label>ModuleHandlingWorkcell</rdfs:label>
+        <bipan:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ModuleHandlingWorkcell</bipan:name>
+        <bipan:role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CTUTestbedBiPANRoleClassLib/Resource</bipan:role>
+        <bipan:positionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">1003.0</bipan:positionX>
+        <bipan:positionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">-57.0</bipan:positionY>
+        <bipan:width rdf:datatype="http://www.w3.org/2001/XMLSchema#double">500.0</bipan:width>
+        <bipan:height rdf:datatype="http://www.w3.org/2001/XMLSchema#double">205.0</bipan:height>
+        <bipan:hasParent rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#n_bd17bf77-0103-4f4d-817c-5b0b99e64c50"/>
+      </bipan:Resource>
+    </bipan:hasParent>
+    <bipan:ExpectedDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5</bipan:ExpectedDuration>
+    <bipan:Cost rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5</bipan:Cost>
+    <bipan:Skill rdf:datatype="http://www.w3.org/2001/XMLSchema#string">RemoveModule</bipan:Skill>
+  </bipan:ProvidedResourceCapability>
+  <bipan:ProvidedResourceCapability rdf:about="http://ciirc.cvut.cz/pprakg/ontology#n_7c5f8f9a-6c98-424d-b2a0-04b39f22c727">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <bipan:originalId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7c5f8f9a-6c98-424d-b2a0-04b39f22c727</bipan:originalId>
+    <rdfs:label>ProvidedCapabilityInsertCoverRemoveCover</rdfs:label>
+    <bipan:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ProvidedCapabilityInsertCoverRemoveCover</bipan:name>
+    <bipan:role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CTUTestbedBiPANRoleClassLib/Resource/ResourceCapability/ProvidedResourceCapability</bipan:role>
+    <bipan:positionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">-27.0</bipan:positionX>
+    <bipan:positionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">215.0</bipan:positionY>
+    <bipan:width rdf:datatype="http://www.w3.org/2001/XMLSchema#double">120.0</bipan:width>
+    <bipan:height rdf:datatype="http://www.w3.org/2001/XMLSchema#double">60.0</bipan:height>
+    <bipan:hasParent>
+      <bipan:Resource rdf:about="http://ciirc.cvut.cz/pprakg/ontology#n_3ffffb58-49a5-4527-8bb3-1ed048bb0c06">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <bipan:originalId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3ffffb58-49a5-4527-8bb3-1ed048bb0c06</bipan:originalId>
+        <rdfs:label>ManualWorkcell</rdfs:label>
+        <bipan:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ManualWorkcell</bipan:name>
+        <bipan:role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CTUTestbedBiPANRoleClassLib/Resource</bipan:role>
+        <bipan:positionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">118.0</bipan:positionX>
+        <bipan:positionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">200.0</bipan:positionY>
+        <bipan:width rdf:datatype="http://www.w3.org/2001/XMLSchema#double">500.0</bipan:width>
+        <bipan:height rdf:datatype="http://www.w3.org/2001/XMLSchema#double">280.0</bipan:height>
+        <bipan:hasParent rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#n_bd17bf77-0103-4f4d-817c-5b0b99e64c50"/>
+      </bipan:Resource>
+    </bipan:hasParent>
+    <bipan:ExpectedDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30</bipan:ExpectedDuration>
+    <bipan:Cost rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30</bipan:Cost>
+    <bipan:Skill rdf:datatype="http://www.w3.org/2001/XMLSchema#string">RemoveCover</bipan:Skill>
+  </bipan:ProvidedResourceCapability>
+  <bipan:ProvidedResourceCapability rdf:about="http://ciirc.cvut.cz/pprakg/ontology#n_04a9d78d-ed8a-46d9-8ea1-4f6a3d806b70">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <bipan:originalId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">04a9d78d-ed8a-46d9-8ea1-4f6a3d806b70</bipan:originalId>
+    <rdfs:label>ProvidedCapabilityScrewUnscrew</rdfs:label>
+    <bipan:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ProvidedCapabilityScrewUnscrew</bipan:name>
+    <bipan:role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CTUTestbedBiPANRoleClassLib/Resource/ResourceCapability/ProvidedResourceCapability</bipan:role>
+    <bipan:positionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">118.0</bipan:positionX>
+    <bipan:positionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">140.0</bipan:positionY>
+    <bipan:width rdf:datatype="http://www.w3.org/2001/XMLSchema#double">120.0</bipan:width>
+    <bipan:height rdf:datatype="http://www.w3.org/2001/XMLSchema#double">60.0</bipan:height>
+    <bipan:hasParent rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#n_3ffffb58-49a5-4527-8bb3-1ed048bb0c06"/>
+    <bipan:ExpectedDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#string">85</bipan:ExpectedDuration>
+    <bipan:Cost rdf:datatype="http://www.w3.org/2001/XMLSchema#string">85</bipan:Cost>
+    <bipan:Skill rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Unscrew</bipan:Skill>
+  </bipan:ProvidedResourceCapability>
+  <bipan:Resource rdf:about="http://ciirc.cvut.cz/pprakg/ontology#n_32093879-bf82-449d-aa1c-0b055d7998b3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <bipan:originalId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32093879-bf82-449d-aa1c-0b055d7998b3</bipan:originalId>
+    <rdfs:label>WorkshopToolSet</rdfs:label>
+    <bipan:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">WorkshopToolSet</bipan:name>
+    <bipan:positionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">-27.0</bipan:positionX>
+    <bipan:positionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">285.0</bipan:positionY>
+    <bipan:width rdf:datatype="http://www.w3.org/2001/XMLSchema#double">130.0</bipan:width>
+    <bipan:height rdf:datatype="http://www.w3.org/2001/XMLSchema#double">50.0</bipan:height>
+    <bipan:hasParent rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#n_3ffffb58-49a5-4527-8bb3-1ed048bb0c06"/>
+  </bipan:Resource>
+  <owl:DatatypeProperty rdf:about="http://ciirc.cvut.cz/pprakg/ontology#Skill">
+    <rdfs:label>Skill</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <owl:Class rdf:about="http://ciirc.cvut.cz/pprakg/ontology#UndesiredConditionCause">
+    <rdfs:label xml:lang="en">UndesiredConditionCause</rdfs:label>
+    <rdfs:comment xml:lang="en">A cause of an undesired condition.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#UndesiredCondition"/>
+    <rdfs:isDefinedBy rdf:resource="http://ciirc.cvut.cz/pprakg/ontology"/>
+  </owl:Class>
+  <bipan:ProvidedResourceCapability rdf:about="http://ciirc.cvut.cz/pprakg/ontology#n_676fe8b8-49b4-4f9c-b87a-7d79988dd5ab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <bipan:originalId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">676fe8b8-49b4-4f9c-b87a-7d79988dd5ab</bipan:originalId>
+    <rdfs:label>ProvidedCapabilityInsertModuleRemoveModule</rdfs:label>
+    <bipan:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ProvidedCapabilityInsertModuleRemoveModule</bipan:name>
+    <bipan:role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CTUTestbedBiPANRoleClassLib/Resource/ResourceCapability/ProvidedResourceCapability</bipan:role>
+    <bipan:positionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">263.0</bipan:positionX>
+    <bipan:positionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">140.0</bipan:positionY>
+    <bipan:width rdf:datatype="http://www.w3.org/2001/XMLSchema#double">120.0</bipan:width>
+    <bipan:height rdf:datatype="http://www.w3.org/2001/XMLSchema#double">60.0</bipan:height>
+    <bipan:hasParent rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#n_3ffffb58-49a5-4527-8bb3-1ed048bb0c06"/>
+    <bipan:ExpectedDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#string">40</bipan:ExpectedDuration>
+    <bipan:Cost rdf:datatype="http://www.w3.org/2001/XMLSchema#string">40</bipan:Cost>
+    <bipan:Skill rdf:datatype="http://www.w3.org/2001/XMLSchema#string">RemoveModule</bipan:Skill>
+  </bipan:ProvidedResourceCapability>
+  <owl:Class rdf:about="http://ciirc.cvut.cz/pprakg/ontology#UndesiredConditionEffect">
+    <rdfs:label xml:lang="en">UndesiredConditionEffect</rdfs:label>
+    <rdfs:comment xml:lang="en">An undesirable consequence/effect.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#UndesiredCondition"/>
+    <rdfs:isDefinedBy rdf:resource="http://ciirc.cvut.cz/pprakg/ontology"/>
+  </owl:Class>
+  <bipan:ProvidedResourceCapability rdf:about="http://ciirc.cvut.cz/pprakg/ontology#n_6b1cf0a3-b71f-4bfa-8f54-c71ff17d7437">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <bipan:originalId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6b1cf0a3-b71f-4bfa-8f54-c71ff17d7437</bipan:originalId>
+    <rdfs:label>ProvidedCapabilityInsertCoverRemoveCover</rdfs:label>
+    <bipan:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ProvidedCapabilityInsertCoverRemoveCover</bipan:name>
+    <bipan:role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CTUTestbedBiPANRoleClassLib/Resource/ResourceCapability/ProvidedResourceCapability</bipan:role>
+    <bipan:positionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">-27.0</bipan:positionX>
+    <bipan:positionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">-80.0</bipan:positionY>
+    <bipan:width rdf:datatype="http://www.w3.org/2001/XMLSchema#double">120.0</bipan:width>
+    <bipan:height rdf:datatype="http://www.w3.org/2001/XMLSchema#double">60.0</bipan:height>
+    <bipan:hasParent>
+      <bipan:Resource rdf:about="http://ciirc.cvut.cz/pprakg/ontology#n_4f7c0a04-b678-49fb-8cef-e307e1564d03">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <bipan:originalId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4f7c0a04-b678-49fb-8cef-e307e1564d03</bipan:originalId>
+        <rdfs:label>CoverHandlingWorkcell</rdfs:label>
+        <bipan:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CoverHandlingWorkcell</bipan:name>
+        <bipan:role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CTUTestbedBiPANRoleClassLib/Resource</bipan:role>
+        <bipan:positionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">118.0</bipan:positionX>
+        <bipan:positionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">-57.0</bipan:positionY>
+        <bipan:width rdf:datatype="http://www.w3.org/2001/XMLSchema#double">500.0</bipan:width>
+        <bipan:height rdf:datatype="http://www.w3.org/2001/XMLSchema#double">205.0</bipan:height>
+        <bipan:hasParent rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#n_bd17bf77-0103-4f4d-817c-5b0b99e64c50"/>
+      </bipan:Resource>
+    </bipan:hasParent>
+    <bipan:ExpectedDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5</bipan:ExpectedDuration>
+    <bipan:Cost rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5</bipan:Cost>
+    <bipan:Skill rdf:datatype="http://www.w3.org/2001/XMLSchema#string">RemoveCover</bipan:Skill>
+  </bipan:ProvidedResourceCapability>
+  <bipan:Resource rdf:about="http://ciirc.cvut.cz/pprakg/ontology#n_b6cdeb4b-61d7-4fee-87e4-24ee90e8570e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <bipan:originalId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">b6cdeb4b-61d7-4fee-87e4-24ee90e8570e</bipan:originalId>
+    <rdfs:label>Robot3</rdfs:label>
+    <bipan:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Robot3</bipan:name>
+    <bipan:positionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">1148.0</bipan:positionX>
+    <bipan:positionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">-80.0</bipan:positionY>
+    <bipan:width rdf:datatype="http://www.w3.org/2001/XMLSchema#double">130.0</bipan:width>
+    <bipan:height rdf:datatype="http://www.w3.org/2001/XMLSchema#double">50.0</bipan:height>
+    <bipan:hasParent rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#n_6d524ddb-0867-4f27-ba4d-cdb657f21cc9"/>
+  </bipan:Resource>
+  <bipan:Resource rdf:about="http://ciirc.cvut.cz/pprakg/ontology#n_8201157f-4cf8-40aa-9060-b635bbece1fa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <bipan:originalId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8201157f-4cf8-40aa-9060-b635bbece1fa</bipan:originalId>
+    <rdfs:label>DiagnosticTool</rdfs:label>
+    <bipan:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DiagnosticTool</bipan:name>
+    <bipan:positionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">488.0</bipan:positionX>
+    <bipan:positionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">-10.0</bipan:positionY>
+    <bipan:width rdf:datatype="http://www.w3.org/2001/XMLSchema#double">130.0</bipan:width>
+    <bipan:height rdf:datatype="http://www.w3.org/2001/XMLSchema#double">50.0</bipan:height>
+    <bipan:hasParent>
+      <bipan:Resource rdf:about="http://ciirc.cvut.cz/pprakg/ontology#n_6f645a5d-efbc-4ad1-8778-e406d5effc9e">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <bipan:originalId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6f645a5d-efbc-4ad1-8778-e406d5effc9e</bipan:originalId>
+        <rdfs:label>ModuleDiagnosticWorkcell</rdfs:label>
+        <bipan:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ModuleDiagnosticWorkcell</bipan:name>
+        <bipan:role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CTUTestbedBiPANRoleClassLib/Resource</bipan:role>
+        <bipan:positionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">560.0</bipan:positionX>
+        <bipan:positionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">-57.0</bipan:positionY>
+        <bipan:width rdf:datatype="http://www.w3.org/2001/XMLSchema#double">355.0</bipan:width>
+        <bipan:height rdf:datatype="http://www.w3.org/2001/XMLSchema#double">205.0</bipan:height>
+        <bipan:hasParent rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#n_bd17bf77-0103-4f4d-817c-5b0b99e64c50"/>
+      </bipan:Resource>
+    </bipan:hasParent>
+  </bipan:Resource>
+  <owl:DatatypeProperty rdf:about="http://ciirc.cvut.cz/pprakg/ontology#arrowB">
+    <rdfs:label xml:lang="en">arrowB</rdfs:label>
+    <rdfs:comment xml:lang="en">Arrow shape on the target side.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Edge"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:isDefinedBy rdf:resource="http://ciirc.cvut.cz/pprakg/ontology"/>
+  </owl:DatatypeProperty>
+  <bipan:ProvidedResourceCapability rdf:about="http://ciirc.cvut.cz/pprakg/ontology#n_c09ed7c7-516a-4cd3-8e1f-0e9bad5987d1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <bipan:originalId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">c09ed7c7-516a-4cd3-8e1f-0e9bad5987d1</bipan:originalId>
+    <rdfs:label>ProvidedCapabilityMeasureModules</rdfs:label>
+    <bipan:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ProvidedCapabilityMeasureModules</bipan:name>
+    <bipan:role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CTUTestbedBiPANRoleClassLib/Resource/ResourceCapability/ProvidedResourceCapability</bipan:role>
+    <bipan:positionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">488.0</bipan:positionX>
+    <bipan:positionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">-80.0</bipan:positionY>
+    <bipan:width rdf:datatype="http://www.w3.org/2001/XMLSchema#double">120.0</bipan:width>
+    <bipan:height rdf:datatype="http://www.w3.org/2001/XMLSchema#double">60.0</bipan:height>
+    <bipan:hasParent rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#n_6f645a5d-efbc-4ad1-8778-e406d5effc9e"/>
+    <bipan:ExpectedDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15</bipan:ExpectedDuration>
+    <bipan:Cost rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15</bipan:Cost>
+    <bipan:Skill rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MeasureModules</bipan:Skill>
+  </bipan:ProvidedResourceCapability>
+  <bipan:Resource rdf:about="http://ciirc.cvut.cz/pprakg/ontology#n_e171e8fd-60d3-4ea3-8bc1-4fca8abde543">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <bipan:originalId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">e171e8fd-60d3-4ea3-8bc1-4fca8abde543</bipan:originalId>
+    <rdfs:label>Operator1</rdfs:label>
+    <bipan:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Operator1</bipan:name>
+    <bipan:positionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">118.0</bipan:positionX>
+    <bipan:positionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">215.0</bipan:positionY>
+    <bipan:width rdf:datatype="http://www.w3.org/2001/XMLSchema#double">130.0</bipan:width>
+    <bipan:height rdf:datatype="http://www.w3.org/2001/XMLSchema#double">50.0</bipan:height>
+    <bipan:hasParent rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#n_3ffffb58-49a5-4527-8bb3-1ed048bb0c06"/>
+  </bipan:Resource>
+  <bipan:Resource rdf:about="http://ciirc.cvut.cz/pprakg/ontology#n_9df256e1-1e90-40a7-ab80-2f9a319fa54b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <bipan:originalId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9df256e1-1e90-40a7-ab80-2f9a319fa54b</bipan:originalId>
+    <rdfs:label>Robot2</rdfs:label>
+    <bipan:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Robot2</bipan:name>
+    <bipan:positionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">633.0</bipan:positionX>
+    <bipan:positionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">-80.0</bipan:positionY>
+    <bipan:width rdf:datatype="http://www.w3.org/2001/XMLSchema#double">130.0</bipan:width>
+    <bipan:height rdf:datatype="http://www.w3.org/2001/XMLSchema#double">50.0</bipan:height>
+    <bipan:hasParent rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#n_6f645a5d-efbc-4ad1-8778-e406d5effc9e"/>
+  </bipan:Resource>
+  <bipan:ProvidedResourceCapability rdf:about="http://ciirc.cvut.cz/pprakg/ontology#n_d1fe87d2-92da-4451-ab1f-6feebf5deddb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <bipan:originalId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">d1fe87d2-92da-4451-ab1f-6feebf5deddb</bipan:originalId>
+    <rdfs:label>ProvidedCapabilityScrewUnscrew</rdfs:label>
+    <bipan:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ProvidedCapabilityScrewUnscrew</bipan:name>
+    <bipan:role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CTUTestbedBiPANRoleClassLib/Resource/ResourceCapability/ProvidedResourceCapability</bipan:role>
+    <bipan:positionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">1003.0</bipan:positionX>
+    <bipan:positionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">-80.0</bipan:positionY>
+    <bipan:width rdf:datatype="http://www.w3.org/2001/XMLSchema#double">120.0</bipan:width>
+    <bipan:height rdf:datatype="http://www.w3.org/2001/XMLSchema#double">60.0</bipan:height>
+    <bipan:hasParent rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#n_6d524ddb-0867-4f27-ba4d-cdb657f21cc9"/>
+    <bipan:ExpectedDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8</bipan:ExpectedDuration>
+    <bipan:Cost rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8</bipan:Cost>
+    <bipan:Skill rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Unscrew</bipan:Skill>
+  </bipan:ProvidedResourceCapability>
+  <bipan:Resource rdf:about="http://ciirc.cvut.cz/pprakg/ontology#n_804b4e1e-ec19-423d-b96d-3c60353b695b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <bipan:originalId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">804b4e1e-ec19-423d-b96d-3c60353b695b</bipan:originalId>
+    <rdfs:label>ScrewDriver1_1</rdfs:label>
+    <bipan:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ScrewDriver1_1</bipan:name>
+    <bipan:positionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">118.0</bipan:positionX>
+    <bipan:positionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">-10.0</bipan:positionY>
+    <bipan:width rdf:datatype="http://www.w3.org/2001/XMLSchema#double">130.0</bipan:width>
+    <bipan:height rdf:datatype="http://www.w3.org/2001/XMLSchema#double">50.0</bipan:height>
+    <bipan:hasParent rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#n_4f7c0a04-b678-49fb-8cef-e307e1564d03"/>
+  </bipan:Resource>
+  <owl:DatatypeProperty rdf:about="http://ciirc.cvut.cz/pprakg/ontology#ExpectedDuration">
+    <rdfs:label>ExpectedDuration</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <bipan:Resource rdf:about="http://ciirc.cvut.cz/pprakg/ontology#n_0d4b3390-62bf-45ee-8478-65a42b4d945a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <bipan:originalId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0d4b3390-62bf-45ee-8478-65a42b4d945a</bipan:originalId>
+    <rdfs:label>Gripper1_1</rdfs:label>
+    <bipan:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gripper1_1</bipan:name>
+    <bipan:positionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">-27.0</bipan:positionX>
+    <bipan:positionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">-10.0</bipan:positionY>
+    <bipan:width rdf:datatype="http://www.w3.org/2001/XMLSchema#double">130.0</bipan:width>
+    <bipan:height rdf:datatype="http://www.w3.org/2001/XMLSchema#double">50.0</bipan:height>
+    <bipan:hasParent rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#n_4f7c0a04-b678-49fb-8cef-e307e1564d03"/>
+  </bipan:Resource>
+  <owl:DatatypeProperty rdf:about="http://ciirc.cvut.cz/pprakg/ontology#width">
+    <rdfs:label xml:lang="en">width</rdfs:label>
+    <rdfs:comment xml:lang="en">Visual width in pixels.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Node"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    <rdfs:isDefinedBy rdf:resource="http://ciirc.cvut.cz/pprakg/ontology"/>
+  </owl:DatatypeProperty>
+  <bipan:ProvidedResourceCapability rdf:about="http://ciirc.cvut.cz/pprakg/ontology#n_75d3e566-a1f9-479f-87dd-f14af5b4a1c2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <bipan:originalId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">75d3e566-a1f9-479f-87dd-f14af5b4a1c2</bipan:originalId>
+    <rdfs:label>ProvidedCapabilityInspect</rdfs:label>
+    <bipan:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ProvidedCapabilityInspect</bipan:name>
+    <bipan:role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CTUTestbedBiPANRoleClassLib/Resource/ResourceCapability/ProvidedResourceCapability</bipan:role>
+    <bipan:positionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">-27.0</bipan:positionX>
+    <bipan:positionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">140.0</bipan:positionY>
+    <bipan:width rdf:datatype="http://www.w3.org/2001/XMLSchema#double">120.0</bipan:width>
+    <bipan:height rdf:datatype="http://www.w3.org/2001/XMLSchema#double">60.0</bipan:height>
+    <bipan:hasParent rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#n_3ffffb58-49a5-4527-8bb3-1ed048bb0c06"/>
+    <bipan:ExpectedDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22</bipan:ExpectedDuration>
+    <bipan:Cost rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22</bipan:Cost>
+    <bipan:Skill rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Inspect</bipan:Skill>
+  </bipan:ProvidedResourceCapability>
+  <bipan:ProvidedResourceCapability rdf:about="http://ciirc.cvut.cz/pprakg/ontology#n_56e02cd6-540e-4092-930a-cb24e29f0ec8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <bipan:originalId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">56e02cd6-540e-4092-930a-cb24e29f0ec8</bipan:originalId>
+    <rdfs:label>ProvidedResourceCapabilityTransport</rdfs:label>
+    <bipan:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ProvidedResourceCapabilityTransport</bipan:name>
+    <bipan:role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CTUTestbedBiPANRoleClassLib/Resource/ResourceCapability/ProvidedResourceCapability</bipan:role>
+    <bipan:positionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">560.0</bipan:positionX>
+    <bipan:positionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">210.0</bipan:positionY>
+    <bipan:width rdf:datatype="http://www.w3.org/2001/XMLSchema#double">120.0</bipan:width>
+    <bipan:height rdf:datatype="http://www.w3.org/2001/XMLSchema#double">60.0</bipan:height>
+    <bipan:hasParent>
+      <bipan:Resource rdf:about="http://ciirc.cvut.cz/pprakg/ontology#n_4e63ad7f-56c6-4b80-a900-dadbe71f83f7">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+        <bipan:originalId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4e63ad7f-56c6-4b80-a900-dadbe71f83f7</bipan:originalId>
+        <rdfs:label>AGV</rdfs:label>
+        <bipan:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">AGV</bipan:name>
+        <bipan:role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CTUTestbedBiPANRoleClassLib/Resource</bipan:role>
+        <bipan:positionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">560.0</bipan:positionX>
+        <bipan:positionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">200.0</bipan:positionY>
+        <bipan:width rdf:datatype="http://www.w3.org/2001/XMLSchema#double">200.0</bipan:width>
+        <bipan:height rdf:datatype="http://www.w3.org/2001/XMLSchema#double">140.0</bipan:height>
+        <bipan:hasParent rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#n_bd17bf77-0103-4f4d-817c-5b0b99e64c50"/>
+      </bipan:Resource>
+    </bipan:hasParent>
+    <bipan:ExpectedDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5</bipan:ExpectedDuration>
+    <bipan:Cost rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5</bipan:Cost>
+    <bipan:Skill rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Transport</bipan:Skill>
+  </bipan:ProvidedResourceCapability>
+  <owl:DatatypeProperty rdf:about="http://ciirc.cvut.cz/pprakg/ontology#height">
+    <rdfs:label xml:lang="en">height</rdfs:label>
+    <rdfs:comment xml:lang="en">Visual height in pixels.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Node"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    <rdfs:isDefinedBy rdf:resource="http://ciirc.cvut.cz/pprakg/ontology"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://ciirc.cvut.cz/pprakg/ontology#backwardOp">
+    <rdfs:label xml:lang="en">backwardOp</rdfs:label>
+    <rdfs:comment xml:lang="en">Backward (disassembly) operation name.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Process"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:isDefinedBy rdf:resource="http://ciirc.cvut.cz/pprakg/ontology"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://ciirc.cvut.cz/pprakg/ontology#arrowA">
+    <rdfs:label xml:lang="en">arrowA</rdfs:label>
+    <rdfs:comment xml:lang="en">Arrow shape on the source side.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Edge"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:isDefinedBy rdf:resource="http://ciirc.cvut.cz/pprakg/ontology"/>
+  </owl:DatatypeProperty>
+  <bipan:Resource rdf:about="http://ciirc.cvut.cz/pprakg/ontology#n_0d1ed178-a29a-4ba8-aeb5-e3f9a3a58bf8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <bipan:originalId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0d1ed178-a29a-4ba8-aeb5-e3f9a3a58bf8</bipan:originalId>
+    <rdfs:label>Robot1</rdfs:label>
+    <bipan:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Robot1</bipan:name>
+    <bipan:positionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">263.0</bipan:positionX>
+    <bipan:positionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">-80.0</bipan:positionY>
+    <bipan:width rdf:datatype="http://www.w3.org/2001/XMLSchema#double">130.0</bipan:width>
+    <bipan:height rdf:datatype="http://www.w3.org/2001/XMLSchema#double">50.0</bipan:height>
+    <bipan:hasParent rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#n_4f7c0a04-b678-49fb-8cef-e307e1564d03"/>
+  </bipan:Resource>
+  <owl:DatatypeProperty rdf:about="http://ciirc.cvut.cz/pprakg/ontology#positionY">
+    <rdfs:label xml:lang="en">positionY</rdfs:label>
+    <rdfs:comment xml:lang="en">Y coordinate in graph layout.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Node"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    <rdfs:isDefinedBy rdf:resource="http://ciirc.cvut.cz/pprakg/ontology"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://ciirc.cvut.cz/pprakg/ontology#name">
+    <rdfs:label xml:lang="en">name</rdfs:label>
+    <rdfs:comment xml:lang="en">Display name of the node or edge.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Node"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:isDefinedBy rdf:resource="http://ciirc.cvut.cz/pprakg/ontology"/>
+  </owl:DatatypeProperty>
+  <owl:Class rdf:about="http://ciirc.cvut.cz/pprakg/ontology#Product">
+    <rdfs:label xml:lang="en">Product</rdfs:label>
+    <rdfs:comment xml:lang="en">A product or sub-product in the PPRakg graph.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Node"/>
+    <rdfs:isDefinedBy rdf:resource="http://ciirc.cvut.cz/pprakg/ontology"/>
+  </owl:Class>
+  <bipan:Resource rdf:about="http://ciirc.cvut.cz/pprakg/ontology#n_4a3b4473-88e7-4e0b-be33-75efb85f759a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <bipan:originalId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4a3b4473-88e7-4e0b-be33-75efb85f759a</bipan:originalId>
+    <rdfs:label>Gripper3_1</rdfs:label>
+    <bipan:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gripper3_1</bipan:name>
+    <bipan:positionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">858.0</bipan:positionX>
+    <bipan:positionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">-10.0</bipan:positionY>
+    <bipan:width rdf:datatype="http://www.w3.org/2001/XMLSchema#double">130.0</bipan:width>
+    <bipan:height rdf:datatype="http://www.w3.org/2001/XMLSchema#double">50.0</bipan:height>
+    <bipan:hasParent rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#n_6d524ddb-0867-4f27-ba4d-cdb657f21cc9"/>
+  </bipan:Resource>
+  <bipan:ProvidedResourceCapability rdf:about="http://ciirc.cvut.cz/pprakg/ontology#n_1abd0c5a-518a-4993-8f53-5322e2dd6b0a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <bipan:originalId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1abd0c5a-518a-4993-8f53-5322e2dd6b0a</bipan:originalId>
+    <rdfs:label>ProvidedCapabilityScrewUnscrew</rdfs:label>
+    <bipan:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ProvidedCapabilityScrewUnscrew</bipan:name>
+    <bipan:role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CTUTestbedBiPANRoleClassLib/Resource/ResourceCapability/ProvidedResourceCapability</bipan:role>
+    <bipan:positionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">118.0</bipan:positionX>
+    <bipan:positionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">-80.0</bipan:positionY>
+    <bipan:width rdf:datatype="http://www.w3.org/2001/XMLSchema#double">120.0</bipan:width>
+    <bipan:height rdf:datatype="http://www.w3.org/2001/XMLSchema#double">60.0</bipan:height>
+    <bipan:hasParent rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#n_4f7c0a04-b678-49fb-8cef-e307e1564d03"/>
+    <bipan:ExpectedDuration rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10</bipan:ExpectedDuration>
+    <bipan:Cost rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10</bipan:Cost>
+    <bipan:Skill rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Unscrew</bipan:Skill>
+  </bipan:ProvidedResourceCapability>
+  <bipan:Resource rdf:about="http://ciirc.cvut.cz/pprakg/ontology#n_9152f2c7-5b8f-4420-94b4-3382ad803eba">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <bipan:originalId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9152f2c7-5b8f-4420-94b4-3382ad803eba</bipan:originalId>
+    <rdfs:label>InspectionToolSet</rdfs:label>
+    <bipan:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">InspectionToolSet</bipan:name>
+    <bipan:positionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">263.0</bipan:positionX>
+    <bipan:positionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">215.0</bipan:positionY>
+    <bipan:width rdf:datatype="http://www.w3.org/2001/XMLSchema#double">130.0</bipan:width>
+    <bipan:height rdf:datatype="http://www.w3.org/2001/XMLSchema#double">50.0</bipan:height>
+    <bipan:hasParent rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#n_3ffffb58-49a5-4527-8bb3-1ed048bb0c06"/>
+  </bipan:Resource>
+  <bipan:Resource rdf:about="http://ciirc.cvut.cz/pprakg/ontology#n_8cf7131d-bf1c-403d-bc9b-9d43ae25c388">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <bipan:originalId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8cf7131d-bf1c-403d-bc9b-9d43ae25c388</bipan:originalId>
+    <rdfs:label>ScrewDriver3_1</rdfs:label>
+    <bipan:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ScrewDriver3_1</bipan:name>
+    <bipan:positionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">1003.0</bipan:positionX>
+    <bipan:positionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">-10.0</bipan:positionY>
+    <bipan:width rdf:datatype="http://www.w3.org/2001/XMLSchema#double">130.0</bipan:width>
+    <bipan:height rdf:datatype="http://www.w3.org/2001/XMLSchema#double">50.0</bipan:height>
+    <bipan:hasParent rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#n_6d524ddb-0867-4f27-ba4d-cdb657f21cc9"/>
+  </bipan:Resource>
+  <owl:DatatypeProperty rdf:about="http://ciirc.cvut.cz/pprakg/ontology#originalId">
+    <rdfs:label xml:lang="en">originalId</rdfs:label>
+    <rdfs:comment xml:lang="en">Original raw ID before IRI sanitization.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Node"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:isDefinedBy rdf:resource="http://ciirc.cvut.cz/pprakg/ontology"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://ciirc.cvut.cz/pprakg/ontology#role">
+    <rdfs:label xml:lang="en">role</rdfs:label>
+    <rdfs:comment xml:lang="en">AML role class path.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Node"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <rdfs:isDefinedBy rdf:resource="http://ciirc.cvut.cz/pprakg/ontology"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://ciirc.cvut.cz/pprakg/ontology#Cost">
+    <rdfs:label>Cost</rdfs:label>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="http://ciirc.cvut.cz/pprakg/ontology#positionX">
+    <rdfs:label xml:lang="en">positionX</rdfs:label>
+    <rdfs:comment xml:lang="en">X coordinate in graph layout.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Node"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#double"/>
+    <rdfs:isDefinedBy rdf:resource="http://ciirc.cvut.cz/pprakg/ontology"/>
+  </owl:DatatypeProperty>
+  <owl:ObjectProperty rdf:about="http://ciirc.cvut.cz/pprakg/ontology#hasChild">
+    <rdfs:label xml:lang="en">hasChild</rdfs:label>
+    <rdfs:comment xml:lang="en">Inverse of hasParent.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Node"/>
+    <rdfs:range rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Node"/>
+    <owl:inverseOf>
+      <owl:ObjectProperty rdf:about="http://ciirc.cvut.cz/pprakg/ontology#hasParent">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:label xml:lang="en">hasParent</rdfs:label>
+        <rdfs:comment xml:lang="en">Hierarchy: this node is nested inside its parent.</rdfs:comment>
+        <rdfs:domain rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Node"/>
+        <rdfs:range rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Node"/>
+        <owl:inverseOf rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#hasChild"/>
+        <rdfs:isDefinedBy rdf:resource="http://ciirc.cvut.cz/pprakg/ontology"/>
+      </owl:ObjectProperty>
+    </owl:inverseOf>
+    <rdfs:isDefinedBy rdf:resource="http://ciirc.cvut.cz/pprakg/ontology"/>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="http://ciirc.cvut.cz/pprakg/ontology#Edge">
+    <rdfs:label xml:lang="en">PPRakgEdge</rdfs:label>
+    <rdfs:comment xml:lang="en">A bidirectional dependency edge.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://ciirc.cvut.cz/pprakg/ontology"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://ciirc.cvut.cz/pprakg/ontology#ResourceCapability">
+    <rdfs:label xml:lang="en">ResourceCapability</rdfs:label>
+    <rdfs:comment xml:lang="en">Abstract capability of a resource.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Node"/>
+    <rdfs:isDefinedBy rdf:resource="http://ciirc.cvut.cz/pprakg/ontology"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://ciirc.cvut.cz/pprakg/ontology#Process">
+    <rdfs:label xml:lang="en">Process</rdfs:label>
+    <rdfs:comment xml:lang="en">A manufacturing process operation.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Node"/>
+    <rdfs:isDefinedBy rdf:resource="http://ciirc.cvut.cz/pprakg/ontology"/>
+  </owl:Class>
+  <bipan:Resource rdf:about="http://ciirc.cvut.cz/pprakg/ontology#n_bd17bf77-0103-4f4d-817c-5b0b99e64c50">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <bipan:originalId rdf:datatype="http://www.w3.org/2001/XMLSchema#string">bd17bf77-0103-4f4d-817c-5b0b99e64c50</bipan:originalId>
+    <rdfs:label>TestbedSystem</rdfs:label>
+    <bipan:name rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TestbedSystem</bipan:name>
+    <bipan:role rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CTUTestbedBiPANRoleClassLib/Resource</bipan:role>
+    <bipan:positionX rdf:datatype="http://www.w3.org/2001/XMLSchema#double">560.0</bipan:positionX>
+    <bipan:positionY rdf:datatype="http://www.w3.org/2001/XMLSchema#double">80.0</bipan:positionY>
+    <bipan:width rdf:datatype="http://www.w3.org/2001/XMLSchema#double">1465.0</bipan:width>
+    <bipan:height rdf:datatype="http://www.w3.org/2001/XMLSchema#double">580.0</bipan:height>
+  </bipan:Resource>
+  <owl:ObjectProperty rdf:about="http://ciirc.cvut.cz/pprakg/ontology#hasTarget">
+    <rdfs:label xml:lang="en">hasTarget</rdfs:label>
+    <rdfs:comment xml:lang="en">Connects an edge to its target node.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Edge"/>
+    <rdfs:range rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Node"/>
+    <owl:inverseOf>
+      <owl:ObjectProperty rdf:about="http://ciirc.cvut.cz/pprakg/ontology#isTargetOf">
+        <rdfs:label xml:lang="en">isTargetOf</rdfs:label>
+        <rdfs:comment xml:lang="en">Connects a node to edges where it is the target.</rdfs:comment>
+        <rdfs:domain rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Node"/>
+        <rdfs:range rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Edge"/>
+        <owl:inverseOf rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#hasTarget"/>
+        <rdfs:isDefinedBy rdf:resource="http://ciirc.cvut.cz/pprakg/ontology"/>
+      </owl:ObjectProperty>
+    </owl:inverseOf>
+    <rdfs:isDefinedBy rdf:resource="http://ciirc.cvut.cz/pprakg/ontology"/>
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://ciirc.cvut.cz/pprakg/ontology#isSourceOf">
+    <rdfs:label xml:lang="en">isSourceOf</rdfs:label>
+    <rdfs:comment xml:lang="en">Connects a node to edges where it is the source.</rdfs:comment>
+    <rdfs:domain rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Node"/>
+    <rdfs:range rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Edge"/>
+    <owl:inverseOf>
+      <owl:ObjectProperty rdf:about="http://ciirc.cvut.cz/pprakg/ontology#hasSource">
+        <rdfs:label xml:lang="en">hasSource</rdfs:label>
+        <rdfs:comment xml:lang="en">Connects an edge to its source node.</rdfs:comment>
+        <rdfs:domain rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Edge"/>
+        <rdfs:range rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Node"/>
+        <owl:inverseOf rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#isSourceOf"/>
+        <rdfs:isDefinedBy rdf:resource="http://ciirc.cvut.cz/pprakg/ontology"/>
+      </owl:ObjectProperty>
+    </owl:inverseOf>
+    <rdfs:isDefinedBy rdf:resource="http://ciirc.cvut.cz/pprakg/ontology"/>
+  </owl:ObjectProperty>
+  <owl:Class rdf:about="http://ciirc.cvut.cz/pprakg/ontology#UndesiredCondition">
+    <rdfs:label xml:lang="en">UndesiredCondition</rdfs:label>
+    <rdfs:comment xml:lang="en">Abstract undesired condition.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Node"/>
+    <rdfs:isDefinedBy rdf:resource="http://ciirc.cvut.cz/pprakg/ontology"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://ciirc.cvut.cz/pprakg/ontology#ProvidedResourceCapability">
+    <rdfs:label xml:lang="en">ProvidedResourceCapability</rdfs:label>
+    <rdfs:comment xml:lang="en">A skill/capability provided by a resource.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#ResourceCapability"/>
+    <rdfs:isDefinedBy rdf:resource="http://ciirc.cvut.cz/pprakg/ontology"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://ciirc.cvut.cz/pprakg/ontology#Resource">
+    <rdfs:label xml:lang="en">Resource</rdfs:label>
+    <rdfs:comment xml:lang="en">A production resource (workcell, robot, tool).</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://ciirc.cvut.cz/pprakg/ontology#Node"/>
+    <rdfs:isDefinedBy rdf:resource="http://ciirc.cvut.cz/pprakg/ontology"/>
+  </owl:Class>
+  <owl:Class rdf:about="http://ciirc.cvut.cz/pprakg/ontology#Node">
+    <rdfs:label xml:lang="en">PPRakgNode</rdfs:label>
+    <rdfs:comment xml:lang="en">Abstract base class for all PPRakg nodes.</rdfs:comment>
+    <rdfs:isDefinedBy rdf:resource="http://ciirc.cvut.cz/pprakg/ontology"/>
+  </owl:Class>
+</rdf:RDF>
